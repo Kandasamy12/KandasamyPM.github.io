@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<!-- saved from url=(0157)https://storage.googleapis.com/prod-gcp-content/NdbGH8aBtjUNmrHaSPHWJVAyzKPRmAfrbRjVdIwe0L3gXB70NswolFCVV8qUUMUg5C60UdrMNCW-Kandasamy_PM_Portfolio_Clean.html -->
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
+<html lang="en">
+<head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kandasamy Ks — Product Manager Portfolio | HealthTech &amp; FinTech</title>
+<title>Kandasamy Ks — Product Manager Portfolio | HealthTech, FinTech &amp; AI EdTech</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
   :root {
@@ -19,7 +19,7 @@
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
     background: var(--bg);
     color: var(--text);
     line-height: 1.6;
@@ -64,7 +64,7 @@
   section { padding: 48px 0; border-bottom: 1px solid var(--border); }
   h2 { font-size: 26px; font-weight: 800; margin-bottom: 8px; }
   .sec-desc { color: var(--muted); font-size: 15.5px; margin-bottom: 26px; }
-  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
   .kpi-card {
     background: var(--card);
     border: 1px solid var(--border);
@@ -84,12 +84,13 @@
     font-size: 14px;
     cursor: pointer;
   }
+  .tab-btn { white-space: normal; text-align: left; }
   .tab-btn.active { background: var(--cyan); color: #0B132B; border-color: var(--cyan); }
   .case-panel { display: none; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
   .case-panel.active { display: block; }
   .case-header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
   .case-title { font-size: 22px; font-weight: 800; color: #FFFFFF; }
-  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 16px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; margin-top: 16px; }
   .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
   .box h3 { font-size: 16px; font-weight: 700; color: var(--cyan); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.4px; }
   .box.green h3 { color: var(--emerald); }
@@ -110,22 +111,65 @@
     color: #E2E8F0;
   }
   footer { padding: 36px 0; text-align: center; color: var(--muted); font-size: 13.5px; }
+
+  .case-note { color: #CBD5E1; font-size: 13.5px; border-left: 3px solid var(--amber); padding: 10px 14px; background: rgba(245, 158, 11, 0.07); border-radius: 0 6px 6px 0; margin-bottom: 16px; }
+  .artifact-heading { color: var(--text); font-size: 19px; margin: 30px 0 5px; }
+  .artifact-intro { margin-bottom: 14px; font-size: 14px; }
+  .artifact-list { display: grid; gap: 10px; }
+  .artifact { background: var(--card); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  .artifact summary { list-style: none; cursor: pointer; padding: 15px 18px; color: var(--text); font-weight: 700; font-size: 14.5px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .artifact summary::-webkit-details-marker { display: none; }
+  .artifact summary::after { content: '+'; color: var(--cyan); font-size: 21px; flex: 0 0 auto; line-height: 1; }
+  .artifact[open] summary::after { content: '−'; }
+  .artifact[open] summary { border-bottom: 1px solid var(--border); color: var(--cyan); }
+  .artifact-body { padding: 18px; color: #E2E8F0; font-size: 14px; }
+  .artifact-body > * + * { margin-top: 14px; }
+  .artifact-body table { margin-top: 0; }
+  .artifact-body th, .artifact-body td { vertical-align: top; }
+  .artifact-footnote { color: var(--muted); font-size: 12.5px; }
+  .table-scroll { overflow-x: auto; border-radius: 6px; }
+  .table-scroll table { min-width: 530px; }
+  .flow-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .flow-steps > div, .case-metrics > div { background: var(--surface); border: 1px solid var(--border); padding: 12px; border-radius: 8px; }
+  .flow-steps strong, .case-metrics strong { display: block; color: var(--cyan); margin-bottom: 4px; }
+  .flow-steps span, .case-metrics span { display: block; color: #CBD5E1; font-size: 13px; }
+  .case-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .case-metrics strong { font-size: 21px; }
+  :focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; }
+  @media (max-width: 640px) {
+    .container { padding: 0 16px; }
+    header { padding: 40px 0 32px; }
+    section { padding: 32px 0; }
+    h1 { font-size: 32px; }
+    h2 { font-size: 23px; }
+    .subtitle { font-size: 16px; }
+    .tabs { gap: 8px; }
+    .tab-btn { width: 100%; padding: 10px 12px; }
+    .case-panel { padding: 16px; }
+    .case-title { font-size: 19px; }
+    .box { padding: 16px; }
+    .artifact-body { padding: 14px; }
+    .flow-steps { grid-template-columns: minmax(0, 1fr); }
+    .case-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .case-header .badge { max-width: 100%; }
+    #experience .table-scroll table { min-width: 650px; }
+  }
 </style>
-<style type="text/css">#screenShotContainer{cursor:crosshair;left:0;position:absolute;top:0}#toolPanel{background:#fff;border-radius:6px;box-sizing:content-box;height:24px;left:0;min-width:392px;padding:6px 14px;position:absolute;top:0;z-index:9999}#toolPanel .item-panel{float:left;height:24px;margin-right:15px;width:24px}#toolPanel .item-panel:last-child{margin-right:0}#toolPanel .square{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAHfSURBVHgB7ZpNboJAFMffY2hK/EhYWl3U3sSeQG/gEeoNxBvYI/QGeoLak9SVdSeNxlKFeR2atPEjDGiaCNP3S1jAvCHzG4ZhwR+AYRiGyS8I5+DUmnBpnMAH3/fhRLILO7WWEFZXdekAkAu5AJUwjaJIDiCYTzP1yFJklep9RPAgxxCBJ9ezQVqdSCsogmyMGmMLr6pA2+WLtk7XGL+rahm/QoFAlPfhaj5Jard1nZVs//iG9GiHNIQLEwnhElJHLeW9MRLF+wxM4BxEubEQ5Tr9HHal7kHOsCuN4e4Y1bHQ1VuJLW7TPdyNw8/tCHJGGEaHq80F5+Y2qT5ZOAiOPz3C1s5eEbDgn8HCpsPCpsPCpsPCpsPCpsPCpsPCpsPCpsPCpsPCpsPCpsPCpsPCpsPCpsPCplN8YSGO/2M7H+9J5Zof4nHuCfeCX7aAHuQMi6h9cEkbWNOGWojkGBG7v+eAPatU9+V2O1Yze3IK7q+xhHhAoMOHoI1laGNLdqXWIrKeoUBEkbzTpfK0wTS5WU3FdTWelBYUAEQYyPWb9gmnJvHkZjkpgnQsG65mXmodZOU7lYeeeo/bGEeDcgCpDUqNZYQon3Tpu13Oiw+7rusEzsWlg4wJWoZhGKYofAHzGYh5VvrALQAAAABJRU5ErkJggg==");background-size:cover}#toolPanel .square-active,#toolPanel .square:active,#toolPanel .square:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGzSURBVHgB7ZpBSsNAFIb/GYq6zA3Um+gJ9Abisoi0nqDJCVSKdCOIN2hPYI/gDfQGVtyUQjO+qRaaNDOZFqGT5/sWhWTmlfmGycsiPyAIgiDEi8I2DMwRds0UE9yoCTYkXLhvTtDCBeY4p6oEMWBIWmGIGTKSfw8pCRN+MD36TREzmtbXVlndtHrhJsguCZD2C9/Ss7qHNzSJHKe4VmPXcMtXS7K9irv3tJN32DU59ZGc+okurVFTnwHGrjK/MOgPi2S4Uini4ZWaaUKSnZV7ds2XrgLtGqDjbDtxuRsPERuttdOW4NEcuqa7hQ8qXj37+EDD0fhniDB3RJg7IswdEeaOCHNHhLkjwtwRYe6IMHdEmDsizB0R5o4Ic0eEuSPC3Gm+cF7xHfsLn67pbuH2IvdUDH7N0EV8nJWuvYE1f8bDYAS1CIksr7sYmAnt6oi2auMU3J9j0FmsqYg3luGPLdn0ncYLmoTG8e/pdAz7sHmnHLXptojIfLKWsOhh36Rreaj4CIpUhYdLbYJ2jpQqbJOII1z601SHdAqffem7VbaLDz+ZBNMIpNthCVpBEAShKXwDKrBaATx5xUUAAAAASUVORK5CYII=")}#toolPanel .round{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAVoSURBVHgB7Zq9UiNHEMd7ZiWBETbrq3IVB8neG4jM2UHmzFzo6LgnAEcOBU9geIITkS9DhI4QT2De4NaBT1Q5sKhDcMdqpt2zaxntaPZL2pWWK/0iGM3s6q/u+epugAULFix4QjCYBdXvGlCzGhy5wxmuITA7eDn2JLIbCXgF3sAF7+8rKJhiBNu2zT9/tcc4/AjAGwBopx+MHRpzKoTowKdrF3ImX8HL69uWxZr02G3IA8S2kHhCwjuQE/kIzlvoGNgRAt/kYfHpBCvX9epNmosHSV0R0WUMXHql+9gINjC0aU436Iskuj2953jQ7/4MUzC54OV1x+L8gp7gmD5GgB49vA0gL0X1Uxt6vV7i8yzYDryEvY7p6Qohdya19mSCfRe2zkyLkRLKGZwMKnfHiSKjn++LR2RNxphj6NFjTL4a3Gaf25kFW/VN+vWxZXwYg6OphBqorG4cIkLT/KncE/3rU8hANsG+ZcmNNRDQlcBfQf+vYvZRsjjn7MJkbbL0ThZL87QdAzdTbqyDp7J6v1WYWAXNV1lb2qJftj32duRn6rtBSlJb2FrZeD++QOGp6Hf3YIZY9ectw6LmiurdVpqpZEEKeH3zV5qfP4Qa6dcWd92fYMagd9vmtdUXJLox0mxbsrIsvdvfk8YnW9h3Zf4+9FI1Z5Ub57g4ZcJ2bP7w+Q99TqeZz4lzmE5Qb/U2KXBnbmIVPbdnMVokNdQ2ljQ0XjCtyvpxUW09RRzqs+LRIknb1VG4lW1XVtV3jiZWMJ2k9kf/V648uP1wCCVB1mrHJDLkaUlWjhaslnoGu6NNdJY9gjJBrk1n9JNwI3kknfGjhkQKpj13W28TAjpQMkxWVnfxqP4xLi31va5Vhrk7hm9leT7aFAQezMQI1u+28hJKCmO8o7U0ovqaBdc3xwaU0Z2HiGpVP3LafhzNgFGwxaWjNfVK6c5DfLdWwYVHrFotvWAUuktg4dHEaWEM3dH/afV2TP14xOjwso5wAyWHLPxnqIGZI6VmwSjDnRn7B54YDNiaqT39ffgLIcKl+fwuBhOiW5SOwcZpGOHSqAk2LwClQp+zyIxGMwqme6artThQenhoZ2EwMO4sRsECQO/sxB3I544f0wpbWHjhbWqI2aX9gFzYJSyvvgslxXTRicpExl0etAH4EkqL/t1UBtJMpGCUcK417ZbSrYMQ7V64ESOD85GC5dJSS2uiwNnKAZSMrPf2aJemA7nuGhTP2i+dlRGb2v/ncRed2JMWHcj1kE6prMxXNpp6coBxPI4bkxiXpkj/hR4M4OBtef3i6zFiMcTL/cR5v7sTNyzxLG2wMkions3Vtendfm5aw68SSCAx1SIfbl1r6Ztv6c/vR1/JZXUdvY/nMAcs/uw38s3R76MMcyLvrt8ljU2XTItIbRAt0f+Q+KvmCa9vvGXaNuSnfvrdF6nGp+mkVmwpKb0CYwfyPWvl+WzcW9WTGMVCz0/9pCRTQlylMSgfe2H4aKq6i0QoqGghnpnqSbImxFOlS4eo+cxrdQqlMP1cbVOG/oBVv6Z05sf8wrnKqvzZL5zBOxI75kUc2JtBv9vO8siJiloCS5uLWgiXHns0VSWdEvqwsk9rxkF04cyMilr+J6buYoQWveIylXi1DnjLuxbwl4EHmYNw/gKl5uxMy5ZGqKxuHlNIdD+5p1rw6AaGFONmo4sfOhRxdBJ+uOAJtPUMKveH0+Sm8yo9dILEeXGlh+oANIkL6+Qj+D/8uS0pp6ylWScnP6FDiikffiwjfJ3F6kG5Il6pu7hcum8VUVYxkwLxKu2jkvJVKoXDg2LSteDleCMpukh7qcvBuvKKrPVasGDBgqfIvzowNmTgJi8YAAAAAElFTkSuQmCC");background-size:cover}#toolPanel .round-active,#toolPanel .round:active,#toolPanel .round:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAASrSURBVHgB7VrrUdtAEN6TB5Pn4BKUDuwKAhUEKsD8jJMMUAFQgfEQw8+YCoAKgAqgA5QKYn4SYl1272Kw7qGHJVlHRt+Mx/b5LN2n3dvbF0CNGjVqvCAwWASGvA0TaOPdfGjACr63xDiHMY7f46db8CCAL+wWSkY5hPu8BUvQRRKfIBREW6n/y+AKH8Qp/Mb3XRZAwSiW8BFfRQnu4YJXoQgwOEcNGMA3dgUFoRjCRRNVQVJ/gK0iJJ6PMKnusiC6k2J2gPMCvGMwM9bCsRaOtcXnJDA4hB7bhRyYn3Cf+9CES/zkW2aM8UUqeQ3v8X2LjWOvd4LXC1FDSEsYbMbMDHB/r80r7fkIkwozOLMYozEufADvUBpJJG2YkmdCe3zLPTbm2dvZCR/zTVzEyPhbCAe5iJpwxPfR2u8Zf2N4EvTYKWRANsIkWU+osXoV2p8bpZ2jJHGO9zVJO0T1ziBpL+1EsWdJjVXQmfkaOqU6DZ9xvz7gPeiYUuHhmmhtKZFewkN+B6qBIrJfWRcWie98ZDBqZMg6aMgSt1I6CR/zPujW+HzhZAl0T3rQUfjieEyBZMJ9sX+i5yzt2TfoCFSFR1xP9DwHsUayMQlIJrwMP7QxhoaiSEucFaS6ZCRVNJKlHE+YnpjuLh4II1I1yEjSMTgLWmuClOMJe7Ad+c5ECLcPruAPnvnSo3tGgpTthKWpX4+MceWJVg1SbfLqZkFSJh/fAjvhpiHy8TBqcQ0mKVMsboGdsH7WjZzYuyqkAbuIjFHiwQI7Yd1YXYOrCBXN4yLcNMJMmHJQ+swrcBUTzeVsGTmAjXCoeVVjJ9V5CulSBpGxCWQgDMpkBqVnE3ND9byYOTFhIxw161ykUt1GCD8j3z1zyshMWM9k/IKXhxXTYPp4+D+BmTCH6gKDecE0iRq3oU3CY+ViPrgOdRuGZqHZJBwo331wHbqzYTxZzIQb2mQ/ziGvHDLQia7PU4T2NGyCTMipYdc6uApToGNJKsYFD9E/NOAjuIvo2pjdDbYTDpUIhGJjF9VaqnM3MqYn+Z5gJ/yoVRdaqDo74Boyxu12wuSQ66qx7aCU1ZTORVygE+9pTbSUjltSHnIi60fGQpEBsSK58nDMLw3JgM4i+jFiIcu1d5Ex0sgeW4v7W7IvPTEm7s4qVW26d9NY1EssDiQTpsqcmhkkNWpCH6pCUxQHfGV0kCZJka6YJlsbbgwu5ghVe7EllyEnst3IGAX/PfYhzd/TVw9lVf4GVBeOSpiy4aTcCEuqMWlVV/lljHraSZuCKqYgnrPvIhF9TMg1RW3a134rrSBOkBc2qbC0mCc8VckyNUiqdM2m0CzfMGMra5/H/E0tnnjiJksdABXc8nTSEdFX6ORMRFnU1jizoKaWKeL6Lp4xAkrgpyFPJCkiW8JAYILvtnZFJnq91uZNG+fvxDvih1qV0QQujIsMO9lM6EkPTD40H5IxwEL8fp7adDGthyTtCZ6NrKTWQy4aTg+K6LkshvAUcm+TtItJFhRIdIpiCU/x3Ea4mVHqVAkktb+At7j/S2irKIewCipsyXpV+19FYJpSvRfZRUoaUh6t6oCkRo0aNVzDX2qpg7pu/G77AAAAAElFTkSuQmCC")}#toolPanel .right-top{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGcSURBVHgB7dk/TsMwFMfx33M6RCoLG4Kl3KRH4Ah0ZOMKnABu0HIDbkC5AUfIAnTMQFGl/jF5MkMRKpIT59mu3met6qev0liNAyillFJKKRUEQVp5NkIIq0WFFuSCm9DCmOdm4ghhVES7yeZzMff5koGQoqBpwFg2stZM4UksGJZqJEAs2BDdWWsrRCa+aZWem9aabwXQ+MDH1Xb5fgkPAwhbeeyuZng+ba7IGAHJ3cOefmKvEViSwYdj7SM6Si74UKwBTbZbO0NHSQX/F7tevs0QQDLBErFuvQRIxbo1I5OMdetGJB3r1o4kRqxbP4JYsW6GsJixbo6g2LFulpAUYt08iSGJxLqZfQ8IGVuWr82z8f7JyRyeej0A6OXKNgcIg4JuQVRvBl8PqGuvo6PeglP6Ge/rJTjVWBY8OOVYFjQ49VgWLDiHWBYkOJdY1jk4p1jWKTi3WNY6OMdY1io411jm/V/aDC/uc41l/g8P1l79XSSPWOYdTPT7lWdOsayAJ1ucvBiD0+YFd0Vmd7NZfjxBKaWUUkopdfS+ASmNvgIGrsXnAAAAAElFTkSuQmCC");background-size:cover}#toolPanel .right-top-active,#toolPanel .right-top:active,#toolPanel .right-top:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAF3SURBVHgB7dpBSsNAFMbxb4roRvAK9SY9gkewSymCR9ATVBfq0noSewSPkCP0ANJxvropaISXvLx5A+8HbUpDAn8yCWESIIQQQgghBBUJ1l7zHBpuUocB7ILXJfQUH+XXHDo67LHEbdpKNprByhneoBeLw75mh32K2AVn7OCAXTDwUE6gDpX5v2jlMmwzFj1rO6zSJQROYE1ydX3OPEcXUGQ5pGV+Yq+hzGdwX2zGO0byF9x/ZJcleIORfAX/F7tKGyjwE2wQSz6CjWKpfrBhLNUNNo6lesEVYqlOcKVYsg+uGEu2wZVjyS7YQSzZBDuJpemDNWO/8Fm+j2dOthCadgJgiiPLCYQ97spnh3M8YplEU0fTBTsaxsemCXYaS/rBjmNJN9h5LOkFNxBLOsGNxNL44IZiaVxwY7E0PLjBWBoW3Ggsye+lX/IajcaSPDjj6o9/m4glefDvR57NxJL86WEqgXvcl+VFWT5JXzkIIYQQQgghtOkb2FSXUxZQW5sAAAAASUVORK5CYII=")}#toolPanel .brush{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAALESURBVHgB7ZlLbtswEECHpOykcQoIBQok6UY9QZsT1D5BkhMkOUpPEPQEcU+QLLtzdt26J6g2RQt0US0qRLBCMTMGHMiybJPyjwT4VtJoCPOZ1FCiADwej8fj8Xg8m4GB5YjOuytQxZkC+MgYxNjh4ZNUXyD7E0MD7BUOw1Dkr+6wi92aqzGH/CJP/w7BEDuFUTbIDwY0qguyEpTumUrbJ6wnO8FYmoNNzJHF8wSguMaD+2qLAlqDVuetzp8zxp4RXiBbAOtB+ms8iqJz3MduX1ZaJ1IWpzqFTIANaMqOY/n/e94+fI/S5dx9xoHhtW/Lfmr3U9pAdoJMf19hxtdyjAE7Aw12K7ygQDGurutkJ0ip+pVQBBrsTnhZNS7YDewfRXPbCn5TDilQWpV6N8J6S08kBB/MSM9pi1PaUuEF96xSKq5kT0vPbatirNKfQYPtLkvLCpSUCedswBiLKi1jOcovgnbrtk62kKqn+2y9PWHdaoyjOUd6BlNZYjvCpkuPhnQTWWLz93CDdZYkivbeKebUFqKmssRmhZvIvpDUdm4VWWJzU3oV2QXVeBVZYjPClsoS6xe2WJZYr7DlssT6hB2QJdYj7IgssbqwQ7LEasKOyRLNhR2UJZoJOypLmAs7LEsY71oG4s13V2UJo5cH8fr43GVZwkhYSea0LGEkzJj6NB3BvWGHZAnD92Fe2SlUTskS+sJhFGJ3w3JIjmS9sKWyhL5wls3uIec1nyktliUC3UTOeXc6oh5eDlES0lbEg6DLc3ZpqyyhLYxPKB/K5wpYKDont7h53mU5i6A9iU9jkyyh/aQlDk5+YnYEBtgmS+gJY8ES+egfGGCjLKE3pbMsBLG8vtG3Idw8f1CF+lHsPfYhTRKwDJMpfYfZ55PzshwXavgUZENI7BOsYvS2FBwedZkSSd5KYxfkPB6Px+Px2MUzbTi7WUXRE4wAAAAASUVORK5CYII=");background-size:cover}#toolPanel .brush-active,#toolPanel .brush:active,#toolPanel .brush:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAJySURBVHgB7ZnRbdswEIZ/qUFbBH3ICN6g7gR1J0g6QZPHon1oR+gEQZEGeUwyQbpBMoKzgTaIXxMgZu58cGDLknwnWfYR4AfQtiiS9meSR9oEEolEIpFIJBL9kME75+GYPuUhAob0XFDOGI/4i99ZgRb4FT4NB3iHGxIdVdwtKH3Fj2wMIz6FWfYtbunVsKHUhNIXq7Q/YZ3sHLN0Dk/Uy07wjBPqnv+l/ANKtzTPNV/ODD893CS72Iv/whV96m8rZZ7wSRPIfPSwVpb5mR1TILsuleP6v6Bg98IW2TnV0odQsFvhpgA1pTnbFIwCrko5AyjYnfC6aJzjlMoMauvy/WVUkXo3wrqlZzArU5aur+tUuGnOytZxkWXpurpcL8cfKNjusrQuQOX0HOh+WJmPBXgrCVyiSjajut91e+vtCWuj8QX1ZrX0KkZZqbINrEuPRrqFLNP/HG6zzrLEI+2c6gJRS1mmX+E2suvoICvV+6KLbFM07iArTfSBU1lpZtM4lpWmNolzWWluU0QgK01ugkhkpdmuRCQrTXchMllpvi0RyspbtCFSWXkbKxHLMva9dMSyjE34LBwhYlnG2sNRyzI24Tf4XMq5jkmWsQkHwz+FDmUZvTALyOHVIuPasg5lGb3wXsV/yFXD2bEss2coO1q6ynD3+lokB7PTejnZcynL6IVzfFy6DjS8L8IlnQGNMD/XqdrGOJJlLD08XLmerjmldybL6LaWMmQfYMGhLKPr4fc0fKeqkgWlOxru99in48yTbAJn6H88nIcbejxayCkwlwu0PH2g5FCwjO3X0lkYzQ689kk2ArlEIpFIJBK+eAGdRGPGDQz7SwAAAABJRU5ErkJggg==")}#toolPanel .mosaicPen{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAOtJREFUaAXtmckNwjAQRcNSBg3QCkVRIXQBZxogghlxQ7Zl8YKSSG8kX2bx8r4PtmYYNAlIQAJLJXCOjT1jvGYet1j/FKNom6L348zN7xrx3tC1N7GSdwz/I8ahEq+6pyJfXaAzcIm83EvRtkXvipweYG6xVEAFIAGvEASIy1UAI4QTqAAEiMtVACOEE6xegdb58w2eb3Fqf/1XrF4BD0DvF61XAUqQ1qsAJUjrVYASpPUqQAnSehWgBGm9ClCCtH7fmOAesWwuTPEnaCzTFRq7sr6Ssq2T7Z2pPiS/zpOdomx3aRKQgAQWSOANmudym8Lt+O8AAAAASUVORK5CYII=");background-size:cover}#toolPanel .mosaicPen:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAXxJREFUaAXtWU1Kw0AUfm90UeyuIih4Add6ATeinkP0TIrnqOLGC+gtFASxu0o2zpgpSUngvaTtS6YtfFkl37zf78tiZh4RHjAABsDAOhlgLfnBS3btvX8MIRxpNilwJv50O+72+2IwlvLtSmDEiuIPtfVlcGZ6X8a+ZhvoxP/5hxw7ruHFh9pAhfkxDfhucr73IQVowkZP0xDXfy6HZ012TWv7z9O3EOhUs3Hawhxfsfi5f88vrQ2swnzPNdfCtzZQs97ADzSwblGgABQwMoBfyEig2R0KmCk0BoACRgLN7uqBptwKmzN0FGByNRRr3fpfSD3QROLiScpyGClV1NhbRJwyhma79QqgAU3aVDgUSMW0lgcKaMykwqFAKqa1PFBAYyYVDgX6ZHr0+iteqVdzbqwCs+KzcF8tVnpXt9NxMkL5cCHez0uOi2D5vf7sadsSi7GywpkoMPOXaJODagNxrBMnI03DBS1ol3gs3jl302VMxAIDYAAMdMfAP+EdVKaWg/p6AAAAAElFTkSuQmCC")}#toolPanel .mosaicPen-active,#toolPanel .mosaicPen:active{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAV9JREFUaAXtmU1KBDEQhauiC9GdIih4Add6BhnmHOKhxHOoeAY9hjAgLkfcTGo6Mo2ZpivW2F3GgZdNJ5VKVfK9XuSHCAUEQAAEahJgLfnx0+c0xngnIqeaz1/Ymfg17ISbt6u9+758u33GZFtN/kTr38TOTC+b+K/5Cp3HRbxtbGdr9lVDXcA3ef4gkv2+wVbb++Tg0urb9Tt6nD+L0EXX3rZDW9G/wyavxx2nx7CAcRJ5RcECvMha40IBKykvPyjgRdYaFwpYSXn5QQEvsta4UMBKystP3U6PmfDwYS6/jddspYtl63+hogLpJDXkMDKEfBF71rn1CmABmZpVqlCgCvYsKRTIYFSpQoEq2LOkUCCDUaUKBapgz5L+cwXS1X65qNvp9DJCzeNCup8vh9B7fzqM6CPbnq+rfWHmWWvpftUFpGed9DJSelzoBvNop8mHEK49YiMmCIAACAwnsARsm0C5E2sdIAAAAABJRU5ErkJggg==")}#toolPanel .separateLine{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAA2CAYAAADgQzjYAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAApSURBVHgB7cixEQAABARBr3H6NEJ9IFWA6C+6WcgUWQ6F7aucCATCLzSr6QQMe0nWygAAAABJRU5ErkJggg==");background-size:cover;width:1px}#toolPanel .text{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAANiSURBVHgB7ZnfUdtAEMZ37zAQlMyIh8zw5yGmA5egVBA6wB0QKiDpADqADuwK4hLoAL8k8BY9xEyIo7usTAzW6Yyc094lk7nfDMx4Ldn+dKvdT3sAkUgkEolE/hYIgRFbe6eIOqOvHheduxPI8xz+V2Sy35fJnp7/iWT3DAITdIXl1t41fWN3IZTTKh+EXGUBoUj2e4bYklTcv+hDQIIJlqCPbXEU8A4CEm6FNWT2NzBbe7mTQSDCCN4kQfV0fkRpPIRABBEspTh67n0EPII0TSEA/gWn3VJIv+koOU2CrLJ3wXI6rQnRSp/Uj1TPZgEXAVK6LkRpPSDZo2oUM+i87oFn/Are3OnOhFQgod9vx2QvP5qHi07He1p7FSzQVn31Zfn/57fbEV2MisNChGPwjFfBiGgKyIvJ7cX8hdb63Hg/9d2T/Qm2W8nB4guFODBP0xpPwSPeBNusJKK6rAQmn6+sxctjT/a3woaV1KDHD/etcZiCoRkTP7begye8CJavdg8t6Ty0Has2Ni5CFi8/K6yw9gSkCm1/2M/HuQa4NKLeihe/4FnvrVpJSuersvcuO0VgEax4sQuWUmZmDKHWfio83NthipeHlK5byaKAUdNZoYoXr2CbldR6+Fw6z7EVL4H80xBWwVYriXqw0smW4kWve9zFi1Vwk5Vs/DGW4sU9DeETbB/jrLa6vymLF63q1WKMexqyBkzYxjg09O7JZPcT/BHYnSXzE7NRroKcZWjPNoi3DNkZ0aNicvMWGGBJ6SVWkhG+US7PPWyxktxwFa/2KU29l+7f68UQ3YE59d9W+0VU8btGiGUfqnXRerCSlSJDV1GdFHertyMbtK36gZ6aFv00S/FiSGk3K9n4qevrNWEc+1DtBLewko2Q8/Ixym0lWAjRrwVXtZIr4GOU26pomb23HOOoyc0BMCKT/a/0yYtOi+zql21wxH2FLVaSbOAImOEe5ToLtlpJcyrJAPco1zmlQ6Tz43fN/Hi1OFJP3nbpyU4rbLWSGtlX9/GjGachbildYH1HUKkL8MSSUa7T9qqT4HISYURGLL13GUtGueCAk2Dqj+NqRHtL5zmqKM6oYo+ffgOcgwNuRSvtpnJ6X1q/N3TFhtPJDcvDeSOzBxXISKx12yYSiUQikci/zS+amzngvBJLrAAAAABJRU5ErkJggg==");background-size:cover}#toolPanel .text-active,#toolPanel .text:active,#toolPanel .text:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAALxSURBVHgB7ZnfcRoxEMa/498zqSDnDijhOkg6CK+Jk0mowE4FNsMQv5IOSAVxCXQQOgh5tRMUifPZ3GnhjLS7ftFvxnhOcMCHVrufVkAikUgkEomXIoM2N+YCBoX9W+MOE0yyDRTpQZO5GWOLy8frAf7Yxy9QpANdLhrX73BlhlBET/DcjOxj3hgdoo8xFNGc4c+gv8EbKKIpuCBHXQKbmQJK6AguBeU4/C3eQgkdwR2bnI6jlrzkBZdCxi2vGqKrM8vyggeEEGMNR5NeaxSwIC84I4R0sbTjt7Uxl7zK0iWKrOArk++E7OOEvs/W+IevxB3iYS0ruE+G8/fd/0/ZrX1s+mi6VjMiKzjzBGxwni0er7aYNp4fStdkOcG0lVyi/ulL776u57dZkZxhPzy3D+FccZ6tyOQlWJMlBRe1q8zuf8t1W2eLH97YQG7LKCN4ZlyyymtjhhDmuMcCislLRjC1A+rgmnyt63g0Q10wefELdrXXt5KrXe09jFry4hc8ILeB06P3uLWtlLz4BVNWstMQQ6GUvHgFU1YSVsjxcC6hkxd7N4RXcJ/0wks8Bzp5jbiTF6/gNivZjv/jMHdD+ATTbZznzW5FaUxWjVHWbghfI55u44zwzfzEKWztj1Y/D6lauddggPPkoSDGRjaJnQZ1+FMaGRbBPCFNWUlOGFu5PII1mulMySv+9NDV3gF+NUY38GvqqeTee97hLPa0MX4N01ZycmI58pmZSzur+36aJXnFh3SolWzjLyGMYenECY6xkm240BVo5cYJ7pEnCqeZjWMItHLjktbcuGSV773bGh+yM3AyN7/h1u8Tzq6+QiDhM0xZScOwdpswt3LDBVNW0t/txMPcyo1Zw0Xt6lBXMhbmVm6YYLoryT+7FYzdkDDBHbL2LiAF3Q0JOl4NDel6LaxOBKU41MoNIEywW6/7SIZzRc86r/rnThFAWB12CaO/s36v4ZzVx4xlr9rKjXV29zZhSSXIRCKRSCQSovwHybzXUxgaB2wAAAAASUVORK5CYII=")}#toolPanel .save{background-size:cover}#toolPanel .save,#toolPanel .save:active,#toolPanel .save:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAK8SURBVHgB7ZpRTtswGMf/tgsrpUzRnlqeshtwhPYG2xF2grGnPVJuUE6wM+wEYyeAPe6J8LCBtIdFKmhdS+PZliaaVK0TJ3ZK8E8CtV+b2L/Yce3PATwej+cJweCaIAgoffWR7XbfJKz7HQ93MRzSgmPYrHMBgpCLf4zhaAEM4RACl7R7IWP0ajm0WPAQ05trOILimeGFm44XbjpeuOl44abjhZuOF246Xjg3YiGv/lxTslwjYbrXf8/m+1ds3vlNO4cncESq3L3+MQwoLhyEAaFkDHB1lQnByIW0LCNVLiUnJi1t2KVJKg9lW1rJijIyYaNuXVw4jmKO5DQbtiW9RlaWd4o4LpwANGrh5P5mrApcrUSl0ptkH+5+jmCA8SgtC7QpbUNWnRclsCVtS1adGyWpWtqmrDo/KqAqaduyqgxURFlpF7KSSveWktnknL04kLsZg+W4qPSA7ByAc/6NUpKaIXGOMd19eexCVlL5ZtpGaUoC8cFRKi5jBCvTRBuyEr2wwW7fWumM7NpYEdmC9dPuHpru9skKt7qHsssWGqmLtmzR+m3ePaxgt09Ij/JKF+7GBvWzngBYN3pnsXXPZnGS8dBJu5KVOEvxbPiddiYrcZrTWpbmYqFJwT+4lJU4f8ZDCQbBWL5ODNazZXEurKhB9D8+TZtiehtlQ60Wf43tIVyJaOYIOVqYn6feceIsLauDUfpp+T0Hv9Qdo72HheBXOfF/jJAB2+9/ETMaOdpGqAcxw1IXPlwOEvAz3YH6B9NEHprO/l4QQkJsMaJ1I5Fc1N5u+i4t0rKM0LfZXPQ2IX/TE8g66sk1Ss/vf1yKLw7FAj7ClqFaFmQIUcc838+dAEjmk1vOup9bFNeigJ64F3qoEXnxRfbkbLHz5x0mv6K8x5V6uLQtlmeogWl7Gtc5efF4PB6PpyL+AYIPPUb9sB23AAAAAElFTkSuQmCC")}#toolPanel .close{background-size:cover}#toolPanel .close,#toolPanel .close:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAG2SURBVHgB7dpBboMwEIVhiLquyqLXibhZ6c1QLtIDdEFPAOUtkKIEkMee95zF/FKUKk0FX4xU7LhpoiiKoiiKoqhOP33/gUdTudzzuFjePF2vX+/LMuGBn5tKlZxHm/rGaf005/UA969dlmXobrfvRhiAc9sO969d2rbrxvEv5e9NI/wYDqwc6T2stWQwPsH1YE+jqUIfYXFOqaOLki/prd++H9ZL+QnIvLzPsJ/jODSGzGCkRHtiURYYKdDeWJQNRkw0A4uKwIiBZmFRMRh5oplY5AJGHmg2FrmBUQlagUWuYJSDVmGROxhZ0EosooBRClqNRTQwOkPjWY1FVDA6Qu/FxiI6GKWgFVgkAaMztAqLihYALL3N85LzO+8kI5yyUqFaLqKDLcsyCjQVfPZ/Fs/qlRNEA6fcVNRYLqKALXdQarQ7OOd2UYl2BZfcG6vQbmCPiYAC7QL2nPWw0cVgxhSPiS4CM+ezLHQ2WDF5Z6CzwMqVCm+0GVxjWcYTbQLXwG55oYt2ACDl5P0QLdwBIMMiHGvvS3lL2TsA1NitR7R1B4A5XNrTC2xbepXziKIoiqIoOuwfOs4hnf5I1CMAAAAASUVORK5CYII=")}#toolPanel .undo,#toolPanel .undo-disabled{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAMVSURBVHgB7ZrPbtNAEMa/3bVj3CQUNWmjtqoa7vTEiT4AvbSvyUNwoZyQEOXSikNEJTi0ARqQkBunTuwd1hEtdkOzzl850f5u9nq8/ry7s+MZAwaDwWAwGAxzgmFSVqqbgL2FiHsILhrIORYmoFCqPQsl3+8fCAlZrDlofz9FjuEYE8vdfnEn9hbCLnLOGCO8XhKudSCZrAy28SZyzoiCH68Jlx8QQ/l+iyR+is7FCXJOZqeVWq/JG0gKIkEf8752b8kkOF6vagrvDRgz6kYRjlEKf2JetDYC4FMXY6IVbDkbL6UQdeQIRsxjJJvhTfQBuLoexVYMb96uwGH7yBsMDjFW4Zaok4smut1OVlPNtrTqqWkbIKcQo7KQxSOUy5WsNpoRvoqIFSXjbAe5hQkunR0Kdxrx82qvRhbUG1Rv8pCIOSnjvtNib1Dq/cK8CIKCiFb2CXwzeVoCJ/Cb2m1xhFi6WhauOCTGB/dgwY/hzTeOFiu1o6To/stvr73SeXDNlE7idyl0v3KL1dXd0yNNVLfsMmTvem6RFvXcJrNFYqtkggp+B732j2F2IwiOiUXvNrjt11QHqZEmYIsKxa6uw+nhd7ld3Eo+BzEZqf7Ph1mNKDhGObJeu0HWakFNo1qyJUuH04S4C8b/xQichKDQOxtmM/bXkoqb3/UdRRJpe5gngZOK8OJtSmcyxggnUGuW+COPRDyl+Tk6l+8xVxwrvY7Vc6w+asD3H3RcEyUA+gStBgLkPtNxy/hTekExgpcdI3jZMYKXHSN42TGClx0jeKFYQWngXKs19BN1sQVH6RpXnNfSmSy0YAv20+RxBHmps1lgweslKe7Vo0P7i85qYQXHNeqBk0GgzZpOnvEYRrWqzTGNjI+SgHiusqSp8oqUpLIuLW1ObUaC478E+BH5fPqC0U8Jp4iribjpZSrGz0awW9hTKduZiL1PvyB/c/0a8DJlTGc7pWdMPLJ/xWYuyE+Wpn2I0Pn9v5LMtJAkPVUfPqNO8S3wbaRc+OQ/pg1jFk6r9UQFF59zW7M2GAwGg8FguOMPg6ATjq272toAAAAASUVORK5CYII=");background-size:cover}#toolPanel .undo:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAKwSURBVHgB7ZphbtowFMef7aajjTTxZVJLv2QnGL0BnID1BvQEYydoe4K2N2hPwG4AO8G2Eyz70FFpXyINOiaw356RJlHDcBJIlkT+SfkQO8/4j59fbL8AOBwOh8PhcOSEgG2pHbX4/ssuXQHOfn6GKsMPjt8Jv4F/L7rvQcHhkBLun1wzzm6WyxiHDhScPUhK7SjYE7yPgE2zijH2EQoOS/S0f9IUiH2yClYaYng7H4+q49KL+Qr4yRSLABEHfF8GsZpYI7yYr4DrBEXA8VzOML/oXJtGEEURpMQqWBw2tAu/hWIR0jWUUl3B9DFMYrhZsJ6z2o2LS8hhdjab/IjtYZvnsOeF9J+kdp8cCBR4A89/1YxrsFlwFEYI5DbFpk6i+1Cv1+M8HCtoeeTaCmBAMdlsdBG0vByDlhSCBKpr6npruRwRrtTT90ubffz3MC04OGcDWlwEq5WqKyeP95Ajwj8eGKIj6T29tkXw+EtLioZKYRsRwzXN3PHDxgXkiJR4bhTV+e+Drs0u2Vpai95/cUoONDSrGIPLXDcPi9fR835QH1o2s+SbBwpkcjJqk2vfmlVxfnC38HujA2+sFpCS+fihRwKfRXDaLYWQIxLADJaBzSbZ5mENwj/qAvIOif0yH9uj5E6hQCoE/7pcRHM7gOno279Mthb8X0khOLVLlxUnuOo4wVXHCa46TnDVcYKrjhNcMoKVkg0bB02pBQshAqPIeqRc7hFG7Bj31uxleQXTXnglBcTwg82stIJ1jtoskxKGVjvIEj0Ku4dOOdgFpWnN9MpdnMRaNoL10Qvng3WJ8yxAwFBJjJUSysSluRC9/MRCpICfxU2bljpKL0YWWBsmDztKl6ZESXmzPiWzG3Tb+kxceb9Ok4jVZHpMW8sgaE23/OTB4XA4HA6HIzf+AELL5fDBKGTPAAAAAElFTkSuQmCC")}#toolPanel .confirm{background-size:cover}#toolPanel .confirm,#toolPanel .confirm:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAALrSURBVHgB7ZlNctpAEIV7RPhx8IIjeGviVMEJHG5grxKchcUJQk4QcgI7JzAsAtk5N8CcAKfKga2PwAJVDJQ06Ra2y4hBaIRURlR/O3pGo3makfSeAGAYhmEYhmEYhmEYELBD5O9+mpAyjsF2etbR56aqz84IfjvsfBMSGs8Fx6mpRBuwAyyJJWilFbyBhJMfts/BK5awoafqn+gtjfdsCQyj763jan8fv6s2VMckdkvPxYquty5A/lgldt6eQHL9zoGRhS5O/sDT1LKKVdPv2MQJXi1W3FrFT+V1xydqS/us7H168q8SZIzErHChf1WYZnN9lVhbQOXhsHofZJzErPAsu9fdVCyRCMH5YecKQJY8ZW2xxNYLzg9+XaCxMBercoTW8VRXLLHVgskyorj6UoMjK+iTbyEEWytY6Y8JB2phxRJbKXiVWLKM1lG1CRuw8rVEr4FZOnNiz4ybh7L+vRKWeRgQTW/dzx/roBRML/hUVqIpFwW3kw2V8fvqDcRMmDCgi3JLp9L0oJiLJWRKXLuTiZGwYUAXpWAp8LG/WCnglb+mlYcYoHEljv/yIj/SGhfP6hAhSsGZ6fQSRXqfhLjNoRu1aP8w4J98wqAUPCrXRunJpBK36CjCgC6+4SE3xAlJ9dWnCdGFgZBEFQZ08X0P00kdPLnESSy2yBKZeZo0hCSqMKDLWuPhKzqTu4AQRBkGdAnktGgSAs26a9pfIsB0zb0GUYcBXQJbS/Kvwhanyy2yPjf564kjDOii5aVdt4Xm3Vsn37tOdFxhQBft8OCad0d+9dZJzN6grTQJcYYBXUJ/09r/22lIAcurKgzTOvzYevoZdxjQZaOPeKtESxC/Qdp/hIH/70j4sHTSVxLrnhs2ZP+ufSkN8SVofzcMROyPdYjkM21+0G7iUOcBurbi8Mc6RPLFwyqembRN/fq4D6hXFuvOAyKEvLeQ8kSAcYxbt4D38kiC08tOJs1NfDfDMAzDMAyTBP4D55plBOlQMmwAAAAASUVORK5CYII=")}.__screenshot-lock-scroll{height:100%!important;margin:0;overflow:hidden!important}.ico-panel{border-left:6px solid transparent;border-right:6px solid transparent;border-top:6px solid #fff;height:0;left:23px;position:absolute;top:0;transform:rotate(180deg);width:0;z-index:9999}.ico-panel img{height:100%;width:100%}#optionPanel{background:#fff;border-radius:5px;box-sizing:content-box;height:20px;left:0;padding:10px;position:absolute;top:6px;z-index:9999}#optionPanel .brush-select-panel{float:left;height:20px}#optionPanel .brush-select-panel .item-panel{float:left;height:20px;margin-right:18px;width:20px}#optionPanel .brush-select-panel .item-panel:first-child{margin-left:2px}#optionPanel .brush-select-panel .item-panel:last-child{margin-right:0}#optionPanel .brush-select-panel .brush-small{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAKlJREFUeNrs18EKgkAUhWEnwmW1amObHqKeo0ftOfIh3OSmlba0xXSEK4SICAoz4X/gINwL8sE4C533Pok5myTyAAQIECBAgAAB/jdwO/cFO3dsH3v1qmY2LtWHWr/9KyxQOag3Nf2ZnQ17V6vQR3zp4bqktgv+DWYjuxO3eELKkd0zBmCuNgPzxnbBgZXd1kL9WIslbnAbx38xQIAAAQIECBDgqoFfAQYAhLQbgzDvXkAAAAAASUVORK5CYII=");background-size:cover}#optionPanel .brush-select-panel .brush-small-active,#optionPanel .brush-select-panel .brush-small:active,#optionPanel .brush-select-panel .brush-small:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAALhJREFUeNpi/P//P8NgBkwMgxyMOnDUgaMOHHXgqANHHTjqwFEHDm0HslBqAB+jGIhSBeIOIHaBCu8B4gogvv3p/yuKzGektMEKdKA6kDoBxAJoUh+A2ALowJsDHcVtWBzHABVro9RwaoTgRxCFQ/oLMAR5R3MxAbAHj9yuweDAamiGYMCSSaoHgwNvgHIrEK8D4s9QvA4qdmPAM8loVTfqwFEHjjpw1IGjDhx14KgDRx04pB0IEGAAHeMoHW2kl/cAAAAASUVORK5CYII=")}#optionPanel .brush-select-panel .brush-medium{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAS9JREFUeNrs2EsLgkAQB/BWupQQHXpczbp36/EB6ptH1M2D17RLhx6XQG9lszCBxEa5zoTQDPxvjv52RR1UWZbVqlxOreIlQAEKUID/Dqx/e2BL9d4t0MP0IS7kBkkgZ0iMub82XrMjLdBQGjXTdgO6jRlpC2QDiX51ixVkClkacMbNhyywR/0COIGMLfrG2MsK9C1xeaTPBdTHzgkezHmR6zoFd88lAOpzDDmAHuHrzeMA9giBXQ5ggxDY5ADeq/4tTgmvm3IAL4TAEwcwJgTGHMAdTillK8FzsTwkawLgGkcylm+xXnlQAhcU2T3baWYLCS36QuzlmahzpX/mrCAHnPE+zYRXhO1strzMRK0n5D0OEQNIJzdMPEf+CGHWL3klf7cEKEABClCApeohwADD8zb9WRTsHgAAAABJRU5ErkJggg==");background-size:cover}#optionPanel .brush-select-panel .brush-medium-active,#optionPanel .brush-select-panel .brush-medium:active,#optionPanel .brush-select-panel .brush-medium:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAU9JREFUeNpi/P//P8NgBkwMgxyMOnDUgaMOHHXgSHcgC7EK+RjFsAmzAXEAFFsCsRQQ/wLiJ0B8HojXA/FGqBgK+PT/FVH2MhJb1WFxYCAQdwGxCgGtd4C4HIjXkeNAcqKYGYg7oRaqEKEepGYtVA8zzaIYCbQBcRkZ+mB6ymmZSULIdByyI0NI0UBKGgRliLtALENhxnwKxErANPiL2iEYSgXHgYA0EIfRIooDqFi8BdDCgaZUdKAJLRwoQUUHStLCgb8YBgCQ4sDnVLT3OS0ceImKDjxDCwduoKIDN9DCgauhrRRKwVOoWTTJJEVUcGAhEP+kVV0M8nk3BY7rJiX0yG1uVQLxFDL0TYXqpXmT/y8Q50JbJXeIUH8HWo/nQPWSBChpUcOa/KHQ1rUxtCEAywhnoU3+1XRp8o/26kYdOOrAUQeOOnDUgVgBQIABAPYuSgtJpajwAAAAAElFTkSuQmCC")}#optionPanel .brush-select-panel .brush-big{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAaNJREFUeNrcmMFKw0AQhpOqRdGUCloD2lMv1T6B6RMI4sOK4BM0b1Clh56skFahpVaUaln/wBQkzKYmTbJTB75TSPJlN7uzM7ZSypIc9sYIVuxa0nsdUAcuqIIDUKZrczADExCAJ/CW5OFTNUolaIMGaIGThB80BF3QByoPwVPQptFaJ8JR7YDnrAS3gAfOM/69HoEPFusI7oIrcJzTGngB9+AzjWAod5PBlP5lym+jkqsEt8E1qBW0m4Q2d+A7KljS3OAVKGfRuzzuQkmzWpsG9uQmvTtW0KatxFS0yUEr2ChgUcRFlRy0ghcC0m9LJ+hQXjUdYQqtcIJ1QYeYM07QFSTocoKHggSrnOC+IEGHEywLEtyJyySi4rfgXJDXFyf4LkhwxgmOBQmOOcFAkGDACQ4ECQ44wamQURySC7vNPAgQ7MYdt/pUxJiKCTloBRUV1abCj3YduEwSVvw9A3I9bqHqUl2HSsGiYqSbuY0t3JexR62Po5zkXqn18ZG2N7PsMlxaQptH0TrBs7Jpv/mrMte/bGByx/LiWsBSQ7zgjwADAPqYqQ1c9nN+AAAAAElFTkSuQmCC");background-size:cover}#optionPanel .brush-select-panel .brush-big-active,#optionPanel .brush-select-panel .brush-big:active,#optionPanel .brush-select-panel .brush-big:hover{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAhRJREFUeNrUmLtPAkEQh+/UghCxw06JNuCjJURBK+OjsNVEW4KF6P+iYKGF9rYWhmClKKGg8wGNRu2kA4M25PyNGRKFPb0Fjlsm+SKG3MyXLLezs7phGJrK0acpHgP1D0P6sOyzY2AJRMAE8AEPf1cBz+ABZEAKPMkkLxtv33/1+hJbFOwHayAOZuh5i/WoSBYkwSmo2SG4ABIg0OaqFcAOuLAiaOU36AKHIN0BOY1zpDmnq92XxAsuQcyG33+Mc3tbFaQHr0DQxpc0yDW8soJucAb8XdhJ/FzLLSO4B0Jd3O5CXNOSIL2tUQf25CjX/lOQ/t93sHEkeK81FVznruBUBLgRmApuK9B+42aC1FtnFRCkFjouElyW6K12hs6HkCbBsEKnrLBIcEohwUmR4IhCgj6RoEchwcGeOfL/FKwo5PUuEnxVSPBFJHivkOCdSDCjkOC1SDDF05fTYbBLk+AjuFFAMMsuwm3mQAHB5K/G3DAX02HxtkPjZasz8zQN9mZzcY2Haqdit/HWQdRJaOI/cUDumAd6S1MdnWpzXZTLma2cmWAVrIJiF+SKXKsqe7NQAvMgb6NcnmuUWrn6oKBXaQ4c2SBHOSNcQ2tVkOIDbIHFDi15kXNRzk+Z49Z/keaxYIN3e9m2SM9sco605QlK8oZVaxhTV3iZaGMfpTT8XZmPTAU+hJxr7V4B98KJWsn4EmAAKPJ2SXt/mW0AAAAASUVORK5CYII=")}#optionPanel .right-panel{align-items:center;display:flex;float:left;margin-left:39px}#optionPanel .right-panel .color-panel{background:#fff;border:1px solid #e5e6e5;border-radius:5px;display:flex;flex-wrap:wrap;justify-content:center;position:absolute;right:28px;top:-225px;width:72px}#optionPanel .right-panel .color-panel .color-item{height:20px;margin-bottom:5px;width:62px}#optionPanel .right-panel .color-panel .color-item:first-child{background:#f53440;margin-top:5px}#optionPanel .right-panel .color-panel .color-item:nth-child(2){background:#f65e95}#optionPanel .right-panel .color-panel .color-item:nth-child(3){background:#d254cf}#optionPanel .right-panel .color-panel .color-item:nth-child(4){background:#12a9d7}#optionPanel .right-panel .color-panel .color-item:nth-child(5){background:#30a345}#optionPanel .right-panel .color-panel .color-item:nth-child(6){background:#facf50}#optionPanel .right-panel .color-panel .color-item:nth-child(7){background:#f66632}#optionPanel .right-panel .color-panel .color-item:nth-child(8){background:#989998}#optionPanel .right-panel .color-panel .color-item:nth-child(9){background:#000}#optionPanel .right-panel .color-panel .color-item:nth-child(10){background:#feffff;border:1px solid #e5e6e5}#optionPanel .right-panel .color-select-panel{background:#f53340;border:1px solid #e5e6e5;height:20px;width:62px}#optionPanel .right-panel .pull-down-arrow{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAQCAYAAAABOs/SAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAANNJREFUeNq01TEKwjAUxvHXOAhKJ3Fwc9PVzbWipxCdHLyMV9AD6A2EegRdvYBOnd3E70ELIcT2JU0C/1BI4AeB8pKUhlMiOqAtKijuGqEj2ne61D/jY1V2QZ+IaI7maKywrdETzdAVDSKi/Lp3tGP4hRYRcRPlly1Uech4FgG3onygtEvvwDijNxtqwiHxCp3YUBscAm9E/8FtcBFaB/vgYrQJdsGdUAkswZ1RKVyH6+hDivJKMCTa/CY9DV26DBlX2MTJB/WFK/yEvmjjM05/AgwANuZSRB8r5twAAAAASUVORK5CYII=");background-size:cover;height:8px;margin-left:10px;width:15px}#cutBoxSizePanel{align-items:center;background:rgba(0,0,0,.4);border-radius:3px;color:#fff;display:flex;font-size:14px;height:25px;justify-content:center;width:85px}#cutBoxSizePanel,#textInputPanel{left:0;position:absolute;top:0;z-index:9999}#textInputPanel{border:none;box-sizing:border-box;font-weight:700;margin:0;min-height:20px;min-width:20px;outline:none;padding:0}.hidden-screen-shot-scroll{height:100vh;overflow:hidden;width:100vw}</style></head>
-<div><template shadowrootmode="open"><div id="plasmo-shadow-container" style="z-index: 2147483647; position: absolute;"><div id="plasmo-mount-container" data-v-app="" style="display: flex; position: relative; top: 0px; left: 0px;"></div></div></template></div><body data-new-gr-c-s-check-loaded="14.1354.0" data-gr-ext-installed="">
+</head>
+<body>
 
 <header>
   <div class="container">
     <div class="badge-row">
-      <span class="badge">PRODUCT MANAGER • HEALTHTECH &amp; FINTECH</span>
+      <span class="badge">PRODUCT MANAGER • HEALTHTECH, FINTECH &amp; AI EDTECH</span>
       <span class="badge green">EXECUTIVE MBA — IIT MADRAS</span>
       <span class="badge">PMP &amp; SCRUM CERTIFIED • 10+ YRS IT &amp; PLATFORMS</span>
     </div>
     <h1>Kandasamy Ks</h1>
     <p class="subtitle">Product Manager bridging 10+ years of Healthcare IT &amp; Banking platform leadership with metric-driven discovery, regulatory compliance rigor (RBI V-CIP / NHS / HIPAA), and experimentation-led execution.</p>
     <div class="cta-bar">
-      <a href="https://storage.googleapis.com/prod-gcp-content/NdbGH8aBtjUNmrHaSPHWJVAyzKPRmAfrbRjVdIwe0L3gXB70NswolFCVV8qUUMUg5C60UdrMNCW-Kandasamy_PM_Portfolio_Clean.html#case-studies" class="btn btn-primary">Explore Product Case Studies</a>
-      <a href="https://storage.googleapis.com/prod-gcp-content/NdbGH8aBtjUNmrHaSPHWJVAyzKPRmAfrbRjVdIwe0L3gXB70NswolFCVV8qUUMUg5C60UdrMNCW-Kandasamy_PM_Portfolio_Clean.html#experience" class="btn btn-outline">Domain Impact Highlights</a>
+      <a href="#case-studies" class="btn btn-primary">Explore Product Case Studies</a>
+      <a href="#experience" class="btn btn-outline">Domain Impact Highlights</a>
     </div>
   </div>
 </header>
@@ -160,13 +204,14 @@
     <h2>End-to-End Product Case Studies</h2>
     <p class="sec-desc">Select a capstone below to inspect the Problem Framing, RICE Prioritization, PRD Architecture, A/B Experiment Design, and GTM Rollout.</p>
 
-    <div class="tabs">
-      <button class="tab-btn active" onclick="switchTab('fintech', this)">Capstone 01: Digital Banking V-KYC Onboarding (FinTech)</button>
-      <button class="tab-btn" onclick="switchTab('healthtech', this)">Capstone 02: Outpatient No-Show Revenue Recovery (HealthTech)</button>
+    <div class="tabs" role="tablist" aria-label="Product case studies">
+      <button type="button" class="tab-btn active" id="tab-fintech" role="tab" aria-selected="true" aria-controls="fintech" onclick="switchTab('fintech', this)">Capstone 01: Digital Banking V-KYC Onboarding (FinTech)</button>
+      <button type="button" class="tab-btn" id="tab-healthtech" role="tab" aria-selected="false" aria-controls="healthtech" tabindex="-1" onclick="switchTab('healthtech', this)">Capstone 02: Outpatient No-Show Revenue Recovery (HealthTech)</button>
+      <button type="button" class="tab-btn" id="tab-seekho" role="tab" aria-selected="false" aria-controls="seekho" tabindex="-1" onclick="switchTab('seekho', this)">Capstone 03: Seekho Interview Replay (AI / EdTech)</button>
     </div>
 
     <!-- CASE STUDY 1: FINTECH -->
-    <div id="fintech" class="case-panel active">
+    <div id="fintech" class="case-panel active" role="tabpanel" aria-labelledby="tab-fintech">
       <div class="case-header">
         <div>
           <div class="case-title">Easy Onboarding Through Video KYC (V-KYC v1.1)</div>
@@ -209,7 +254,7 @@
     </div>
 
     <!-- CASE STUDY 2: HEALTHTECH -->
-    <div id="healthtech" class="case-panel">
+    <div id="healthtech" class="case-panel" role="tabpanel" aria-labelledby="tab-healthtech">
       <div class="case-header">
         <div>
           <div class="case-title">Zero-App WhatsApp Outpatient No-Show &amp; Waitlist Recovery</div>
@@ -250,6 +295,188 @@
         </div>
       </div>
     </div>
+    <!-- CASE STUDY 3: AI / EDTECH -->
+    <div id="seekho" class="case-panel" role="tabpanel" aria-labelledby="tab-seekho">
+      <div class="case-header">
+        <div>
+          <div class="case-title">Seekho Interview Replay — From Video Lessons to Demonstrable Skills</div>
+          <p style="color:#94A3B8; font-size:14.5px; margin-top:4px;">Domain: Vernacular EdTech &amp; AI-assisted learning • Independent product proposal • Tamil Nadu</p>
+        </div>
+        <span class="badge green">North Star Target: 20% → 25% Day-7 Skill Demonstration</span>
+      </div>
+      <p class="case-note"><strong>Proposal, not live results:</strong> The 10,000-learner, 90-day pilot, baseline, targets and example outcomes are planning assumptions. Learner needs and competitive gaps remain to be validated.</p>
+
+      <div class="grid-2">
+        <div class="box">
+          <h3>1. Problem &amp; Opportunity Discovery</h3>
+          <ul>
+            <li><strong>ICP wedge:</strong> Tamil-speaking adults in smaller Tamil Nadu cities preparing for their first English-language customer support interview within 14 days.</li>
+            <li><strong>Problem hypothesis:</strong> A learner may understand a short model-answer video but struggle to express a personal example when the question changes.</li>
+            <li><strong>Competitive opportunity:</strong> Bridge viewing to private practice and measurable skill transfer. Check Seekho and English Seekho before building; compare Master and Funda.</li>
+            <li><strong>Discovery:</strong> Observe 12 applicants across three behaviours: avoids speaking, gives vague answers, or repeats scripts.</li>
+          </ul>
+        </div>
+        <div class="box amber">
+          <h3>2. RICE Prioritization &amp; V1 Trade-Offs</h3>
+          <ul>
+            <li><strong>Must-haves:</strong> Private 45-second voice rehearsal (RICE 3,200), retry &amp; playback (2,667), one tailored Tamil AI hint (1,250).</li>
+            <li><strong>Scope:</strong> Five existing lessons, one job role, one coaching language and one retry. Three must-haves cost an estimated 13 person-weeks, before privacy, instrumentation and QA work.</li>
+            <li><strong>Trade-off:</strong> Test the self-check card (RICE 800) as a cheaper alternative; defer adaptive follow-ups (500) unless scripted answers remain a problem.</li>
+            <li><strong>Non-goals:</strong> Live interviews, open-ended chat, accent scores, hiring predictions, permanent recordings or new pricing.</li>
+          </ul>
+        </div>
+        <div class="box green">
+          <h3>3. PRD Architecture &amp; Responsible AI</h3>
+          <ul>
+            <li><strong>Core journey:</strong> Finish lesson → choose practice → consent → record → get one Tamil hint → retry locally → compare and clear. Skipping retains lesson credit.</li>
+            <li><strong>AI constraints:</strong> Feedback evaluates relevance, action and result; never fabricates experiences, scores accents or predicts hiring. Unclear audio gets a replacement attempt, not a guessed hint.</li>
+            <li><strong>Reliability:</strong> Reuse attempt IDs to deduplicate analysis; after 15 seconds offer resend/discard; ignore stale responses after withdrawal.</li>
+            <li><strong>Privacy:</strong> Adults only, opt-in mic access, encrypted transfer, proposed processor deletion within 15 minutes and no training on learner recordings.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>4. A/B Rigor &amp; Four-Stage GTM</h3>
+          <ul>
+            <li><strong>Experiment:</strong> 10,000 eligible learners, randomized 1:1 by account. Blinded day-seven assessment of an unseen prompt; analyse all assigned learners (ITT).</li>
+            <li><strong>Target:</strong> 20% → 25% skill demonstration (+5 percentage points; +25% relative). At 5,000 per arm: 1,000 → 1,250 illustrative successes.</li>
+            <li><strong>Guardrails:</strong> Zero confirmed harmful hints, unauthorized captures or missed deletion deadlines; pause for a lesson-return decline of more than 2 points.</li>
+            <li><strong>Launch:</strong> Bilingual dogfooding → 90-day pilot → 5% / 25% canary → eligible GA. Track day-30 Plus conversion separately.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="artifact-heading">Detailed Product Artifacts</h3>
+      <p class="sec-desc artifact-intro">Expand each section to inspect the product strategy, decision logic and delivery specification.</p>
+      <div class="artifact-list">
+        <details class="artifact">
+          <summary>Product context &amp; competitive teardown</summary>
+          <div class="artifact-body">
+            <p>Seekho's expert-led, topic-based lessons typically last 3–5 minutes. Limited free access and Plus subscriptions support discovery and repeat learning. The proposed feature tests skill transfer, not just video completion.</p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Competitor comparison">
+              <table>
+                <thead><tr><th>Product</th><th>Format &amp; audience</th><th>Access model</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Seekho</strong></td><td>3–5 minute topic-based lessons on English, business and digital skills.</td><td>Limited free viewing; Plus full catalogue.</td></tr>
+                  <tr><td><strong>Master</strong></td><td>2–5 minute Hindi videos on AI, digital skills and communication.</td><td>In-app purchases; standard pricing not verified.</td></tr>
+                  <tr><td><strong>Funda</strong></td><td>60-second tips on spoken English, jobs and everyday tasks.</td><td>Advertised ₹1 unlock; duration and renewal unclear.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="artifact-footnote">Based on the supplied case study's public product and app-store listing review, not a paid-flow audit. Validate whether equivalent practice already exists in Seekho or English Seekho before building.</p>
+          </div>
+        </details>
+        <details class="artifact">
+          <summary>White-space opportunity &amp; breakthrough feature</summary>
+          <div class="artifact-body">
+            <p><strong>Interview Replay:</strong> Offer one optional, private rehearsal at the end of five interview lessons. A learner answers in English, receives one specific hint in Tamil and tries again.</p>
+            <div class="flow-steps">
+              <div><strong>Try</strong><span>“Tell me about a time you helped someone solve a problem.”</span></div>
+              <div><strong>Review</strong><span>One Tamil hint: give an example of what you did and what changed.</span></div>
+              <div><strong>Retry</strong><span>Compare the two answers locally; finish clears recordings and the hint.</span></div>
+            </div>
+            <p><strong>Scale hypothesis:</strong> A 5-point lift across 100,000 eligible learners would yield 5,000 additional day-seven successes. Expansion into other roles or languages requires validated improvement, reliable recognition, local review and acceptable cost per additional success.</p>
+          </div>
+        </details>
+        <details class="artifact">
+          <summary>Discovery &amp; opportunity solution tree (OST)</summary>
+          <div class="artifact-body">
+            <p><strong>JTBD:</strong> When preparing for my first interview, help me practise privately and explain what I did and what changed, so I can show how I solve a customer's problem.</p>
+            <p><strong>Desired outcome:</strong> Increase the share of all assigned learners demonstrating skill on an unseen day-seven prompt from an assumed 20% to 25%.</p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Opportunity solution tree">
+              <table>
+                <thead><tr><th>Opportunity</th><th>Solution hypothesis</th><th>Validation test</th></tr></thead>
+                <tbody>
+                  <tr><td>Start speaking</td><td>Private rehearsal; explain microphone access.</td><td>Compare private and shared settings; investigate device/time barriers.</td></tr>
+                  <tr><td>Improve a vague answer</td><td>One Tamil hint and retry, or a self-check card.</td><td>Compare human-authored hints against a card; assess whether missing detail appears.</td></tr>
+                  <tr><td>Adapt to a new prompt</td><td>Varied prompts; match one real story to multiple questions.</td><td>Compare varied and repeated practice on the unseen day-seven question.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Recruit four learners per behavioural segment, observe unaided answers and follow up on day seven. Prioritize the simplest effective intervention.</p>
+          </div>
+        </details>
+        <details class="artifact">
+          <summary>RICE scoring &amp; MoSCoW release decisions</summary>
+          <div class="artifact-body">
+            <p>Score = quarterly reach × impact × confidence ÷ effort (person-weeks). Reach is a full-rollout estimate across 10,000 eligible learners, not the 5,000-person treatment arm.</p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="RICE prioritization table">
+              <table>
+                <thead><tr><th>Candidate</th><th>Reach</th><th>Impact</th><th>Confidence</th><th>Effort</th><th>Score</th><th>V1</th></tr></thead>
+                <tbody>
+                  <tr><td>Private voice rehearsal</td><td>8,000</td><td>2</td><td>80%</td><td>4</td><td>3,200</td><td>Must</td></tr>
+                  <tr><td>Retry &amp; playback</td><td>5,000</td><td>2</td><td>80%</td><td>3</td><td>2,667</td><td>Must</td></tr>
+                  <tr><td>One Tamil AI hint</td><td>5,000</td><td>3</td><td>50%</td><td>6</td><td>1,250</td><td>Must</td></tr>
+                  <tr><td>Self-check card</td><td>2,000</td><td>0.5</td><td>80%</td><td>1</td><td>800</td><td>Should</td></tr>
+                  <tr><td>Adaptive follow-ups</td><td>2,500</td><td>2</td><td>50%</td><td>5</td><td>500</td><td>Could</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Sensitivity:</strong> If the AI-hint effort doubles to 12 person-weeks, its score falls to 625, below the self-check card. If the card works equally well, reconsider the AI requirement.</p>
+          </div>
+        </details>
+        <details class="artifact">
+          <summary>PRD, Gherkin acceptance criteria &amp; exception handling</summary>
+          <div class="artifact-body">
+            <p><strong>Eligibility:</strong> Adults 18+, first English-language customer support interview within 14 days, Tamil coaching selected. Release treatment only after an eligible lesson; decline or discard without losing credit.</p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Acceptance criteria">
+              <table>
+                <thead><tr><th>Scenario</th><th>Given / When</th><th>Then</th></tr></thead>
+                <tbody>
+                  <tr><td>Private recording</td><td>Eligible adult consents, grants mic access and taps Record.</td><td>Stop at 45 seconds; local playback/discard before submission.</td></tr>
+                  <tr><td>One Tamil hint</td><td>Reliable transcript; feedback analysis succeeds.</td><td>Exactly one actionable suggestion addressing relevance, action or result; no new invented facts.</td></tr>
+                  <tr><td>Retry and finish</td><td>Learner records the single retry.</td><td>Both attempts playable separately; no third attempt; Finish clears audio and hint.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ul class="artifact-guardrails">
+              <li><strong>Failure paths:</strong> Block underage/unknown eligibility at API level; capture nothing when consent or mic access is denied; permit replacement of unclear recordings.</li>
+              <li><strong>Resilience:</strong> Offer resend/discard after timeout, deduplicate by attempt ID, suppress unsafe hints with a reviewed Tamil fallback, stop recording on backgrounding.</li>
+              <li><strong>Data controls:</strong> Clear device audio on discard, finish, withdrawal or 10 minutes of inactivity; delete processor audio/transcripts within 15 minutes of submission, including failures; no raw content in logs, model training or employer sharing.</li>
+              <li><strong>Launch gate:</strong> Bilingual QA and privacy sign-off, vendor deletion verification, withdrawal route and legal review of applicable DPDP obligations.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="artifact">
+          <summary>North Star, AARRR funnel, experiment &amp; launch playbook</summary>
+          <div class="artifact-body">
+            <p><strong>North Star:</strong> Unique learners giving a relevant answer with a concrete action and result on an unseen day-seven prompt ÷ all assigned learners in the cohort. Missing assessments count as no demonstrated success.</p>
+            <div class="case-metrics">
+              <div><strong>5,000</strong><span>Treatment assigned</span></div>
+              <div><strong>4,000</strong><span>Open practice (80%)</span></div>
+              <div><strong>2,500</strong><span>Valid submissions (62.5%)</span></div>
+              <div><strong>1,250</strong><span>Retries (50%)</span></div>
+            </div>
+            <p class="artifact-footnote">Illustrative activation funnel. Expected retries are not the same metric as expected day-seven passes.</p>
+            <p><strong>AARRR:</strong> Acquisition — eligible lesson completers by channel. Activation — opens, valid submissions, hint views and retries. Retention — days 1–7 lesson returns. Referral — lesson-link shares by day 14 (if instrumented). Revenue — day-30 Plus conversion among free users at assignment.</p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Experiment comparison">
+              <table>
+                <thead><tr><th>Experiment</th><th>A: Current lesson</th><th>B: Interview Replay</th></tr></thead>
+                <tbody>
+                  <tr><td>Assigned</td><td>5,000</td><td>5,000</td></tr>
+                  <tr><td>Experience</td><td>Existing lesson ending</td><td>Optional rehearsal, hint and retry</td></tr>
+                  <tr><td>Illustrative day-seven passes</td><td>1,000 (20%)</td><td>1,250 (25%)</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Experiment rigor:</strong> Randomize once by account before offer, balance by lesson and enrolment week, use identical assessment invitations and blinded reviewers. Aim for ≥90% reviewer agreement on a 10% double-scored sample. Report assessment attendance separately; differential attendance may explain part of the lift.</p>
+            <p><strong>Decision rule:</strong> Two-sided 5% significance, 80% power, +5-point MDE (~1,095 per arm minimum by normal approximation); planned 5,000 per arm. Read once after all assessment windows close; investigate SRM at p &lt; 0.01. Advance only if lift ≥5 points, the 95% confidence interval is positive and guardrails pass.</p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Go-to-market rollout">
+              <table>
+                <thead><tr><th>Rollout</th><th>Exposure</th><th>Gate</th></tr></thead>
+                <tbody>
+                  <tr><td>Dogfooding</td><td>30 bilingual staff; fictional answers</td><td>Acceptance, exception, deletion and critical-defect tests pass.</td></tr>
+                  <tr><td>Pilot</td><td>10,000 learners; 90-day enrolment, day-97 final assessment</td><td>Experiment decision rule and ≥90% reviewer agreement.</td></tr>
+                  <tr><td>Canary</td><td>5%, then 25% of newly eligible accounts</td><td>≥99% valid feedback requests within 15 seconds; safety/return checks pass.</td></tr>
+                  <tr><td>GA</td><td>All eligible users across five lessons</td><td>Weekly outcomes and monthly Plus conversion; Tamil help and support ready.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Operational readiness:</strong> Up to 917 reviewer-hours for 10,000 five-minute assessments plus 10% double scoring. On guardrail failure, feature-flag practice off, preserve normal lessons, verify deletion and investigate before re-enabling.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -257,6 +484,7 @@
   <div class="container">
     <h2>Real-World Product &amp; Platform Leadership</h2>
     <p class="sec-desc">Translating 10+ years of Healthcare IT &amp; Enterprise Banking execution into measurable product outcomes.</p>
+    <div class="table-scroll" role="region" aria-label="Career experience" tabindex="0">
     <table>
       <thead>
         <tr>
@@ -278,6 +506,7 @@
         </tr>
       </tbody>
     </table>
+    </div>
   </div>
 </section>
 
@@ -292,6 +521,8 @@
       <span class="skill-pill">North Star Metrics &amp; AARRR Funnels</span>
       <span class="skill-pill">A/B Experimentation, ITT &amp; Guardrail Rigor</span>
       <span class="skill-pill">Competitive Teardowns &amp; GTM Launch Playbooks</span>
+      <span class="skill-pill">AI Feedback Design &amp; Evaluation</span>
+      <span class="skill-pill">Voice Data Privacy &amp; Responsible AI Product Controls</span>
       <span class="skill-pill">RBI V-CIP, NHS &amp; HIPAA Compliance</span>
       <span class="skill-pill">SQL • Python • Agile / Scrum • Stakeholder Alignment</span>
     </div>
@@ -300,39 +531,42 @@
 
 <footer>
   <div class="container">
-    <p><strong>Kandasamy Ks</strong> • Product Manager Portfolio (HealthTech &amp; FinTech) • Available for Senior Product Manager &amp; Product Lead Roles</p>
+    <p><strong>Kandasamy Ks</strong> • Product Manager Portfolio (HealthTech, FinTech &amp; AI EdTech) • Available for Senior Product Manager &amp; Product Lead Roles</p>
     <p style="margin-top:6px; font-size:12.5px;">Note: Candidate contact details intentionally omitted for privacy; connect via LinkedIn or resume header.</p>
   </div>
 </footer>
 
 <script>
-  function switchTab(id, btn) {
-    document.querySelectorAll('.case-panel').forEach(p => p.classList.remove('active'));
-    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-    document.getElementById(id).classList.add('active');
-    btn.classList.add('active');
+  const tabButtons = Array.from(document.querySelectorAll('[role="tab"]'));
+  function switchTab(id, btn, updateHash = true) {
+    const selected = document.getElementById(id);
+    if (!selected || !btn || !selected.classList.contains('case-panel')) return;
+    document.querySelectorAll('.case-panel').forEach(panel => panel.classList.toggle('active', panel === selected));
+    tabButtons.forEach(button => {
+      const active = button === btn;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-selected', String(active));
+      button.tabIndex = active ? 0 : -1;
+    });
+    if (updateHash) history.replaceState(null, '', '#' + id);
   }
+  function selectHash() {
+    const id = location.hash.slice(1);
+    const tab = tabButtons.find(button => button.getAttribute('aria-controls') === id);
+    if (tab) switchTab(id, tab, false);
+  }
+  tabButtons.forEach((button, i) => button.addEventListener('keydown', event => {
+    const keys = ['ArrowLeft', 'ArrowRight', 'Home', 'End'];
+    if (!keys.includes(event.key)) return;
+    event.preventDefault();
+    const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabButtons.length - 1 :
+      (i + (event.key === 'ArrowRight' ? 1 : -1) + tabButtons.length) % tabButtons.length;
+    const target = tabButtons[next];
+    target.focus();
+    switchTab(target.getAttribute('aria-controls'), target);
+  }));
+  window.addEventListener('hashchange', selectHash);
+  selectHash();
 </script>
-
-
-<div data-v-b007cd="" class=""><!----></div><div id="wp-extension" data-id="dpadflhmiohjfhhaehelneimpllfbpcg"></div></body><grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"><template shadowrootmode="open"><style>
-      div.grammarly-desktop-integration {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        padding: 0;
-        margin: -1px;
-        overflow: hidden;
-        clip: rect(0, 0, 0, 0);
-        white-space: nowrap;
-        border: 0;
-        -moz-user-select: none;
-        -webkit-user-select: none;
-        -ms-user-select:none;
-        user-select:none;
-      }
-
-      div.grammarly-desktop-integration:before {
-        content: attr(data-content);
-      }
-    </style><div aria-label="grammarly-integration" role="group" tabindex="-1" class="grammarly-desktop-integration" data-content="{&quot;mode&quot;:&quot;full&quot;,&quot;isActive&quot;:true,&quot;isUserDisabled&quot;:false}"></div></template></grammarly-desktop-integration></html>
+</body>
+</html>
