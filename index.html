@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kandasamy Ks — Product Manager Portfolio | HealthTech, FinTech &amp; AI EdTech</title>
+<title>Kandasamy Ks — Product Manager Portfolio | HealthTech, FinTech, AI EdTech, Autocare &amp; Quick Commerce</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
   :root {
@@ -161,7 +161,7 @@
 <header>
   <div class="container">
     <div class="badge-row">
-      <span class="badge">PRODUCT MANAGER • HEALTHTECH, FINTECH &amp; AI EDTECH</span>
+      <span class="badge">PRODUCT MANAGER • HEALTHTECH, FINTECH, AI EDTECH, AUTOCARE &amp; QUICK COMMERCE</span>
       <span class="badge green">EXECUTIVE MBA — IIT MADRAS</span>
       <span class="badge">PMP &amp; SCRUM CERTIFIED • 10+ YRS IT &amp; PLATFORMS</span>
     </div>
@@ -208,6 +208,9 @@
       <button type="button" class="tab-btn active" id="tab-fintech" role="tab" aria-selected="true" aria-controls="fintech" onclick="switchTab('fintech', this)">Capstone 01: Digital Banking V-KYC Onboarding (FinTech)</button>
       <button type="button" class="tab-btn" id="tab-healthtech" role="tab" aria-selected="false" aria-controls="healthtech" tabindex="-1" onclick="switchTab('healthtech', this)">Capstone 02: Outpatient No-Show Revenue Recovery (HealthTech)</button>
       <button type="button" class="tab-btn" id="tab-seekho" role="tab" aria-selected="false" aria-controls="seekho" tabindex="-1" onclick="switchTab('seekho', this)">Capstone 03: Seekho Interview Replay (AI / EdTech)</button>
+      <button type="button" class="tab-btn" id="tab-carvaidya" role="tab" aria-selected="false" aria-controls="carvaidya" tabindex="-1" onclick="switchTab('carvaidya', this)">Capstone 04: CarVaidya LiveCare (Autocare Marketplace)</button>
+      <button type="button" class="tab-btn" id="tab-zepto" role="tab" aria-selected="false" aria-controls="zepto" tabindex="-1" onclick="switchTab('zepto', this)">Capstone 05: Zepto SmartBasket (Quick Commerce)</button>
+      <button type="button" class="tab-btn" id="tab-smart-refill" role="tab" aria-selected="false" aria-controls="smart-refill" tabindex="-1" onclick="switchTab('smart-refill', this)">Capstone 06: Smart Refill – Chronic Care 30-Day Medication (HealthTech)</button>
     </div>
 
     <!-- CASE STUDY 1: FINTECH -->
@@ -477,6 +480,802 @@
       </div>
     </div>
 
+    <!-- CASE STUDY 4: AUTOCARE / MARKETPLACE -->
+    <div id="carvaidya" class="case-panel" role="tabpanel" aria-labelledby="tab-carvaidya">
+      <div class="case-header">
+        <div>
+          <div class="case-title">CarVaidya LiveCare — Evidence-Backed Repairs &amp; Transparent Billing</div>
+          <p style="color:#94A3B8; font-size:14.5px; margin-top:4px;">Domain: Autocare Marketplace • Independent product proposal • Chennai-first pilot</p>
+        </div>
+        <span class="badge green">Strategic Target: 30% → 45% 180-Day Repeat Bookings</span>
+      </div>
+      <p class="case-note"><strong>Proposal, not live results:</strong> Baselines, volumes, scores, financial projections and experiment results below are assumptions or simulations from the independent December 2026 case study. The North Star is Monthly Verified Service Completions (MVSC); repeat bookings are the strategic outcome.</p>
+
+      <div class="grid-2">
+        <div class="box">
+          <h3>1. Problem &amp; Opportunity Discovery</h3>
+          <ul>
+            <li><strong>ICP wedge:</strong> Time-constrained Chennai owners of out-of-warranty petrol and diesel cars, especially first-time owners unable to visit the garage.</li>
+            <li><strong>Problem hypothesis:</strong> Unexpected repair estimates, limited technical understanding and fragmented records undermine confidence and delay decisions.</li>
+            <li><strong>Competitive wedge:</strong> Trace each billed repair to its diagnostic evidence, item-level consent and completion record. Validate this opportunity against GoMechanic and ACKO Drive.</li>
+            <li><strong>Discovery:</strong> Interview 20 owners, 10 mechanics and 5 garage owners; observe five workshops and test a prototype with 10 owners.</li>
+          </ul>
+        </div>
+        <div class="box amber">
+          <h3>2. RICE Prioritization &amp; V1 Trade-Offs</h3>
+          <ul>
+            <li><strong>Must-haves:</strong> Item-level approval (RICE 7,200), diagnostic video (5,100), completion evidence (4,500) and estimate-to-invoice reconciliation (2,267).</li>
+            <li><strong>Trade-off:</strong> Recorded 30–60-second clips before live consultations (RICE 1,120). Retain billing reconciliation even though it ranks fourth: approval is ineffective without enforcement.</li>
+            <li><strong>Capacity:</strong> 17 estimated person-months for the four must-haves; week 12 is a pilot milestone, not GA.</li>
+            <li><strong>Non-goals:</strong> Continuous streaming, automated diagnosis, EV prediction, subscriptions, insurance automation and national rollout.</li>
+          </ul>
+        </div>
+        <div class="box green">
+          <h3>3. PRD Architecture &amp; Transaction Integrity</h3>
+          <ul>
+            <li><strong>Core journey:</strong> Book &amp; opt in → diagnosis evidence → approve / reject / clarify → authorised repair → completion evidence → matched invoice → payment.</li>
+            <li><strong>Transaction integrity:</strong> Versioned booking/repair IDs, explicit owner authorisation and idempotent decisions. A changed price or scope requires new consent.</li>
+            <li><strong>Acceptance:</strong> A ₹2,999 service plus approved ₹3,500 and ₹800 add-ons totals ₹7,299. An unapproved ₹500 invoice line blocks checkout until corrected.</li>
+            <li><strong>Privacy:</strong> Separate recording consent and purchase approval, encrypted media, role-based access and expiring links.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>4. A/B Rigor &amp; Four-Stage GTM</h3>
+          <ul>
+            <li><strong>Experiment:</strong> 3,100 customers, 1:1 randomisation before opt-in; 30% → 35% 180-day repeat target, 80% power, two-sided 5% significance, ITT analysis.</li>
+            <li><strong>Decision gate:</strong> At least +5 percentage points observed lift, p &lt; 0.05, viable contribution and passing guardrails. The 45% strategic target is separate.</li>
+            <li><strong>Guardrails:</strong> Zero unauthorised charges/privacy breaches; ≤5 min added effort, ≤5% turnaround increase, ≥98% upload success and ≤₹20 video cost per enabled booking.</li>
+            <li><strong>Launch:</strong> Dogfooding → Chennai pilot → controlled canary → qualified Chennai GA; assess Bengaluru only after evidence supports expansion.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="artifact-heading">Detailed Product Artifacts</h3>
+      <p class="sec-desc artifact-intro">Expand each section to inspect the product strategy, decision logic and delivery specification.</p>
+      <div class="artifact-list">
+        <details class="artifact">
+          <summary>Product context &amp; competitive teardown</summary>
+          <div class="artifact-body">
+            <p>CarVaidya helps owners discover workshops, compare estimates and book maintenance, repairs and inspections. LiveCare connects the workshop's evidence to the owner's decision and the final invoice.</p>
+            <div class="table-scroll" role="region" aria-label="Autocare competitor comparison" tabindex="0">
+              <table>
+                <thead><tr><th>Provider</th><th>Pricing model</th><th>Customer experience</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>CarVaidya</strong></td><td>Packages and workshop quotes; inspections from ₹1,199.</td><td>Compare providers and estimates; existing approvals are a starting point.</td></tr>
+                  <tr><td><strong>GoMechanic</strong></td><td>Standard packages; basic service from ₹2,669 in earlier review.</td><td>Pickup, progress updates, photos and service summaries.</td></tr>
+                  <tr><td><strong>ACKO Drive</strong></td><td>Chennai service page advertised ₹2,999; repairs depend on diagnosis.</td><td>App tracking for diagnosis, estimates and replacement parts.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="artifact-footnote">Indicative prices from the supplied case study, not live quotes or equivalent service scopes. Public pages alone cannot establish competitors lack item-level evidence-to-invoice traceability.</p>
+            <p style="color:#CBD5E1;"><strong>Original public references:</strong> <a style="color:var(--cyan);" href="https://www.carvaidya.com/chennai" target="_blank" rel="noopener noreferrer">CarVaidya Chennai</a> · <a style="color:var(--cyan);" href="https://www.carvaidya.com/car-repair-service%2Bin-chennai" target="_blank" rel="noopener noreferrer">Booking &amp; quotations</a> · <a style="color:var(--cyan);" href="https://gomechanic.in/chennai" target="_blank" rel="noopener noreferrer">GoMechanic Chennai</a> · <a style="color:var(--cyan);" href="https://gomechanic.in/car-garage-near-me" target="_blank" rel="noopener noreferrer">Service updates</a> · <a style="color:var(--cyan);" href="https://ackodrive.com/service-centre/chennai" target="_blank" rel="noopener noreferrer">ACKO Drive Chennai</a>.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>White-space opportunity &amp; breakthrough feature</summary>
+          <div class="artifact-body">
+            <p><strong>LiveCare:</strong> One record per repair links the diagnostic clip and explanation to a tax-inclusive estimate, the owner's decision, completion evidence and the matched final invoice. Recorded clips reduce the need for both parties to be available simultaneously.</p>
+            <div class="flow-steps">
+              <div><strong>Understand</strong><span>Mechanic publishes a short clip, issue explanation and itemised price.</span></div>
+              <div><strong>Decide</strong><span>Owner approves, rejects or asks a question; only approved items proceed.</span></div>
+              <div><strong>Verify</strong><span>Compare paired evidence and check every invoice line against authorised work.</span></div>
+            </div>
+            <p><strong>Fictional Chennai owner journey:</strong> Arun books a ₹2,999 service and reviews three additional recommendations.</p>
+            <div class="table-scroll" role="region" aria-label="Illustrative item-level approval" tabindex="0">
+              <table>
+                <thead><tr><th>Item</th><th>Quoted</th><th>Decision</th><th>Authorised</th></tr></thead>
+                <tbody>
+                  <tr><td>Original service</td><td>₹2,999</td><td>Booked</td><td>₹2,999</td></tr>
+                  <tr><td>Brake pads</td><td>₹3,500</td><td>Approve</td><td>₹3,500</td></tr>
+                  <tr><td>AC filter</td><td>₹800</td><td>Approve</td><td>₹800</td></tr>
+                  <tr><td>Interior detailing</td><td>₹1,500</td><td>Decline</td><td>₹0</td></tr>
+                  <tr><td><strong>Total</strong></td><td><strong>₹8,799</strong></td><td>Three items</td><td><strong>₹7,299</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Scale condition:</strong> Keep evidence capture below five minutes per booking, test whether trust increases repeat visits and expand beyond Chennai only after quality and cost gates. Evidence alone cannot prove mechanical necessity or part authenticity; offer disputes and sample audits.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>Discovery &amp; opportunity solution tree (OST)</summary>
+          <div class="artifact-body">
+            <p><strong>Customer JTBD:</strong> When extra work is recommended, help me understand the issue and decide what to pay for before work begins.</p>
+            <p><strong>Workshop JTBD:</strong> Explain the problem once, obtain a clear answer and know which tasks can proceed.</p>
+            <p><strong>Desired outcome:</strong> Increase assumed 180-day repeat bookings from 30% to 45% within 12 months.</p>
+            <div class="table-scroll" role="region" aria-label="Opportunity solution tree" tabindex="0">
+              <table>
+                <thead><tr><th>Opportunity</th><th>Proposed solution</th><th>Validation test</th></tr></thead>
+                <tbody>
+                  <tr><td>Verify diagnosis</td><td>Short clip or annotated photo with explanation</td><td>Compare confidence after video vs text.</td></tr>
+                  <tr><td>Control spending</td><td>Item-level decisions and running total</td><td>Can users reject an item and predict the bill?</td></tr>
+                  <tr><td>Verify completion</td><td>Paired evidence and reconciled invoice</td><td>Can users detect a substituted invoice line?</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Discovery plan:</strong> 20 owners, 10 mechanics, 5 garage owners, 5 workshop observations, 300 public comments, 150 survey respondents and 10 prototype tests. Reconstruct unexpected quotes, observe mechanics' interruptions and trace disputes across records. If price or turnaround better explains churn, reconsider LiveCare before scaling.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>RICE prioritization &amp; MoSCoW release scope</summary>
+          <div class="artifact-body">
+            <p>RICE = quarterly reach × impact × confidence ÷ person-months. Assumed 10,000 eligible bookings per quarter; inputs are estimates.</p>
+            <div class="table-scroll" role="region" aria-label="RICE prioritization" tabindex="0">
+              <table>
+                <thead><tr><th>Candidate</th><th>Reach</th><th>Impact</th><th>Confidence</th><th>Effort</th><th>RICE</th></tr></thead>
+                <tbody>
+                  <tr><td>F2 Item approval</td><td>8,000</td><td>3</td><td>90%</td><td>3</td><td><strong>7,200</strong></td></tr>
+                  <tr><td>F1 Video diagnosis</td><td>8,000</td><td>3</td><td>85%</td><td>4</td><td><strong>5,100</strong></td></tr>
+                  <tr><td>F4 Completion evidence</td><td>7,500</td><td>3</td><td>80%</td><td>4</td><td><strong>4,500</strong></td></tr>
+                  <tr><td>F3 Estimate &amp; invoice</td><td>8,000</td><td>2</td><td>85%</td><td>6</td><td><strong>2,267</strong></td></tr>
+                  <tr><td>F5 Live consultation</td><td>4,000</td><td>2</td><td>70%</td><td>5</td><td>1,120</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ul>
+              <li><strong>Must:</strong> F1–F4; secure access and an audit trail.</li>
+              <li><strong>Should:</strong> Live consultation if clarification demand warrants it; reminders and service milestones.</li>
+              <li><strong>Could:</strong> Multilingual explanations, repair history and part identifiers.</li>
+              <li><strong>Won't in V1:</strong> Continuous streaming, automated diagnosis, EV prediction, subscriptions, insurance/fleet tools and national launch.</li>
+            </ul>
+            <p class="artifact-footnote">17 person-months imply about six full-time contributors at theoretical three-month capacity, plus allowance for research, testing and rollout. Pilot timing is conditional on readiness.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>Core PRD, Gherkin acceptance criteria &amp; data guardrails</summary>
+          <div class="artifact-body">
+            <div class="table-scroll" role="region" aria-label="Functional requirements" tabindex="0">
+              <table>
+                <thead><tr><th>Step</th><th>Required behaviour</th></tr></thead>
+                <tbody>
+                  <tr><td>Book</td><td>Optional recording; opt-out follows standard service. Record no-extra-repair outcome where applicable.</td></tr>
+                  <tr><td>Diagnose</td><td>Upload 30–60 second clip, issue description and item price; link booking ID, repair ID and timestamp; notify owner.</td></tr>
+                  <tr><td>Decide</td><td>Approve, reject or clarify. Log identity, time, amount and estimate version. Clarification stays pending.</td></tr>
+                  <tr><td>Complete</td><td>Perform only authorised work; link completion and diagnostic evidence; allow item-level disputes.</td></tr>
+                  <tr><td>Reconcile</td><td>Match billed items to completed work and approved prices before payment; issue receipt and trust survey.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="flow-steps">
+              <div><strong>Given / When / Then: evidence</strong><span>Given an active booking and 45-second clip for ₹3,500, when submitted with description and price, the owner is notified and the repair remains pending.</span></div>
+              <div><strong>Given / When / Then: partial approval</strong><span>Given the example booking, when the first two add-ons are approved and the third rejected, the authorised total is ₹7,299 and declined work cannot start.</span></div>
+              <div><strong>Given / When / Then: invoice</strong><span>Given ₹7,299 authorised, when an unapproved ₹500 appears, payment is blocked. Notify the advisor; unblock only after all lines match.</span></div>
+            </div>
+            <p><strong>Exceptions &amp; concurrency:</strong> No response never authorises work. A changed scope or price requires renewed approval; reject stale versions. Deduplicate decisions and transactions; retry missing uploads securely, exclude incomplete evidence from MVSC, remove incomplete-work charges, and restrict or redact clips containing unrelated people.</p>
+            <p><strong>Privacy &amp; accountability:</strong> Separate recording and purchase consent; leave add-ons unselected, show itemised tax-inclusive totals and enable grievance handling. Restrict media to the customer, assigned workshop and authorised support. Encrypt media, log access and use expiring links; no raw media in analytics or AI training. Proposed temporary-copy deletion within 24 hours, routine clip deletion after 90 days and dispute/legal holds where required.</p>
+            <p class="artifact-footnote">Before launch, counsel must confirm applicable DPDP commencement, workshop responsibilities, e-commerce grievance obligations and CERT-In reporting/log requirements. Source references from the case study: <a style="color:var(--cyan);" href="https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf" target="_blank" rel="noopener noreferrer">MeitY</a> · <a style="color:var(--cyan);" href="https://consumeraffairs.gov.in/acts-and-rules/consumer-protection" target="_blank" rel="noopener noreferrer">Consumer Affairs</a> · <a style="color:var(--cyan);" href="https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf" target="_blank" rel="noopener noreferrer">CERT-In</a>.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>North Star metrics, scorecard &amp; AARRR funnel</summary>
+          <div class="artifact-body">
+            <p><strong>North Star: Monthly Verified Service Completions (MVSC).</strong> Count unique completed LiveCare bookings with required evidence, valid approvals, matched invoices and no repair dispute within seven days. Assign to completion month and finalise after seven days; qualifying no-add-on inspections count if the original bill matches. Track later complaints and disputed rework separately.</p>
+            <div class="case-metrics">
+              <div><strong>4,536</strong><span>Illustrative monthly verified completions</span></div>
+              <div><strong>45.4%</strong><span>Verified / eligible bookings at future scale</span></div>
+              <div><strong>30% → 45%</strong><span>Strategic 180-day repeat target</span></div>
+              <div><strong>12% → 6%</strong><span>Complaint-rate target</span></div>
+            </div>
+            <div class="table-scroll" role="region" aria-label="Illustrative monthly funnel" tabindex="0">
+              <table>
+                <thead><tr><th>Monthly stage</th><th>Stage rate</th><th>Remaining</th></tr></thead>
+                <tbody>
+                  <tr><td>Eligible → enabled</td><td>60% of 10,000</td><td>6,000</td></tr>
+                  <tr><td>Diagnosis recorded</td><td>90%</td><td>5,400</td></tr>
+                  <tr><td>Authorisations recorded</td><td>95%</td><td>5,130</td></tr>
+                  <tr><td>Completion documented</td><td>95%</td><td>4,874</td></tr>
+                  <tr><td>Invoice matched</td><td>99%</td><td>4,825</td></tr>
+                  <tr><td>Dispute-free after 7 days</td><td>94%</td><td><strong>4,536</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="artifact-footnote">Rounded future-scale example, separate from the quarterly RICE assumptions.</p>
+            <p><strong>Operating inputs:</strong> Opt-in ≥60%, video views ≥75% of recipients, explicit decisions ≥95% of recommendations and median decision time ≤15 min. Outputs: trust score 3.5 → 4.5/5, complaints 12% → 6%, repeat bookings 30% → 45%. Track cancellations and workshop quality.</p>
+            <p><strong>Guardrails:</strong> Zero unauthorised charges or privacy breaches; ≤5 min added work, ≤5% turnaround increase, ≥98% upload success and ≤₹20 video cost per enabled booking.</p>
+            <p><strong>AARRR:</strong> Acquisition: 50,000 visitors × 20% = 10,000 bookings; Activation: 6,000 opt in (track initial evidence views); Retention: 45% repeat within 180 days; Referral: 15% of verified customers share a referral; Revenue: ₹1,500 annual platform revenue/customer, all proposed targets.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>A/B experiment, rollout gates &amp; unit economics</summary>
+          <div class="artifact-body">
+            <p><strong>Design:</strong> Randomise eligible Chennai customers 1:1 before opt-in, with stable customer-level assignment. A receives existing service; B receives the LiveCare offer. Both keep purchase protections. The primary endpoint is the share of all assigned customers completing the index service and another paid eligible booking within 180 days of the scheduled index date. Cancellations count as non-conversions; exclude free rework and duplicates.</p>
+            <p><strong>Power &amp; decision rule:</strong> Plan 1,550 per arm (3,100 total), 80% power, two-sided 5% significance, 5-point MDE (30% → 35%). Check workshop clustering, sample-ratio mismatch, missing events and spillover; predefine the analysis date and use ITT. At 500/week, enrolment takes around seven weeks, plus 180 days' follow-up. Expand only on ≥5 points observed uplift, p &lt; 0.05, guardrails passing and viable contribution.</p>
+            <div class="case-metrics">
+              <div><strong>30%</strong><span>Simulated control — 465/1,550</span></div>
+              <div><strong>36%</strong><span>Simulated treatment — 558/1,550</span></div>
+              <div><strong>+6 pts</strong><span>Illustrative observed uplift</span></div>
+              <div><strong>2.7–9.3 pts</strong><span>Approx. 95% confidence interval</span></div>
+            </div>
+            <p class="artifact-footnote">Simulation only: observed lift clears the five-point gate, but the interval includes gains smaller than five points. This is not measured CarVaidya performance.</p>
+            <div class="table-scroll" role="region" aria-label="Four-stage GTM rollout" tabindex="0">
+              <table>
+                <thead><tr><th>Stage</th><th>Exposure</th><th>Go / no-go gate</th></tr></thead>
+                <tbody>
+                  <tr><td>Dogfooding</td><td>Weeks 9–10; 50 internal journeys at two test sites</td><td>Critical flows, events, access and rollback tested.</td></tr>
+                  <tr><td>Pilot</td><td>Weeks 11–14; 500 invited customers at 5–10 workshops</td><td>≥50% opt-in, ≥85% evidence, ≥4/5 trust; interviews.</td></tr>
+                  <tr><td>Canary</td><td>Week 15 onward; 5% → 10% → 25% → 50% eligibility</td><td>Preserve randomised controls; pause on billing/privacy failures.</td></tr>
+                  <tr><td>GA</td><td>Qualified Chennai sites following mature experiment</td><td>Pass experiment gates; train staff, ready support; assess Bengaluru.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Illustrative contribution model:</strong> 10,000 offered × 6-point lift = 600 incremental bookings. ₹600 contribution per incremental booking (15% of ₹5,000 less ₹150 fulfilment) × 600 = ₹3.60 lakh. Less ₹14 × 6,000 enabled bookings = ₹84,000; net <strong>₹2.76 lakh</strong> over 180 days before fixed costs and additional support. Validate margins and operational costs before expansion.</p>
+            <p><strong>Rollback:</strong> Disable new LiveCare offers while retaining approval and dispute records; preserve standard servicing and investigate critical failures.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- CASE STUDY 5: QUICK COMMERCE -->
+    <div id="zepto" class="case-panel" role="tabpanel" aria-labelledby="tab-zepto">
+      <div class="case-header">
+        <div>
+          <div class="case-title">Zepto SmartBasket — Predictive Grocery Refill &amp; Repeat Order Retention</div>
+          <p style="color:#94A3B8; font-size:14.5px; margin-top:4px;">Domain: Quick Commerce &amp; Consumer Marketplace • Independent product proposal • Chennai-first pilot</p>
+        </div>
+        <span class="badge green">Strategic Target: 40% → 55% 30-Day Reorder Retention</span>
+      </div>
+      <p class="case-note"><strong>Proposal, not live results:</strong> Customer examples, volumes, baselines, RICE scores, targets and experiment outcomes are illustrative planning assumptions from the December 2026 independent case study. No internal Zepto analytics or completed customer interviews are claimed.</p>
+
+      <div class="grid-2">
+        <div class="box">
+          <h3>1. Problem &amp; Opportunity Discovery</h3>
+          <ul>
+            <li><strong>ICP wedge:</strong> Working professionals and dual-income Chennai households with recurring essential purchases and changing schedules.</li>
+            <li><strong>Problem hypothesis:</strong> Milk, idli batter and other staples run out on different schedules. Repeating a fixed basket can cause shortages or unnecessary purchases.</li>
+            <li><strong>Competitive wedge:</strong> Validate flexible, purchase-history-based timing against saved lists, scheduled subscriptions and competitors' reorder flows.</li>
+            <li><strong>Discovery:</strong> 20 interviews, 15 household diaries over 14 days and a 200-person survey; investigate price and stock availability if recurring friction is not validated.</li>
+          </ul>
+        </div>
+        <div class="box amber">
+          <h3>2. RICE Prioritization &amp; V1 Trade-Offs</h3>
+          <ul>
+            <li><strong>Must-haves:</strong> Refill reminders (RICE 36,000), editable suggested basket (27,000) and adaptive controls such as skip, snooze and pause (24,000).</li>
+            <li><strong>Trade-off:</strong> Simple median purchase-interval rules before advanced ML; suggested products never enter checkout without approval.</li>
+            <li><strong>Capacity:</strong> 12 person-months estimated across a 12-week build; confirm staffing and integration readiness before committing.</li>
+            <li><strong>Non-goals:</strong> Automatic ordering/debits, paid membership, generative assistant, shared inventory, advanced ML or nationwide launch. Regional shelf and substitutions are deferred.</li>
+          </ul>
+        </div>
+        <div class="box green">
+          <h3>3. PRD Architecture &amp; Order Integrity</h3>
+          <ul>
+            <li><strong>Journey:</strong> Opt in → predict from fulfilled SKU history → review editable due-item basket → resolve cart overlaps → confirm price, stock and fees → payment → learn after fulfilment.</li>
+            <li><strong>Timing:</strong> Last fulfilled purchase + median gap; require ≥3 purchases of the same SKU within 60 days. Suppress irregular intervals or changed pack sizes.</li>
+            <li><strong>Transaction integrity:</strong> Separate suggestions from active cart; recheck availability, approve price increases and use one order key with payment-status lookup to avoid duplicate orders.</li>
+            <li><strong>Control &amp; privacy:</strong> Independent notification permission, one push/day and three/week, quiet hours and immediate suppression after consent withdrawal.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>4. A/B Rigor &amp; Four-Stage GTM</h3>
+          <ul>
+            <li><strong>Experiment:</strong> 3,600 eligible accounts, 1:1 before opt-in; 30-day repeat order lift from 40% → 45% (5-point MDE, 80% power, two-sided 5% test, ITT).</li>
+            <li><strong>Decision gate:</strong> Observed lift ≥5 points, p &lt; 0.05, adoption ≥10%, non-negative incremental contribution and healthy guardrails. The 55% strategic target is separate.</li>
+            <li><strong>Guardrails:</strong> Zero duplicate/unauthorised orders or consent breaches; push opt-outs ≤5%, order cancellations ≤3%, complaints ≤1%.</li>
+            <li><strong>Launch:</strong> Dogfooding → Chennai pilot → 5/10/25/50% canary → validated Chennai GA, then assess other cities.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="artifact-heading">Detailed Product Artifacts</h3>
+      <p class="sec-desc artifact-intro">Expand each section to inspect the product strategy, decision logic and delivery specification.</p>
+      <div class="artifact-list">
+        <details class="artifact">
+          <summary>Product context &amp; competitive teardown</summary>
+          <div class="artifact-body">
+            <p>SmartBasket is an opt-in concept that estimates when previously purchased essentials are likely to be due. It would provide editable suggestions rather than fixed subscriptions or automatic orders. Offer the feature at no extra charge, keeping ordinary item prices and checkout fees.</p>
+            <div class="table-scroll" role="region" aria-label="Quick-commerce competitor comparison" tabindex="0">
+              <table>
+                <thead><tr><th>Service</th><th>Value &amp; pricing model</th><th>Implication for SmartBasket</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Zepto</strong></td><td>On-demand groceries including fresh batter; applicable checkout charges.</td><td>Build on familiar brands, stock and checkout.</td></tr>
+                  <tr><td><strong>Blinkit</strong></td><td>Immediate shopping, store-specific delivery charges; FAQ rules out rescheduling placed orders.</td><td>Allow shoppers to postpone a suggestion before ordering.</td></tr>
+                  <tr><td><strong>BB Daily</strong></td><td>Wallet-funded scheduled essentials with vacation pauses; FAQ lists ₹5 for Chennai milk-only deliveries.</td><td>Test whether flexible reminders suit changing routines.</td></tr>
+                  <tr><td><strong>Country Delight</strong></td><td>Custom fresh-essential subscriptions with vacation mode; local prices need verification.</td><td>A pause button alone is insufficient differentiation.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="artifact-footnote">Public product references in the supplied case study; service terms and prices are not verified live. Confirm current competitor flows before asserting a capability gap.</p>
+            <p><strong>Original public references:</strong> <a style="color:var(--cyan);" href="https://www.zepto.com/s/terms-of-service" target="_blank" rel="noopener noreferrer">Zepto terms</a> · <a style="color:var(--cyan);" href="https://www.zepto.com/buy-idli-dosa-batter" target="_blank" rel="noopener noreferrer">Batter catalogue</a> · <a style="color:var(--cyan);" href="https://blinkit.com/faq" target="_blank" rel="noopener noreferrer">Blinkit FAQ</a> · <a style="color:var(--cyan);" href="https://www.bbdaily.com/faq.html" target="_blank" rel="noopener noreferrer">BB Daily FAQ</a> · <a style="color:var(--cyan);" href="https://countrydelight.in/" target="_blank" rel="noopener noreferrer">Country Delight</a>.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>White-space opportunity &amp; breakthrough feature</summary>
+          <div class="artifact-body">
+            <p><strong>SmartBasket:</strong> An editable, timely grocery suggestion assembled from household reorder rhythms. The opportunity is to reduce the mental effort of deciding which essentials are due, not merely repeat the last order.</p>
+            <div class="flow-steps">
+              <div><strong>Anticipate</strong><span>Use prior fulfilled SKU purchases to estimate the next reorder date.</span></div>
+              <div><strong>Review</strong><span>Suggest due items; adjust quantity, remove, snooze, skip or pause.</span></div>
+              <div><strong>Confirm</strong><span>Revalidate stock, price and fees at checkout; order only after approval.</span></div>
+            </div>
+            <p><strong>Illustrative Chennai breakfast basket:</strong> Suggestion prepared on 16 December for items estimated due on 17 December.</p>
+            <div class="table-scroll" role="region" aria-label="Illustrative grocery basket" tabindex="0">
+              <table>
+                <thead><tr><th>Item</th><th>Last bought</th><th>Typical interval</th><th>Suggestion</th></tr></thead>
+                <tbody>
+                  <tr><td>Milk, 1 L</td><td>16 Dec</td><td>1 day</td><td>Include · ₹48</td></tr>
+                  <tr><td>Eggs, 6</td><td>12 Dec</td><td>5 days</td><td>Include · ₹54</td></tr>
+                  <tr><td>Idli batter, 1 kg</td><td>14 Dec</td><td>3 days</td><td>Include · ₹110</td></tr>
+                  <tr><td>Curd, 400 g</td><td>15 Dec</td><td>2 days</td><td>Include · ₹41</td></tr>
+                  <tr><td>Filter coffee</td><td>6 Dec</td><td>30 days</td><td>Leave out</td></tr>
+                  <tr><td colspan="3"><strong>Estimated subtotal before fees</strong></td><td><strong>₹253</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Removing curd reduces the suggested subtotal to ₹212 before itemised charges. The customer must approve the final total. Compare against a simple saved list; purchases made elsewhere may make Zepto history an unreliable predictor.</p>
+            <p><strong>Scale:</strong> Start with Chennai staples, reuse timing rules across validated stores and expand only after checking local pack sizes, stock and delivery capacity. Longer-cycle categories need additional history.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>Discovery &amp; opportunity solution tree (OST)</summary>
+          <div class="artifact-body">
+            <p><strong>Customer JTBD:</strong> When my week gets busy, help me work out which staples I will need soon so I can finish shopping quickly and avoid buying things I already have.</p>
+            <p><strong>Desired outcome:</strong> Raise assumed 30-day reorder retention from 40% to 55% over six months.</p>
+            <div class="table-scroll" role="region" aria-label="Root-cause discovery segments" tabindex="0">
+              <table>
+                <thead><tr><th>Segment</th><th>Root-cause hypothesis</th><th>Evidence to seek</th></tr></thead>
+                <tbody>
+                  <tr><td>Busy professionals</td><td>Notice shortages only while preparing meals.</td><td>Compare diary stockouts with previous purchase date.</td></tr>
+                  <tr><td>Dual-income households</td><td>One person purchases elsewhere; the list becomes stale.</td><td>Identify who purchased each item and where.</td></tr>
+                  <tr><td>Routine shoppers</td><td>Items run out on different days; repeating a basket wastes time.</td><td>Observe edits and time spent rebuilding baskets.</td></tr>
+                  <tr><td>Brand loyalists</td><td>Familiar packs are unavailable or difficult to find.</td><td>Separate failed searches, stockouts and price objections.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-scroll" role="region" aria-label="Opportunity solution tree" tabindex="0">
+              <table>
+                <thead><tr><th>Opportunity</th><th>Candidate solution</th><th>Validation test</th></tr></thead>
+                <tbody>
+                  <tr><td>Anticipate shortages</td><td>Timed prompt or manual reminder</td><td>Backtest timing vs weekly reminder.</td></tr>
+                  <tr><td>Shop faster</td><td>Suggested basket or saved list</td><td>Time 15 shoppers using both prototypes.</td></tr>
+                  <tr><td>Avoid excess purchases</td><td>Skip, snooze, pause</td><td>Simulate travel and check what resumes.</td></tr>
+                  <tr><td>Find familiar brands</td><td>Local shelf or brand ranking</td><td>Audit store-level search and availability.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Discovery gate:</strong> Conduct 20 interviews about the last order, 15 two-week household diaries and a 200-person survey. If fewer than 12 interviewees report recurring friction, investigate stock and price before investing in prediction.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>RICE prioritization &amp; MoSCoW release scope</summary>
+          <div class="artifact-body">
+            <p>RICE = quarterly reach × impact × confidence ÷ person-months. Assume 100,000 eligible accounts per quarter; feature reach overlaps. Impact: 3 massive, 2 high, 1 medium. All inputs are planning estimates.</p>
+            <div class="table-scroll" role="region" aria-label="RICE prioritization" tabindex="0">
+              <table>
+                <thead><tr><th>Candidate</th><th>Reach</th><th>Impact</th><th>Confidence</th><th>Effort</th><th>RICE</th></tr></thead>
+                <tbody>
+                  <tr><td>F1 Refill reminders</td><td>80,000</td><td>3</td><td>60%</td><td>4</td><td><strong>36,000</strong></td></tr>
+                  <tr><td>F2 Suggested basket</td><td>75,000</td><td>3</td><td>60%</td><td>5</td><td><strong>27,000</strong></td></tr>
+                  <tr><td>F3 Adaptive controls</td><td>60,000</td><td>2</td><td>60%</td><td>3</td><td><strong>24,000</strong></td></tr>
+                  <tr><td>F4 Regional discovery</td><td>45,000</td><td>1</td><td>60%</td><td>4</td><td>6,750</td></tr>
+                  <tr><td>F5 Substitutions</td><td>35,000</td><td>1</td><td>40%</td><td>5</td><td>2,800</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ul>
+              <li><strong>Must (V1):</strong> F1–F3 ship together: identify potential need, prepare editable basket and support correcting timing or stopping unwanted prompts.</li>
+              <li><strong>Should (V1.1):</strong> Regional shelf if search tests show friction. Previously purchased regional items remain eligible in V1.</li>
+              <li><strong>Could (V2):</strong> Substitutions if availability materially reduces conversion; require accurate matching and explicit approval.</li>
+              <li><strong>Won't (V1):</strong> Automatic orders/debits, paid membership, generative assistant, advanced ML, shared inventory, connected appliances, budgeting dashboard or nationwide rollout.</li>
+            </ul>
+            <p><strong>12-week build:</strong> Weeks 1–4 discovery, consent and order history; weeks 5–8 timing, reminder and basket services; weeks 9–12 adaptive controls, checkout, analytics and acceptance testing. Total estimated effort: 12 person-months, subject to confirmed staffing and integrations.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>Core PRD, Gherkin acceptance criteria &amp; data guardrails</summary>
+          <div class="artifact-body">
+            <p>Eligible authenticated Android/iOS users in serviceable Chennai pilot areas. SmartBasket stays disabled until affirmative opt-in; push permission is separate.</p>
+            <div class="table-scroll" role="region" aria-label="Functional requirements" tabindex="0">
+              <table>
+                <thead><tr><th>Step</th><th>System behaviour</th><th>Customer choice</th></tr></thead>
+                <tbody>
+                  <tr><td>Activate</td><td>Explain purchase-history use; record consent and check eligibility.</td><td>Enable or continue ordinary shopping.</td></tr>
+                  <tr><td>Predict</td><td>At least 3 fulfilled purchases of same SKU within 60 days; exclude cancelled or fully refunded orders.</td><td>See why an item appears.</td></tr>
+                  <tr><td>Prepare</td><td>Group items due within 24 hours; local stock and price check; suggestions separate from active cart.</td><td>Review, skip or snooze.</td></tr>
+                  <tr><td>Adapt</td><td>Recalculate after changes; persist removals and exclude excluded products from future baskets.</td><td>Alter quantity, remove, pause or disable.</td></tr>
+                  <tr><td>Checkout</td><td>Resolve cart overlaps and recheck stock, prices and fees.</td><td>Approve final total or exit.</td></tr>
+                  <tr><td>Learn</td><td>Update intervals after fulfilment; recheck pending reminders before dispatch.</td><td>Correct future timing.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Pilot timing rule:</strong> Median inter-purchase interval + most recent fulfilled purchase date. Batter bought on 1, 4, 7, 11 and 14 December has gaps of 3, 3, 4 and 3 days; median 3, so next estimated date is 17 December. Suppress suggestions if a recent gap differs from median by &gt;50% or pack size changes. Backtest this threshold; purchase intervals are not actual inventory.</p>
+            <div class="flow-steps">
+              <div><strong>Given / When / Then: reminder</strong><span>Given opted-in shopper and batter history, when engine runs at 10 am on 16 Dec with no new purchase, send one reminder for 17 Dec within cap and suppress retries.</span></div>
+              <div><strong>Given / When / Then: checkout</strong><span>Given ₹253 before fees, when ₹41 curd is removed, show ₹212 plus fees. Confirm payment and create exactly one order even after a double-tap.</span></div>
+              <div><strong>Given / When / Then: pause</strong><span>Given reminder scheduled for 18 Dec, when paused 17–24 Dec inclusive, suppress all reminders and recalculate 25 Dec without replaying expired prompts.</span></div>
+            </div>
+            <p><strong>Edge cases:</strong> Exclude out-of-stock items; disable empty checkout. Request renewed approval for price increases. On payment timeout, look up status before retry and reuse order key. Limit pushes to one/day and three per rolling week; quiet hours 9 pm–8 am. Skip lasts the current cycle. Withdrawal stops personalisation and queued reminders immediately.</p>
+            <p><strong>Privacy &amp; dependencies:</strong> Pseudonymous IDs, SKU, dates, quantities, fulfilment status and service area; encrypted data, restricted access, audited consent, derived-profile deletion per retention policy. Exclude known minors, card data, PINs and sensitive inferences. Require affirmative purchase consent without hidden additions or fees. Dependencies: consent, history, local catalogue, pricing, inventory, notifications, checkout and payment status; preserve normal shopping if suggestions fail.</p>
+            <p class="artifact-footnote">Legal review must validate applicable obligations at launch. Original references: <a style="color:var(--cyan);" href="https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf" target="_blank" rel="noopener noreferrer">E-Commerce Rules</a> · <a style="color:var(--cyan);" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=1988681" target="_blank" rel="noopener noreferrer">CCPA dark pattern guidelines</a> · <a style="color:var(--cyan);" href="https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf" target="_blank" rel="noopener noreferrer">DPDP commencement notification</a>.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>North Star metrics, scorecard &amp; AARRR funnel</summary>
+          <div class="artifact-body">
+            <p><strong>North Star:</strong> Monthly fulfilled SmartBasket orders per eligible account. Use accounts as a household proxy; include non-adopters in the denominator. At 20% adoption and four fulfilled SmartBasket orders per adopter, 80,000 orders / 100,000 eligible accounts = 0.80.</p>
+            <div class="case-metrics">
+              <div><strong>0.80</strong><span>Illustrative monthly SmartBasket orders per eligible account</span></div>
+              <div><strong>40% → 55%</strong><span>30-day reorder retention target</span></div>
+              <div><strong>6 → 9</strong><span>Monthly orders per active customer</span></div>
+              <div><strong>5 → 2 min</strong><span>Recurring shopping time target</span></div>
+            </div>
+            <p><strong>Inputs:</strong> 20% opt in; ≥75% of predictions within one day of observed reorder on held-out data; ≥25% of reviewed baskets convert. <strong>Outputs:</strong> 30-day retention 40% → 55%, order frequency 6 → 9, average order value ₹450 → ₹500, shopping time 5 → 2 min.</p>
+            <p><strong>Guardrails:</strong> Zero duplicate or unauthorised orders and consent breaches; monthly push opt-outs ≤5% of enabled users, cancellations ≤3% of orders, complaints ≤1%. Monitor contribution per assigned account, not SmartBasket orders alone.</p>
+            <div class="table-scroll" role="region" aria-label="Illustrative AARRR funnel" tabindex="0">
+              <table>
+                <thead><tr><th>Stage</th><th>Metric / illustrative scale</th></tr></thead>
+                <tbody>
+                  <tr><td>Acquisition</td><td>70,000 of 100,000 eligible accounts discover SmartBasket.</td></tr>
+                  <tr><td>Activation</td><td>20,000 opt in; 6,000 complete first SmartBasket order within 30 days.</td></tr>
+                  <tr><td>Retention</td><td>3,000 of those first purchasers repeat within 30 days.</td></tr>
+                  <tr><td>Referral</td><td>300 share via existing channels.</td></tr>
+                  <tr><td>Revenue</td><td>Compare total contribution across all assigned accounts, including non-referrers.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="artifact-footnote">Funnel, North Star example and strategic output metrics are illustrative and use different denominators. The strategic repeat rate includes eligible accounts, not only SmartBasket purchasers.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>A/B experiment, rollout gates &amp; unit economics</summary>
+          <div class="artifact-body">
+            <p><strong>Design:</strong> Randomise 3,600 eligible accounts 1:1 after a qualifying order, before opt-in. Control retains ordinary experience, treatment receives SmartBasket offer; equivalent pricing and promos. Enrol for 14 days and follow each account for 30 days, freezing analysis after day 44.</p>
+            <p><strong>Primary metric:</strong> Share of all assigned accounts making another fulfilled Zepto order within 30 days. Use ITT (including opt-outs); check sample ratio mismatch and missing events. Target a five-percentage-point lift (40% → 45%), 80% power, two-sided 5% significance; approximate minimum 1,532 per arm before buffer, planned 1,800 per arm.</p>
+            <div class="case-metrics">
+              <div><strong>40%</strong><span>Simulated control — 720/1,800</span></div>
+              <div><strong>47%</strong><span>Simulated treatment — 846/1,800</span></div>
+              <div><strong>+7 pts</strong><span>Observed illustrative lift, +126 retained accounts</span></div>
+              <div><strong>3.8–10.2 pts</strong><span>Approximate 95% confidence interval</span></div>
+            </div>
+            <p class="artifact-footnote">Simulation only; the interval includes uplift below the five-point business target. At 20% uptake, a five-point overall lift would imply a 25-point adopter effect if non-adopters were unaffected.</p>
+            <p><strong>GTM wedge:</strong> Tamil and English entry points via order history and post-delivery messaging; normal shopping remains available at every stage.</p>
+            <div class="table-scroll" role="region" aria-label="Four-stage GTM rollout" tabindex="0">
+              <table>
+                <thead><tr><th>Stage</th><th>Exposure</th><th>Go / no-go gate</th></tr></thead>
+                <tbody>
+                  <tr><td>Dogfooding</td><td>Weeks 13–14; 100 consenting staff after 12-week build</td><td>Critical tests pass, analytics ≥99% accurate, P95 load ≤2 sec, no critical defects.</td></tr>
+                  <tr><td>Pilot</td><td>Weeks 15–21; 3,600-account Chennai experiment</td><td>Observed lift ≥5 points, p &lt;0.05, adoption ≥10%, non-negative incremental contribution, healthy guardrails.</td></tr>
+                  <tr><td>Canary</td><td>Weeks 22–25; 5% → 10% → 25% → 50% eligible</td><td>Availability ≥99.9%, fulfilment ≥98%, no critical incidents.</td></tr>
+                  <tr><td>GA</td><td>Week 26 onward; validated Chennai areas</td><td>Mature 30-day cohorts, positive contribution, verified local inventory and delivery capacity before expansion.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Illustrative scale economics:</strong> 10 lakh eligible accounts × 20% adoption × 2 incremental orders/adopter/month = 4 lakh extra orders/month. At ₹450/order, <strong>₹18 crore additional monthly GMV</strong> (₹216 crore annualised). At ₹25 incremental contribution/order, <strong>₹12 crore annual contribution</strong> before fixed costs.</p>
+            <p><strong>Contribution per incremental order:</strong> ₹81 gross margin − ₹35 fulfilment − ₹5 payment − ₹8 promotion − ₹3 technology − ₹5 support = ₹25. If half the orders are cannibalised from ordinary checkout, estimated incremental gain halves under unchanged costs. This is a scenario, not a forecast.</p>
+            <p><strong>Rollback:</strong> Stop affected flows immediately for privacy/payment failures, disable reminders, reconcile pending transactions and preserve ordinary shopping. Resume from last stable stage after testing the fix.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- CASE STUDY 6: HEALTHTECH / DIGITAL PHARMACY -->
+    <div id="smart-refill" class="case-panel" role="tabpanel" aria-labelledby="tab-smart-refill">
+      <div class="case-header">
+        <div>
+          <div class="case-title">Smart Refill — Chronic Care 30-Day Medication Refill &amp; Adherence Platform</div>
+          <p style="color:#94A3B8; font-size:14.5px; margin-top:4px;">Domain: Digital Pharmacy &amp; Chronic Care • Independent Product PRD &amp; GTM Spec v1.0 • Tier-1 and Tier-2 India</p>
+        </div>
+        <span class="badge green">North Star Target: 55% → 70% On-Time Platform Refills</span>
+      </div>
+      <p class="case-note"><strong>Proposal, not live results:</strong> The supplied Smart Refill PRD uses a scenario of 50,000 eligible patients and a 55% baseline. The segment allocations, experiment results, costs and projections are planning assumptions or simulations. Platform refill delivery measures medicine availability, not medication consumption or clinical adherence.</p>
+
+      <div class="grid-2">
+        <div class="box">
+          <h3>1. Problem &amp; Root-Cause Discovery</h3>
+          <ul>
+            <li><strong>Baseline:</strong> 50,000 eligible patients; 27,500 on-time refills and 22,500 missed or late platform refill cycles (45%).</li>
+            <li><strong>Objective:</strong> Reach 35,000 timely deliveries per cycle within the proposed 90-day programme, recovering 7,500 missed cycles (one third).</li>
+            <li><strong>ICP wedge:</strong> Existing chronic-care patients who missed ≥1 of their last 3 refills; consented caregivers as a secondary segment.</li>
+            <li><strong>Discovery:</strong> Hypotheses include forgetfulness, checkout friction, affordability, medication concerns, caregiver coordination and fulfilment. Distinguish external purchases and changed treatment from true missed supply.</li>
+          </ul>
+        </div>
+        <div class="box amber">
+          <h3>2. RICE Prioritization &amp; V1 Scope</h3>
+          <ul>
+            <li><strong>Must-haves:</strong> T−5 generic WhatsApp reminder + authenticated prefilled cart (RICE 17,850), verified expiry renewal nudge (7,200) and controlled opt-in recurring refill (5,400).</li>
+            <li><strong>Trade-off:</strong> Defer standalone countdown (6,750) because the reminder provides timing; test approval-led recurring refill instead.</li>
+            <li><strong>Capacity:</strong> 10 estimated person-months for core interventions before shared controls; pharmacy, messaging and payment integration readiness gates launch.</li>
+            <li><strong>Non-goals:</strong> Automated dosage advice, autonomous prescription renewal, automatic substitutions, credit underwriting or debits without explicit approval.</li>
+          </ul>
+        </div>
+        <div class="box green">
+          <h3>3. PRD Architecture, Safety &amp; Idempotency</h3>
+          <ul>
+            <li><strong>Lifecycle:</strong> Confirm delivery → calculate next due date T → T−5 cue → authenticated cart → purchase intent → pharmacist verification → reserve stock → payment → dispatch → confirmed delivery.</li>
+            <li><strong>Transaction integrity:</strong> Atomic uniqueness by patient, prescription and refill cycle; reuse payment attempt keys, deduplicate callbacks and fulfilment.</li>
+            <li><strong>Patient control:</strong> Separate subscription status and per-cycle approval. Request approval ≥24 hours before debit, recheck price/consent/stock/eligibility and stop on expiry or withdrawal.</li>
+            <li><strong>Clinical/privacy guardrails:</strong> Pharmacist review, prescription eligibility and dispensing checks; generic notification previews with secure sign-in. No automatic clinical decisions.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>4. A/B Rigor &amp; Four-Stage GTM</h3>
+          <ul>
+            <li><strong>Experiment:</strong> 10,000 patients (5,000 per arm), blocked 1:1 randomisation by city tier, prior timeliness and due week; 3-point MDE, 80% power, two-sided 5% significance, ITT.</li>
+            <li><strong>Decision gate:</strong> Positive significant lift ≥3 points, positive projected contribution and healthy guardrails. The 70% strategic target is distinct.</li>
+            <li><strong>Guardrails:</strong> Cancellation/return rate &lt;2%; zero confirmed clinical, dispensing, privacy or payment-integrity incidents.</li>
+            <li><strong>Launch:</strong> Synthetic dogfooding → controlled pilot → cumulative canary → eligible GA, preserving randomised controls and operating safe-stop authority.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="artifact-heading">Detailed Product Artifacts</h3>
+      <p class="sec-desc artifact-intro">Expand the sections to inspect the PRD, clinical and technical decision rules, measurement definitions, and operational launch plan.</p>
+      <div class="artifact-list">
+        <details class="artifact">
+          <summary>Discovery, 5 Whys &amp; opportunity solution tree (OST)</summary>
+          <div class="artifact-body">
+            <p><strong>Problem:</strong> 22,500 of 50,000 patients do not receive a timely refill through the platform. Determine whether the underlying barrier is delay, an external purchase, altered treatment, an incorrect due date or an unmet supply need before designing interventions.</p>
+            <div class="table-scroll" role="region" aria-label="Missed refill root-cause hypothesis" tabindex="0">
+              <table>
+                <thead><tr><th>Primary barrier</th><th>Hypothesised share / patients</th><th>Root-cause hypothesis</th></tr></thead>
+                <tbody>
+                  <tr><td>Forgetfulness</td><td>35% · 7,875</td><td>Loss of supply tracking across multiple dates; no timely cue.</td></tr>
+                  <tr><td>Checkout friction</td><td>25% · 5,625</td><td>Repeated setup and search; prior order hard to reuse.</td></tr>
+                  <tr><td>Affordability</td><td>15% · 3,375</td><td>Unexpected cost and payment timing.</td></tr>
+                  <tr><td>Medication concerns</td><td>10% · 2,250</td><td>Uncertainty and no immediate qualified clinical handoff.</td></tr>
+                  <tr><td>Caregiver reliance</td><td>10% · 2,250</td><td>Caregivers unaware of due date; no delegated coordination.</td></tr>
+                  <tr><td>Fulfilment</td><td>5% · 1,125</td><td>Stock or delivery delays; upcoming refill demand omitted.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="artifact-footnote">Illustrative allocation of the missed cohort, not observed survey results.</p>
+            <p><strong>Patient JTBD:</strong> When supply runs low, help me review the price and reorder my prescribed medicines quickly so I receive the next supply on time.</p>
+            <p><strong>Caregiver JTBD:</strong> When my parents authorise me to help, show what is due and delivered so I can coordinate payment remotely without duplicating an order.</p>
+            <div class="table-scroll" role="region" aria-label="Opportunity solution tree" tabindex="0">
+              <table>
+                <thead><tr><th>Opportunity</th><th>Candidate solution</th><th>Validation experiment</th></tr></thead>
+                <tbody>
+                  <tr><td>Missed timing</td><td>T−5 reminder</td><td>Compare reminder timing.</td></tr>
+                  <tr><td>Repeat entry</td><td>Prefilled cart</td><td>Compare checkout flows.</td></tr>
+                  <tr><td>Budget surprise</td><td>Advance cost preview</td><td>Test estimates.</td></tr>
+                  <tr><td>Uncertainty</td><td>Qualified clinical handoff</td><td>Track resolution.</td></tr>
+                  <tr><td>Shared care</td><td>Delegated access</td><td>Consent-based pilot.</td></tr>
+                  <tr><td>Late stock</td><td>Early stock check</td><td>Compare matched sites.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Days 1–14:</strong> Review 90 days of events; interview 24 patients and 10 caregivers; survey 500 across city tiers. Record one primary barrier per eligible cycle alongside secondary reasons.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>RICE prioritization &amp; MoSCoW scope lock</summary>
+          <div class="artifact-body">
+            <p>RICE = 90-day reach × impact × confidence ÷ person-months. Reach is unique per feature and may overlap; impact 0.5–3. All inputs are planning judgement pending discovery.</p>
+            <div class="table-scroll" role="region" aria-label="Smart Refill RICE prioritization" tabindex="0">
+              <table>
+                <thead><tr><th>Candidate</th><th>Reach</th><th>Impact</th><th>Confidence</th><th>Effort</th><th>RICE</th></tr></thead>
+                <tbody>
+                  <tr><td>T−5 WhatsApp + cart</td><td>21,000</td><td>3</td><td>85%</td><td>3</td><td><strong>17,850</strong></td></tr>
+                  <tr><td>Expiry renewal nudge</td><td>9,000</td><td>2</td><td>80%</td><td>2</td><td><strong>7,200</strong></td></tr>
+                  <tr><td>Medicine countdown</td><td>18,000</td><td>1</td><td>75%</td><td>2</td><td>6,750</td></tr>
+                  <tr><td>Opt-in auto-refill</td><td>12,000</td><td>3</td><td>75%</td><td>5</td><td><strong>5,400</strong></td></tr>
+                  <tr><td>Advance cost preview</td><td>10,000</td><td>1</td><td>75%</td><td>2</td><td>3,750</td></tr>
+                  <tr><td>Caregiver ordering</td><td>6,000</td><td>2</td><td>70%</td><td>4</td><td>2,100</td></tr>
+                  <tr><td>Loyalty rewards</td><td>15,000</td><td>0.5</td><td>60%</td><td>3</td><td>1,500</td></tr>
+                  <tr><td>Expanded pharmacist help</td><td>4,500</td><td>2</td><td>70%</td><td>5</td><td>1,260</td></tr>
+                  <tr><td>Inventory forecasting</td><td>5,000</td><td>2</td><td>65%</td><td>8</td><td>813</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ul>
+              <li><strong>Must:</strong> Generic T−5 WhatsApp cue and authenticated saved cart; Day-80 notice for verified 90-day prescriptions; opt-in recurring proposal with explicit approval ≥24 hours before debit. Shared controls: skip/pause/cancel, offline snooze, pharmacist verification, stock/eligibility, consent, payment recovery, deduplication and telemetry.</li>
+              <li><strong>Should:</strong> Separate countdown, regional languages, SMS fallback, cost planning and limited delegated caregiver pilot after core release.</li>
+              <li><strong>Could:</strong> Voice prompts, rewards and forecasting following validation.</li>
+              <li><strong>Won't:</strong> AI dosage advice, BNPL underwriting, autonomous renewal, automatic substitution, unapproved debit or pharmacy-system replacement.</li>
+            </ul>
+            <p><strong>Why defer higher-scoring countdown?</strong> The reminder already shows timing after sign-in. A controlled recurring proposal tests a separate reduction in repeated ordering effort. Revisit if approval uptake or payment controls are weak. Core estimates total 10 person-months before shared controls.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>Server-side state machine &amp; happy-path lifecycle</summary>
+          <div class="artifact-body">
+            <p><strong>Due-date convention:</strong> T is the expected supply-runout date, calculated from verified prior delivery, authorised supply and remaining stock. Illustrative cycle: 30-day supply delivered 1 January; T−5 = 26 January; T = 31 January; delivery on 30 January is timely. Store original T for measurement.</p>
+            <div class="table-scroll" role="region" aria-label="Manual refill state transitions" tabindex="0">
+              <table>
+                <thead><tr><th>Server state</th><th>Required trigger and action</th></tr></thead>
+                <tbody>
+                  <tr><td>PRESCRIPTION_FULFILLED</td><td>Confirm prior delivery and verified days of supply.</td></tr>
+                  <tr><td>REFILL_SCHEDULED</td><td>Calculate and store T and cycle ID.</td></tr>
+                  <tr><td>REFILL_DUE → REMINDER_SENT</td><td>At T−5, verify eligibility and consent; record provider acceptance separately from delivery.</td></tr>
+                  <tr><td>CART_CREATED</td><td>Authenticated link returns existing cycle cart or creates one.</td></tr>
+                  <tr><td>ORDER_CONFIRMED</td><td>Patient accepts medicines, price and address; records intent.</td></tr>
+                  <tr><td>RX_VERIFICATION_PENDING → RX_VERIFIED</td><td>Qualified pharmacist checks prescription validity, authorised repeats and conditions.</td></tr>
+                  <tr><td>STOCK_RESERVED</td><td>Reserve exact items and verify route/arrival estimate.</td></tr>
+                  <tr><td>PAYMENT_PENDING → PAYMENT_SUCCESS / COD_CONFIRMED</td><td>Confirm authorised amount or eligible COD status.</td></tr>
+                  <tr><td>PACKED → DISPATCHED</td><td>Recheck eligibility; one shipment and tracking reference.</td></tr>
+                  <tr><td>DELIVERED</td><td>Evidence of delivery; score against T, close cycle, create next cycle separately.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Separate subscription states:</strong> ACTIVE enables a T−5 proposal, but each cycle needs APPROVAL_PENDING → APPROVAL_RECEIVED for its amount and cycle with ≥24-hour notice before debit. Recheck eligibility, consent, stock and price. SKIPPED ends one cycle; PAUSED/CANCELLED prevent future scheduling; APPROVAL_EXPIRED means no debit. Price changes invalidate approval and restart the notice window. Manual orders suppress scheduled duplicates.</p>
+            <p><strong>Failure states:</strong> RX_EXPIRED, OUT_OF_STOCK and AUTO_DEBIT_DECLINED stop progression until authorised recovery succeeds. Track lateness independently from order state. Audit prior state, event, timestamp, actor and refill cycle ID.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>User stories, Gherkin acceptance criteria &amp; concurrency</summary>
+          <div class="artifact-body">
+            <div class="table-scroll" role="region" aria-label="Gherkin scenarios" tabindex="0">
+              <table>
+                <thead><tr><th>Acceptance scenario</th><th>Given / When</th><th>Then</th></tr></thead>
+                <tbody>
+                  <tr><td>Send one reminder</td><td>Consented patient due 31 Jan, no active refill; scheduler runs twice 26 Jan.</td><td>Exactly one generic T−5 reminder submitted for cycle.</td></tr>
+                  <tr><td>Reuse cart</td><td>Authenticated user with previous eligible order selects Refill Now.</td><td>Show eligible items, current prices, address and delivery estimate.</td></tr>
+                  <tr><td>Prescription hold</td><td>Confirmed cart requires expired prescription; pharmacist reviews.</td><td>Preserve cart; block payment and dispensing.</td></tr>
+                  <tr><td>No approval</td><td>Recurring approval requested ≥24 hours before debit; deadline passes without approval.</td><td>No debit or shipment; manual checkout remains available.</td></tr>
+                  <tr><td>Renewal due</td><td>Verified prescription expires Day 90 with no replacement; Day 80 begins.</td><td>Offer consultation or prescription upload after secure sign-in.</td></tr>
+                  <tr><td>Concurrent channel requests</td><td>App, WhatsApp and scheduler request same patient/prescription/cycle concurrently.</td><td>One active order, reservation and payment intent.</td></tr>
+                  <tr><td>Repeated success callback</td><td>Payment already verified and order released; gateway repeats event.</td><td>One payment, invoice and fulfilment request remain.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Implementation:</strong> Enforce active order uniqueness via atomic database constraint for patient, prescription and cycle. Reuse payment attempt key until failure is definitive, deduplicate callbacks by event ID, and fulfilment by order ID. Test concurrent requests and asynchronous callbacks in synthetic cases.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>Clinical, regulatory &amp; privacy guardrails and exception recovery</summary>
+          <div class="artifact-body">
+            <p><strong>Proposed India pharmacy policy, subject to launch review:</strong> Valid prescription, registered pharmacist review, repeat/quantity/interval limits, qualified prescriber renewal and applicable dispensing and route checks. The PRD flags Schedule H/H1 recordkeeping and doorstep-route restrictions (including H1/X exclusions, district and prescription issue-date conditions under the cited route). Pharmacy and legal leads must verify current applicable requirements and approved routes before launch; subscription enrolment never grants dispensing authority.</p>
+            <div class="table-scroll" role="region" aria-label="Failure recovery matrix" tabindex="0">
+              <table>
+                <thead><tr><th>Failure</th><th>Immediate response</th><th>Recovery / release gate</th></tr></thead>
+                <tbody>
+                  <tr><td>Prescription expiry</td><td>Offer renewal notice; RX_EXPIRED blocks debit, dispensing and dispatch.</td><td>Authorised prescriber renewal and pharmacist verification; recheck route, repeat limits and payment approval.</td></tr>
+                  <tr><td>Brand out of stock</td><td>OUT_OF_STOCK; check identical item at eligible sites; never substitute automatically.</td><td>Required prescriber authorisation and explicit pharmacist/patient approval for permitted equivalent, or wait/cancel.</td></tr>
+                  <tr><td>Already bought offline</td><td>Authenticated 30-day snooze; stop pending automation for cycle.</td><td>Record external purchase separately and let patient correct next date. Route paid/shipped orders to support; not platform success.</td></tr>
+                  <tr><td>Debit failure / unknown status</td><td>AUTO_DEBIT_DECLINED on confirmed failure; preserve cart; reconcile unknown status first.</td><td>Fresh authorised retry or eligible COD on same order; revised ETA and no parallel debit.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Privacy by design:</strong> Generic preview: “You have an update. Sign in to review.” Keep name, diagnosis, medicine, dose and amount out of WhatsApp/SMS/push payloads, URLs and previews. Time-limited link, fresh access checks, revoked caregiver access blocked; test locked devices and logs. HIPAA is a design reference, not a claim of applicability or certification.</p>
+            <p class="artifact-footnote">Original PRD references: CDSCO Drugs and Cosmetics Rules, Rule 65; Government of India G.S.R. 220(E), 26 March 2020; US HHS covered entities and business associates. These regulatory references are retained as launch-review inputs, not independently updated legal guidance.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>North Star metrics, analytics &amp; AARRR funnel</summary>
+          <div class="artifact-body">
+            <p><strong>North Star:</strong> Patients receiving a platform refill by T ÷ all eligible patients due in that 30-day cycle. Confirm delivery or collection; placed orders alone do not count. Freeze eligibility before assignment; keep payment failures, stockouts and outside purchases in denominator.</p>
+            <div class="case-metrics">
+              <div><strong>55% → 70%</strong><span>On-time platform refill target in 90 days</span></div>
+              <div><strong>27,500 → 35,000</strong><span>Timely refills per 50,000-patient cycle</span></div>
+              <div><strong>7,500</strong><span>Additional timely refills at full target</span></div>
+              <div><strong>+10 pts</strong><span>Cycle-three cohort retention target</span></div>
+            </div>
+            <div class="table-scroll" role="region" aria-label="Smart Refill operating scorecard" tabindex="0">
+              <table>
+                <thead><tr><th>Metric</th><th>Definition</th><th>Target</th></tr></thead>
+                <tbody>
+                  <tr><td>Leading</td><td>Patients initiating or approving by T−3 / eligible patients.</td><td>≥80%</td></tr>
+                  <tr><td>Leading</td><td>Paid or approved COD checkouts by T / unique initiated journeys.</td><td>≥90%</td></tr>
+                  <tr><td>Lagging</td><td>Original cohort purchasing again in cycle 3 / original cohort.</td><td>+10 percentage points</td></tr>
+                  <tr><td>Lagging</td><td>Incremental gross profit less messaging and operating costs per cycle.</td><td>Positive</td></tr>
+                  <tr><td>Guardrail</td><td>Unique cancellations or returns / confirmed orders after return window.</td><td>&lt;2%</td></tr>
+                  <tr><td>Guardrail</td><td>Confirmed clinical/dispensing violations; privacy/payment integrity incidents tracked separately.</td><td>Zero</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-scroll" role="region" aria-label="AARRR operating funnel" tabindex="0">
+              <table>
+                <thead><tr><th>Stage</th><th>Patient experience and illustrative target</th></tr></thead>
+                <tbody>
+                  <tr><td>Acquisition</td><td>43,000 initiate; 40,000 by T−3, via consented reminders and in-app entry.</td></tr>
+                  <tr><td>Activation</td><td>38,700 checkouts and 35,000 timely deliveries.</td></tr>
+                  <tr><td>Retention</td><td>Track original cohort to cycle three; allow 90 days.</td></tr>
+                  <tr><td>Referral</td><td>Future voluntary-sharing test: 10% of activated users; no health-data access granted.</td></tr>
+                  <tr><td>Revenue</td><td>4,500 extra orders at 60% assumed incrementality of 7,500 timely-refill uplift.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Telemetry:</strong> Record eligibility, initiation, checkout, delivery, cancellation and return using pseudonymous patient/cycle IDs. Reconcile delivery daily, contribution monthly. Compare purchases through T+15 and later cycles to distinguish earlier purchases from incremental sales.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>Unit economics, ROI &amp; sensitivity analysis</summary>
+          <div class="artifact-body">
+            <p>At target and full exposure, 7,500 additional timely refills do not necessarily represent extra sales. A refill shifted earlier may improve availability without adding revenue; verify incremental completed orders relative to control through T+15 and later cycles.</p>
+            <div class="case-metrics">
+              <div><strong>4,500</strong><span>Extra orders at 60% assumed incrementality</span></div>
+              <div><strong>₹54 lakh</strong><span>Additional order value / 30-day cycle</span></div>
+              <div><strong>₹7.80 lakh</strong><span>Projected net operating contribution / cycle</span></div>
+              <div><strong>260%</strong><span>Illustrative operating ROI, excluding build cost</span></div>
+            </div>
+            <p><strong>Base-case calculation:</strong> 50,000 × (70% − 55%) = 7,500 additional timely deliveries; × 60% = 4,500 extra completed orders; × ₹1,200 average order = ₹54 lakh order value; × 20% margin = ₹10.80 lakh gross profit; less ₹1 lakh messaging + ₹2 lakh operating cost = ₹7.80 lakh contribution. Operating ROI = ₹7.80 lakh / ₹3 lakh = 260%.</p>
+            <div class="table-scroll" role="region" aria-label="ROI sensitivity scenarios" tabindex="0">
+              <table>
+                <thead><tr><th>On-time rate</th><th>Extra timely</th><th>Incremental share</th><th>Extra sales (orders)</th><th>Contribution</th><th>Operating ROI</th></tr></thead>
+                <tbody>
+                  <tr><td>58%</td><td>1,500</td><td>60%</td><td>900</td><td>−₹0.84 lakh</td><td>−28%</td></tr>
+                  <tr><td>60%</td><td>2,500</td><td>60%</td><td>1,500</td><td>₹0.60 lakh</td><td>20%</td></tr>
+                  <tr><td>65%</td><td>5,000</td><td>60%</td><td>3,000</td><td>₹4.20 lakh</td><td>140%</td></tr>
+                  <tr><td>70%</td><td>7,500</td><td>0%</td><td>0</td><td>−₹3.00 lakh</td><td>−100%</td></tr>
+                  <tr><td>70%</td><td>7,500</td><td>20%</td><td>1,500</td><td>₹0.60 lakh</td><td>20%</td></tr>
+                  <tr><td><strong>70%</strong></td><td>7,500</td><td>60%</td><td>4,500</td><td><strong>₹7.80 lakh</strong></td><td><strong>260%</strong></td></tr>
+                  <tr><td>70%</td><td>7,500</td><td>80%</td><td>6,000</td><td>₹11.40 lakh</td><td>380%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Break-even:</strong> ₹240 gross profit per additional order requires 1,250 such orders to cover ₹3 lakh recurring costs. With 60% incrementality, about 2,084 additional timely refills (≈59.17% on-time rate). At 70% on-time, approximately 16.67% of uplift must create extra sales. A proposed ₹15 lakh build cost would recover in 1.92 full-performance months, not necessarily calendar months.</p>
+            <p class="artifact-footnote">All scenarios assume ₹1,200 order value, 20% gross margin, ₹3 lakh recurring operating cost and full exposure. Finance must validate costs, margins, returns, delivery and staffing; these are not forecasts or realised results.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>A/B experimentation blueprint &amp; ship / hold / rollback rules</summary>
+          <div class="artifact-body">
+            <p><strong>EXP-REFILL-001:</strong> Recruit reliable due dates, active supported prescriptions before T−5. Exclude test accounts, duplicates and conflicting experiments before assignment. Block randomisation 50:50 by city tier, prior timeliness and due week; persist assignment across channels/cycles. Control receives existing care including safety protections; treatment receives Smart Refill offer with eligible features and channel consent.</p>
+            <p><strong>Primary outcome:</strong> Binary timely refill at first eligible T, analysed by original assigned arm (ITT), including non-users. Detect 55% → 58% (3-point MDE), α = 0.05, two-sided, 80% power; approximately 4,286 per arm, planned 5,000 per arm (10,000 total). The commercial ambition is +15 points, separate from detection threshold.</p>
+            <p><strong>Data quality:</strong> A/A preflight; daily sample ratio mismatch against block allocations (independent 50:50 pause at χ² p &lt;0.001); reconcile missing delivery/assignment events, report sensitivity bounds. Freeze primary readout until outcomes mature. Evaluate T+15 incremental purchases and cycle-three retention separately.</p>
+            <div class="case-metrics">
+              <div><strong>55%</strong><span>Simulated control: 2,750 / 5,000</span></div>
+              <div><strong>70%</strong><span>Simulated treatment: 3,500 / 5,000</span></div>
+              <div><strong>+15 pts</strong><span>Illustrative timely-refill uplift</span></div>
+              <div><strong>13.13–16.87 pts</strong><span>Approximate 95% confidence interval</span></div>
+            </div>
+            <p>Simulated p &lt;0.0001. If T+15 purchases total 3,600 vs 4,050, 450 of 750 extra timely orders are incremental sales at that horizon (60%). This readout is simulated, not observed.</p>
+            <p><strong>Ship:</strong> Significant positive effect, observed uplift ≥3 points, positive projected contribution and all guardrails pass. <strong>Hold:</strong> unresolved SRM, insufficient evidence or cancellation/return ≥2%. <strong>Rollback:</strong> immediately stop affected features on confirmed clinical, privacy or payment-integrity incidents; reconcile impacted orders before restart. Test individual subscription and expiry components separately after their cycles mature.</p>
+          </div>
+        </details>
+
+        <details class="artifact">
+          <summary>Competitive wedge, four-stage GTM &amp; pharmacy / support operations</summary>
+          <div class="artifact-body">
+            <p><strong>ICP:</strong> Existing patients who missed at least one of their last three refills; prioritise outreach to this group while keeping experiment eligibility representative of all target patients.</p>
+            <div class="table-scroll" role="region" aria-label="Competitive benchmarks" tabindex="0">
+              <table>
+                <thead><tr><th>Benchmark</th><th>Offer documented in source PRD</th><th>Smart Refill hypothesis</th></tr></thead>
+                <tbody>
+                  <tr><td>Tata 1mg</td><td>Eligible reminders and assistance for recurring medicine needs.</td><td>Link reminder to verified order and confirmed delivery.</td></tr>
+                  <tr><td>PharmEasy</td><td>Refill reminders, savings and skip/cancel controls.</td><td>Pair convenience with advance approval and payment recovery.</td></tr>
+                  <tr><td>PillPack</td><td>Aligns eligible prescription schedules and shares monthly medicine list.</td><td>Coordinate timing with stock, expiry and eligible local routes.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Retention moat:</strong> Reliable follow-through from consented timing to verified, exception-aware fulfilment. Test cycle-three retention. These comparisons do not establish feature exclusivity or current competitor capability.</p>
+            <div class="table-scroll" role="region" aria-label="Four-stage go-to-market plan" tabindex="0">
+              <table>
+                <thead><tr><th>Stage</th><th>Proposed timing / exposure</th><th>Go / no-go gate</th></tr></thead>
+                <tbody>
+                  <tr><td>Dogfooding</td><td>Days 36–45; 100 synthetic internal profiles</td><td>Pass critical expiry, COD, concurrency, privacy and rollback tests.</td></tr>
+                  <tr><td>Pilot</td><td>Days 46–55; 2,500 treatment (5%) + 2,500 controls</td><td>Delivery evidence, consent and support-load checks; zero critical incidents.</td></tr>
+                  <tr><td>Canary</td><td>Days 56–85; cumulative treatment exposure 25% → 40% → 50% (12,500 → 20,000 → 25,000)</td><td>Finish balanced test enrolment by Day 75; staff ready; review outcomes through Day 80 and analyse Day 85 only if mature.</td></tr>
+                  <tr><td>GA</td><td>Days 86–90; up to 50,000 if approved</td><td>Primary outcome maturity, passing experiment and guardrails, staffed operations; preserve consent and daily recovery support.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Experiment isolation:</strong> Count 5,000 randomised treatment accounts within canary exposure; other canary accounts excluded from test. Preserve 5,000 controls through primary outcome and follow-up through T+15 (or explicitly document crossover). At 50% exposure, hypothetical 55% control and 70% treatment imply 62.5% platform on-time rate; report Day-90 actuals separately from first fully mature post-launch cycle. Timeline is conditional on maturity and readiness.</p>
+            <p><strong>Pharmacist SOP:</strong> Match prescription to patient, medicine, strength, quantity, validity, repeat interval, authorised repeats and permitted route. Log reviewer/time/decision; hold discrepancies and route concerns to qualified professionals. Proposed target: ≥95% routine reviews in 30 min during staffed hours; recheck before dispatch.</p>
+            <div class="table-scroll" role="region" aria-label="Support SOP and accountability" tabindex="0">
+              <table>
+                <thead><tr><th>Issue</th><th>Resolution</th><th>Proposed owner / target</th></tr></thead>
+                <tbody>
+                  <tr><td>Payment missing</td><td>Authenticate, reconcile original transaction, suppress retries until known; confirm order or arrange refund review.</td><td>Payments · response 15 min</td></tr>
+                  <tr><td>Late delivery</td><td>Tracking, pharmacy contact, revised ETA and qualified review for continuity concerns.</td><td>Logistics · recovery plan 2 hr</td></tr>
+                  <tr><td>Cancel or pause</td><td>Verify identity, stop future automation, explain in-flight payment status privately.</td><td>Support · stop future requests immediately</td></tr>
+                  <tr><td>Safety/privacy incident</td><td>Contain workflow, preserve restricted evidence, identify impact, require appropriate sign-off before restart.</td><td>Incident lead · immediate escalation</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Accountability:</strong> Product owns decision log/rollout; Analytics validates experiment; Engineering owns feature flags/rollback; Pharmacy, Privacy and Payments can stop unsafe processing; Operations confirms queues and staffing before every ramp.</p>
+            <p class="artifact-footnote">Source: Kandasamy KS, Smart Refill PRD v1.0. Competitive references listed in the original PRD: Tata 1mg health-assistance information, PharmEasy refill service benefits, Amazon Pharmacy PillPack.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -531,7 +1330,7 @@
 
 <footer>
   <div class="container">
-    <p><strong>Kandasamy Ks</strong> • Product Manager Portfolio (HealthTech, FinTech &amp; AI EdTech) • Available for Senior Product Manager &amp; Product Lead Roles</p>
+    <p><strong>Kandasamy Ks</strong> • Product Manager Portfolio (HealthTech, FinTech, AI EdTech, Autocare &amp; Quick Commerce) • Available for Senior Product Manager &amp; Product Lead Roles</p>
     <p style="margin-top:6px; font-size:12.5px;">Note: Candidate contact details intentionally omitted for privacy; connect via LinkedIn or resume header.</p>
   </div>
 </footer>
