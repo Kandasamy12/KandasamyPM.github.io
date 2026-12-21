@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Smart Refill | Chronic Care Wireframe</title>
+<style>
+/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:block))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){*,:before,:after,::backdrop{--tw-border-style:solid;--tw-font-weight:initial}}}@layer theme{:root,:host{--font-sans:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";--font-mono:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;--color-slate-200:oklch(92.9% .013 255.508);--color-slate-500:oklch(55.4% .046 257.417);--color-slate-900:oklch(20.8% .042 265.755);--spacing:.25rem;--container-3xl:48rem;--text-xs:.75rem;--text-xs--line-height:calc(1 / .75);--font-weight-normal:400;--font-weight-medium:500;--default-font-family:var(--font-sans);--default-mono-font-family:var(--font-mono)}}@layer base{*,:after,:before,::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}html,:host{-webkit-text-size-adjust:100%;tab-size:4;line-height:1.5;font-family:var(--default-font-family,-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:var(--default-mono-font-family,ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);font-feature-settings:var(--default-mono-font-feature-settings,normal);font-variation-settings:var(--default-mono-font-variation-settings,normal);font-size:1em}small{font-size:80%}sub,sup{vertical-align:baseline;font-size:75%;line-height:0;position:relative}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}:-moz-focusring:where(:not(iframe)){outline:auto}progress{vertical-align:baseline}summary{display:list-item}ol,ul,menu{list-style:none}img,svg,video,canvas,audio,iframe,embed,object{vertical-align:middle;display:block}img,video{max-width:100%;height:auto}button,input,select,optgroup,textarea{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}:where(select:is([multiple],[size])) optgroup{font-weight:bolder}:where(select:is([multiple],[size])) optgroup option{padding-inline-start:20px}::file-selector-button{margin-inline-end:4px}::placeholder{opacity:1}@supports (not ((-webkit-appearance:-apple-pay-button))) or (contain-intrinsic-size:1px){::placeholder{color:currentColor}@supports (color:color-mix(in lab, red, red)){::placeholder{color:color-mix(in oklab, currentcolor 50%, transparent)}}}textarea{resize:vertical}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-datetime-edit{padding-block:0}::-webkit-datetime-edit-year-field{padding-block:0}::-webkit-datetime-edit-month-field{padding-block:0}::-webkit-datetime-edit-day-field{padding-block:0}::-webkit-datetime-edit-hour-field{padding-block:0}::-webkit-datetime-edit-minute-field{padding-block:0}::-webkit-datetime-edit-second-field{padding-block:0}::-webkit-datetime-edit-millisecond-field{padding-block:0}::-webkit-datetime-edit-meridiem-field{padding-block:0}::-webkit-calendar-picker-indicator{line-height:1}:-moz-ui-invalid{box-shadow:none}button,input:where([type=button],[type=reset],[type=submit]){appearance:button}::file-selector-button{appearance:button}::-webkit-inner-spin-button{height:auto}::-webkit-outer-spin-button{height:auto}[hidden]:where(:not([hidden=until-found])){display:none!important}}@layer components;@layer utilities{.sr-only{clip-path:inset(50%);white-space:nowrap;border-width:0;width:1px;height:1px;margin:-1px;padding:0;position:absolute;overflow:hidden}.mt-2{margin-top:calc(var(--spacing) * 2)}.mt-4{margin-top:calc(var(--spacing) * 4)}.ml-auto{margin-left:auto}.flex{display:flex}.max-w-3xl{max-width:var(--container-3xl)}.flex-1{flex:1}.resize{resize:both}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.items-end{align-items:flex-end}.justify-between{justify-content:space-between}.gap-2{gap:calc(var(--spacing) * 2)}.gap-4{gap:calc(var(--spacing) * 4)}.border-t{border-top-style:var(--tw-border-style);border-top-width:1px}.border-slate-200{border-color:var(--color-slate-200)}.pt-3{padding-top:calc(var(--spacing) * 3)}.text-center{text-align:center}.text-xs{font-size:var(--text-xs);line-height:var(--tw-leading,var(--text-xs--line-height))}.font-medium{--tw-font-weight:var(--font-weight-medium);font-weight:var(--font-weight-medium)}.font-normal{--tw-font-weight:var(--font-weight-normal);font-weight:var(--font-weight-normal)}.text-slate-500{color:var(--color-slate-500)}.text-slate-900{color:var(--color-slate-900)}}@property --tw-border-style{syntax:"*";inherits:false;initial-value:solid}@property --tw-font-weight{syntax:"*";inherits:false}
+:root{--canvas:#F1F5F9;--slate:#CBD5E1;--ink:#0F172A;--muted:#64748B;--green:#10B981;--amber:#D97706;--blue:#2563EB}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--canvas);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+button{font:inherit;cursor:pointer}
+button:focus-visible,[tabindex]:focus-visible{outline:3px solid #60A5FA;outline-offset:3px}
+button:disabled{cursor:not-allowed;opacity:.55}
+.topbar{max-width:1660px;margin:auto;padding:28px 32px 18px}
+.eyebrow{color:#475569;font-size:11px;font-weight:750;letter-spacing:.13em;text-transform:uppercase}
+.topbar h1{font-size:clamp(25px,2.3vw,36px);font-weight:760;letter-spacing:-.045em;line-height:1.12;margin:10px 0 7px}
+.topbar p{color:#64748B;font-size:14px;margin:0}
+.controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.control{background:#fff;border:1px solid var(--slate);border-radius:9px;padding:10px 13px;font-size:12px;font-weight:650;white-space:nowrap;transition:background .15s}
+.control:hover{background:#E2E8F0}
+.control.active{background:#DBEAFE;border-color:#93C5FD;color:#1D4ED8}
+.scenario{display:flex;align-items:center;gap:6px;padding:5px;border:1px solid var(--slate);border-radius:12px;background:#E2E8F0}
+.scenario button{border:0;border-radius:8px;padding:8px 11px;font-size:12px;font-weight:700;color:#475569;background:transparent}
+.scenario button[aria-pressed="true"]{background:white;color:#0F172A;box-shadow:0 1px 4px #0F172A12}
+.scenario button#expiredMode[aria-pressed="true"]{background:#FEF3C7;color:#92400E}
+.board-viewport{overflow-x:auto;padding:8px 32px 28px;scrollbar-color:#94A3B8 transparent}
+.board{display:flex;align-items:flex-start;gap:0;width:max-content;max-width:none;margin:0 auto;transform-origin:top left}
+.station{width:360px;flex:none}
+.step-label{width:100%;background:transparent;border:0;display:flex;text-align:left;align-items:center;gap:10px;padding:0 0 13px;min-height:48px;color:var(--ink)}
+.step-num{height:32px;width:32px;display:grid;place-items:center;border:1px solid var(--slate);border-radius:8px;background:#fff;color:#475569;font-weight:800;font-size:12px}
+.step-label b{display:block;font-size:14px;font-weight:750;letter-spacing:-.015em}
+.step-label small{display:block;font-size:11px;font-weight:550;color:#64748B;margin-top:2px}
+.station.selected .step-num{background:#DBEAFE;color:#1D4ED8;border-color:#93C5FD}
+.phone{width:360px;height:800px;border:1px solid #CBD5E1;border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column;box-shadow:0 8px 25px rgba(15,23,42,.055);transition:box-shadow .2s,border-color .2s}
+.station.selected .phone{border-color:#60A5FA;box-shadow:0 0 0 2px #BFDBFE,0 12px 28px #0F172A0D}
+.android-status{height:38px;flex:none;padding:0 19px;display:flex;align-items:center;justify-content:space-between;background:#fff;color:#0f172a;font-size:12px;font-weight:750}
+.system-icons{display:flex;align-items:center;gap:6px}
+.signal{display:flex;align-items:flex-end;gap:2px;height:12px}
+.signal span{width:2px;background:currentColor;border-radius:1px}
+.signal span:nth-child(1){height:4px}.signal span:nth-child(2){height:7px}.signal span:nth-child(3){height:10px}.signal span:nth-child(4){height:12px}
+.wifi{width:12px;height:10px;border-top:2px solid currentColor;border-radius:50%;position:relative}
+.wifi:after{content:"";position:absolute;width:5px;height:4px;top:3px;left:3.5px;border-top:2px solid currentColor;border-radius:50%}
+.battery{width:16px;height:8px;border:1.2px solid currentColor;border-radius:2px;padding:1px;position:relative}
+.battery:after{content:"";position:absolute;height:3px;width:2px;background:currentColor;right:-3px;top:1.5px}
+.battery:before{content:"";display:block;width:10px;height:4px;background:currentColor;border-radius:1px}
+.app-header{flex:none;min-height:66px;border-bottom:1px solid #E2E8F0;background:white;padding:16px 18px;display:flex;align-items:center;gap:9px}
+.app-header h2{font-size:17px;line-height:1.3;letter-spacing:-.025em;font-weight:750;margin:0}
+.back{border:none;background:transparent;font-size:24px;line-height:25px;margin-left:-5px;padding:4px 6px;color:#334155;border-radius:6px}
+.back:hover{background:#F1F5F9}
+.app-body{flex:1;min-height:0;overflow:auto;padding:20px 18px;display:flex;flex-direction:column;gap:16px}
+.app-footer{padding:14px 18px 15px;min-height:138px;background:#fff;display:flex;flex-direction:column;gap:10px;border-top:1px solid #E2E8F0;flex:none}
+.homebar{height:26px;display:grid;place-items:center;background:#fff;flex:none}
+.homebar:before{content:"";width:104px;height:4px;border-radius:4px;background:#334155}
+.primary,.secondary,.ghost{width:100%;border-radius:10px;padding:13px 12px;min-height:49px;text-align:center;font-size:13.5px;font-weight:700;line-height:1.28;transition:transform .12s,background .15s}
+.primary{background:#0F172A;color:#fff;border:1px solid #0F172A}
+.primary:hover{background:#24354D}
+.primary:active,.secondary:active{transform:scale(.99)}
+.secondary{background:white;color:#0F172A;border:1px solid #CBD5E1}
+.secondary:hover{background:#F1F5F9}
+.ghost{background:none;color:#475569;border:0;padding:7px 1px;min-height:38px;line-height:1.3}
+.ghost:hover{color:#1D4ED8;background:#EFF6FF}
+.ghost.compact{min-height:32px;padding:5px 0;font-size:12px}
+.panel{border:1px solid var(--slate);border-radius:12px;padding:15px;background:white}
+.mini-label{color:#64748B;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.muted{color:#64748B}
+.green-pill{border-radius:999px;padding:5px 8px;background:#ECFDF5;color:#047857;border:1px solid #A7F3D0;font-size:11px;font-weight:700;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.green-dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block}
+.lock-bg{background:linear-gradient(165deg,#F8FAFC 4%,#E2E8F0 100%);flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px 18px;gap:20px;position:relative}
+.lock-mark{height:55px;width:55px;background:#fff;border:1px solid #CBD5E1;border-radius:17px;display:grid;place-items:center;box-shadow:0 5px 12px #0F172A0B}
+.lock-symbol{display:block;width:23px;height:17px;border:2px solid #475569;border-radius:4px;position:relative;margin-top:8px}
+.lock-symbol:before{position:absolute;content:"";width:14px;height:13px;top:-13px;left:2.5px;border:2px solid #475569;border-radius:9px 9px 0 0;border-bottom:0}
+.lock-symbol:after{position:absolute;content:"";width:3px;height:6px;background:#475569;border-radius:3px;left:8px;top:4px}
+.clock{font-size:56px;letter-spacing:-.05em;font-weight:300;line-height:1;color:#334155}
+.notification{width:100%;padding:16px;background:#fff;border:1px solid #CBD5E1;border-radius:12px;box-shadow:0 7px 14px #0F172A0A}
+.whatsapp{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:#334155}
+.chat-icon{display:inline-flex;align-items:center;justify-content:center;position:relative;height:23px;width:23px;border-radius:50%;color:white;background:#10B981;font-size:12px}
+.chat-icon:after{content:"";position:absolute;bottom:0;left:0;width:7px;height:7px;background:#10B981;clip-path:polygon(0 100%,30% 0,100% 65%)}
+.notification-message{font-size:16px;font-weight:650;line-height:1.45;margin:12px 0 4px}
+.privacy-note{font-size:12px;color:#64748B;max-width:270px;text-align:center;line-height:1.5}
+.hint{font-size:11.5px;color:#64748B;text-align:center;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px}
+.med-card{display:flex;gap:12px;align-items:flex-start;padding:15px}
+.med-icon{width:42px;height:42px;flex:none;display:grid;place-items:center;background:#F1F5F9;border:1px solid #CBD5E1;border-radius:9px}
+.pill-symbol{height:12px;width:24px;border:1.8px solid #64748B;border-radius:12px;transform:rotate(-35deg);overflow:hidden}
+.pill-symbol:after{content:"";display:block;height:100%;width:50%;background:#CBD5E1}
+.med-title{font-size:14px;font-weight:750;line-height:1.35;margin:0 0 6px}
+.med-price{font-size:16px;font-weight:750;white-space:nowrap}
+.subtext{font-size:12px;color:#64748B;line-height:1.45;margin:0}
+.summary{background:#F8FAFC;border-color:#CBD5E1}
+.summary-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:650}
+.summary-top strong{font-size:22px;letter-spacing:-.035em}
+.summary-detail{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:14px;border-top:1px solid #CBD5E1;padding-top:12px;font-size:12px}
+.summary-detail p{margin:0;color:#475569}
+.banner{border-radius:12px;padding:16px;border:1px solid;display:flex;gap:10px;align-items:flex-start}
+.banner-green{background:#ECFDF5;border-color:#A7F3D0;color:#047857}
+.banner-amber{background:#FEF3C7;border-color:#FCD34D;color:#92400E}
+.banner-icon{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;flex:none;font-size:15px;font-weight:800;border:1.5px solid currentColor}
+.banner strong{display:block;font-size:14px;line-height:1.45}
+.banner p{font-size:12.5px;line-height:1.5;color:inherit;margin:8px 0 0}
+.cycle-amount{font-size:33px;font-weight:760;letter-spacing:-.05em;margin:7px 0 4px}
+.cycle-date{font-size:13px;color:#475569}
+.info-row{display:flex;align-items:flex-start;gap:10px;font-size:12px;line-height:1.55;color:#475569}
+.info-row .info-symbol{height:20px;width:20px;flex:none;border:1px solid #94A3B8;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#64748B}
+.gate-illustration{margin:8px auto 6px;width:74px;height:74px;border-radius:20px;background:#FFFBEB;border:1px solid #FCD34D;display:grid;place-items:center;font-size:34px;font-weight:700;color:#D97706}
+.recovery-copy{font-size:14px;line-height:1.65;color:#334155;margin:0}
+.gate-checks{display:flex;flex-direction:column;gap:12px}
+.gate-checks div{display:flex;gap:8px;align-items:center;font-size:12px;color:#64748B}
+.blocked{border:1px solid #D97706;color:#D97706;border-radius:50%;width:17px;height:17px;display:grid;place-items:center;font-size:11px;font-weight:bold}
+.connector{display:flex;width:45px;flex:none;align-self:flex-start;height:848px;justify-content:center;align-items:center}
+.connector button{position:relative;width:31px;height:32px;border:0;background:transparent;color:#2563EB;border-radius:8px}
+.connector button:hover{background:#DBEAFE}
+.arrow-line{width:25px;height:2px;background:#3B82F6;position:absolute;top:15px;left:2px}
+.arrow-line:after{content:"";position:absolute;right:0;top:-4px;border-top:2px solid #3B82F6;border-right:2px solid #3B82F6;width:9px;height:9px;transform:rotate(45deg)}
+.state{display:none;background:#ECFDF5;border:1px solid #A7F3D0;color:#047857;font-size:12px;line-height:1.5;padding:11px;border-radius:9px;font-weight:650}
+.state.show{display:block}
+.state.warn{background:#FFFBEB;border-color:#FCD34D;color:#92400E}
+.caption{font-size:11px;line-height:1.45;color:#64748B;margin:12px 1px 0}
+.bottom-note{max-width:1660px;margin:auto;padding:0 32px 24px;display:flex;align-items:flex-start;gap:12px;color:#64748B;font-size:12px;line-height:1.5}
+.bottom-note b{color:#475569}
+.bottom-note a{color:#1D4ED8;text-decoration:underline}
+dialog{border:none;border-radius:16px;max-width:calc(100% - 32px);width:420px;box-shadow:0 24px 70px #0F172A45;padding:24px;color:#0F172A}
+dialog::backdrop{background:#0F172A70;backdrop-filter:blur(2px)}
+dialog h3{font-size:21px;letter-spacing:-.03em;font-weight:750;margin:0 0 8px}
+dialog p{font-size:14px;line-height:1.55;color:#475569;margin:0 0 18px}
+.modal-actions{display:flex;flex-direction:column;gap:9px}
+.modal-close{background:#fff;border:1px solid #CBD5E1;border-radius:8px;font-size:20px;line-height:1;padding:6px 9px;float:right;color:#475569}
+.slot{display:flex;gap:9px;align-items:center;padding:11px;border:1px solid #CBD5E1;border-radius:9px;font-size:13px;font-weight:600}
+.slot input{accent-color:#0F172A}
+.upload{padding:16px;background:#F8FAFC;border:1px dashed #94A3B8;border-radius:10px;color:#475569;font-size:12px;margin-bottom:10px;width:100%}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:11px 17px;background:#0F172A;color:#fff;border-radius:10px;box-shadow:0 8px 25px #0F172A30;font-size:13px;font-weight:600;z-index:5;max-width:calc(100% - 30px);display:none;text-align:center}
+.toast.show{display:block}
+@media(max-width:700px){.topbar{padding:20px 16px 12px}.board-viewport{padding:5px 16px 22px}.bottom-note{padding:0 16px 24px}.controls{gap:6px}.topbar h1{font-size:25px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{.controls,.toast,dialog{display:none!important}.board-viewport{overflow:visible;padding:0}.board{zoom:.68!important}.topbar{padding:10px 0}.phone{box-shadow:none}.bottom-note{padding:10px 0}.station.selected .phone{box-shadow:none;border-color:#CBD5E1}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="flex flex-wrap items-end justify-between gap-4">
+  <div class="max-w-3xl">
+   <div class="eyebrow">Product wireframe · Smart Refill</div>
+   <h1>Chronic Care 30-Day Medication Refill &amp; Adherence Platform</h1>
+   <p>Android Compact · 360 × 800 · Interactive prototype</p>
+  </div>
+  <div class="controls" aria-label="Prototype controls">
+   <div class="scenario" role="group" aria-label="Prescription scenario">
+    <button id="validMode" aria-pressed="true">Valid Rx</button>
+    <button id="expiredMode" aria-pressed="false">Expired Rx</button>
+   </div>
+   <button id="fit" class="control active" aria-pressed="true" title="Fit all four screens to the available width">Fit all</button>
+   <button id="actual" class="control" aria-pressed="false" title="Show screens at 360 × 800 CSS pixels">100%</button>
+   <button id="reset" class="control">↻ Reset demo</button>
+  </div>
+ </div>
+</header>
+<main class="board-viewport" id="viewport" aria-label="Four-screen wireframe flow">
+ <div class="board" id="board">
+  <section class="station selected" id="station1" aria-labelledby="label1">
+   <button class="step-label" data-jump="1"><span class="step-num">01</span><span><b id="label1">WhatsApp Alert &amp; Auth</b><small>Privacy-first entry</small></span></button>
+   <article class="phone" aria-label="Lock-Screen Privacy Gate">
+    <div class="android-status"><span>9:41</span><div class="system-icons" aria-hidden="true"><div class="signal"><span></span><span></span><span></span><span></span></div><div class="wifi"></div><div class="battery"></div></div></div>
+    <header class="app-header"><h2>Lock-Screen Privacy Gate</h2></header>
+    <div class="lock-bg">
+     <div class="lock-mark" aria-hidden="true"><span class="lock-symbol"></span></div>
+     <div class="text-center"><div class="clock">9:41</div><div class="mt-2 text-xs font-medium text-slate-500">Friday, 29 January</div></div>
+     <div class="notification">
+      <div class="whatsapp"><span class="chat-icon" aria-hidden="true">•••</span><span>WhatsApp</span><span class="ml-auto text-xs font-normal text-slate-500">now</span></div>
+      <p class="notification-message">You have an update. Sign in to review.</p>
+     </div>
+     <p class="privacy-note">No medication details are shown until identity is verified.</p>
+    </div>
+    <footer class="app-footer">
+     <div class="state" id="authState" role="status">Identity verified in this demo.</div>
+     <button class="primary" id="openSecurely">Open Securely</button>
+     <span class="hint">Verify OTP / Fingerprint</span>
+    </footer><div class="homebar" aria-hidden="true"></div>
+   </article>
+   <p class="caption">No protected health information in the notification.</p>
+  </section>
+  <div class="connector"><button data-jump="2" aria-label="Go to refill cart" title="Refill cart"><span class="arrow-line"></span></button></div>
+  <section class="station" id="station2" aria-labelledby="label2">
+   <button class="step-label" data-jump="2"><span class="step-num">02</span><span><b id="label2">Prefilled 30-Day Refill Cart</b><small>Review and confirm</small></span></button>
+   <article class="phone" aria-label="Prefilled 30-Day Refill Cart">
+    <div class="android-status"><span>9:41</span><div class="system-icons" aria-hidden="true"><div class="signal"><span></span><span></span><span></span><span></span></div><div class="wifi"></div><div class="battery"></div></div></div>
+    <header class="app-header"><button class="back" data-jump="1" aria-label="Back to privacy gate">←</button><h2>Your 30-Day Refill • Due 31 Jan</h2></header>
+    <div class="app-body">
+     <div class="flex items-center justify-between gap-2"><span class="mini-label">Prescribed medicines</span><span class="green-pill" id="rxChip"><span class="green-dot"></span>Verified Rx</span></div>
+     <div class="panel med-card">
+      <span class="med-icon" aria-hidden="true"><span class="pill-symbol"></span></span>
+      <div class="flex-1"><h3 class="med-title">Metformin SR 500mg (60 Tabs) — ₹240</h3><p class="subtext">Prescribed: 2 Tabs/Day</p></div>
+     </div>
+     <div class="panel med-card">
+      <span class="med-icon" aria-hidden="true"><span class="pill-symbol"></span></span>
+      <div class="flex-1"><h3 class="med-title">Telmisartan 40mg (30 Tabs) — ₹310</h3><p class="subtext">Prescribed: 1 Tab/Day</p></div>
+     </div>
+     <div class="panel summary">
+      <div class="summary-top"><span>Subtotal:</span><strong>₹550</strong></div>
+      <div class="summary-detail"><p>Estimated Delivery:<br><strong class="text-slate-900">30 Jan</strong></p><span class="green-pill"><span class="green-dot"></span>On Time</span></div>
+      <span class="sr-only">Subtotal: ₹550 • Estimated Delivery: 30 Jan (On Time)</span>
+     </div>
+     <div class="info-row"><span class="info-symbol">i</span><span>Quantity is based on the existing 30-day prescription.</span></div>
+     <div class="state" id="cartState" role="status"></div>
+    </div>
+    <footer class="app-footer"><button class="primary" id="confirmRefill">Confirm 1-Tap Refill</button><button class="ghost" id="snooze">Already refilled offline? Snooze 30 Days</button></footer>
+    <div class="homebar" aria-hidden="true"></div>
+   </article>
+   <p class="caption">Valid prescription required before payment and dispensing.</p>
+  </section>
+  <div class="connector"><button data-jump="3" aria-label="Go to auto-refill settings" title="Auto-refill settings"><span class="arrow-line"></span></button></div>
+  <section class="station" id="station3" aria-labelledby="label3">
+   <button class="step-label" data-jump="3"><span class="step-num">03</span><span><b id="label3">Auto-Refill Approval Card</b><small>Explicit recurring consent</small></span></button>
+   <article class="phone" aria-label="Auto-Refill Settings">
+    <div class="android-status"><span>9:41</span><div class="system-icons" aria-hidden="true"><div class="signal"><span></span><span></span><span></span><span></span></div><div class="wifi"></div><div class="battery"></div></div></div>
+    <header class="app-header"><button class="back" data-jump="2" aria-label="Back to refill cart">←</button><h2>Auto-Refill Settings</h2></header>
+    <div class="app-body">
+     <div class="banner banner-green" id="subscriptionBanner"><span class="banner-icon" id="subIcon" aria-hidden="true">✓</span><div><strong id="subTitle">Auto-Refill Subscription Active</strong><p>We will request your approval 24 hours before debit. No unapproved charges.</p></div></div>
+     <div class="panel">
+      <div class="mini-label">Next Refill</div>
+      <div class="cycle-amount">₹550</div>
+      <div class="cycle-date">Due 31 Jan</div>
+      <span class="sr-only">Next Refill: ₹550 • Due 31 Jan</span>
+      <div class="mt-4 border-t border-slate-200 pt-3 flex items-center gap-2">
+       <span class="green-pill" id="approvalPill"><span class="green-dot"></span>Approval required</span>
+      </div>
+     </div>
+     <div class="info-row"><span class="info-symbol">i</span><span>You control whether this refill cycle proceeds.</span></div>
+     <div class="state" id="approvalState" role="status"></div>
+    </div>
+    <footer class="app-footer"><button class="primary" id="approveCycle">Approve Next Cycle</button><button class="secondary" id="pauseCycle">Skip / Pause This Month</button></footer>
+    <div class="homebar" aria-hidden="true"></div>
+   </article>
+   <p class="caption">Consent is requested before any recurring debit.</p>
+  </section>
+  <div class="connector"><button data-jump="4" aria-label="Go to prescription recovery" title="Rx expired recovery"><span class="arrow-line"></span></button></div>
+  <section class="station" id="station4" aria-labelledby="label4">
+   <button class="step-label" data-jump="4"><span class="step-num">04</span><span><b id="label4">RX_EXPIRED Recovery Gate</b><small>Regulatory exception</small></span></button>
+   <article class="phone" aria-label="Prescription Review">
+    <div class="android-status"><span>9:41</span><div class="system-icons" aria-hidden="true"><div class="signal"><span></span><span></span><span></span><span></span></div><div class="wifi"></div><div class="battery"></div></div></div>
+    <header class="app-header"><button class="back" data-jump="3" aria-label="Back to auto-refill settings">←</button><h2>Prescription Review</h2></header>
+    <div class="app-body">
+     <div class="gate-illustration" aria-hidden="true">!</div>
+     <div class="banner banner-amber"><span class="banner-icon" aria-hidden="true">!</span><div><strong>Prescription Expired (Day 90 Limit Reached)</strong></div></div>
+     <p class="recovery-copy">Under CDSCO Rule 65, an authorized prescriber must renew your prescription before we can process payment or dispense.</p>
+     <div class="panel gate-checks">
+      <div><span class="blocked">×</span> Payment blocked</div>
+      <div><span class="blocked">×</span> Dispensing blocked</div>
+     </div>
+     <div class="state" id="recoveryState" role="status"></div>
+    </div>
+    <footer class="app-footer"><button class="primary" id="teleconsult">Book 5-Min Teleconsult Renewal</button><button class="secondary" id="uploadRx">Upload New Prescription PDF</button></footer>
+    <div class="homebar" aria-hidden="true"></div>
+   </article>
+   <p class="caption">Renewal or verification must occur before refilling.</p>
+  </section>
+ </div>
+</main>
+<footer class="bottom-note">
+ <span><b>Prototype only.</b> All medication, prices, dates, authentication, subscriptions, and interactions are illustrative; no real payments, bookings, uploads, authentication or dispensing occur. The “Day 90” expiry policy and Rule 65 copy are supplied design assumptions, not verified universal legal requirements. <a href="https://www.cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf#page=76" target="_blank" rel="noopener noreferrer">CDSCO Rule 65(11)</a> restricts repeat dispensing according to the prescriber's directions; validate expiry logic and the final wording with compliance.</span>
+</footer>
+<dialog id="dialog" aria-labelledby="modalTitle">
+ <button class="modal-close" id="closeDialog" aria-label="Close dialog">×</button>
+ <h3 id="modalTitle"></h3><p id="modalCopy"></p><div id="modalContent" class="modal-actions"></div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(() => {
+ const $ = id => document.getElementById(id);
+ const board = $('board'), viewport = $('viewport'), dialog = $('dialog');
+ let fitAll = true, expired = false, isPaused = false, approved = false, toastTimer;
+ function layout() {
+  const padding = parseFloat(getComputedStyle(viewport).paddingLeft)+parseFloat(getComputedStyle(viewport).paddingRight);
+  const scale = fitAll ? Math.min(1, Math.max(.25,(viewport.clientWidth - padding)/1575)) : 1;
+  board.style.zoom = scale;
+  $('fit').setAttribute('aria-pressed',String(fitAll));$('actual').setAttribute('aria-pressed',String(!fitAll));
+  $('fit').classList.toggle('active',fitAll);$('actual').classList.toggle('active',!fitAll);
+ }
+ function jump(n) {
+   document.querySelectorAll('.station').forEach((s,i)=>s.classList.toggle('selected',i===n-1));
+   const station=$('station'+n);
+   if (!fitAll || board.getBoundingClientRect().width>viewport.clientWidth) {
+     const rect=station.getBoundingClientRect(), vr=viewport.getBoundingClientRect();
+     if(rect.left<vr.left || rect.right>vr.right) viewport.scrollTo({left:viewport.scrollLeft+rect.left-vr.left-16,behavior:'smooth'});
+   }
+ }
+ function toast(text) { clearTimeout(toastTimer);$('toast').textContent=text;$('toast').classList.add('show');toastTimer=setTimeout(()=>$('toast').classList.remove('show'),4200); }
+ function state(id,text,warn=false){let el=$(id);el.textContent=text;el.className='state'+(text?' show':'')+(warn?' warn':'');}
+ function pill(id,text,warn=false){let p=$(id);p.textContent='';let dot=document.createElement('span');dot.className='green-dot';dot.style.background=warn?'#D97706':'';p.append(dot,document.createTextNode(text));p.style.background=warn?'#FEF3C7':'';p.style.borderColor=warn?'#FCD34D':'';p.style.color=warn?'#92400E':'';if(text==='Approval required'){dot.style.background='#94A3B8';p.style.background='#F1F5F9';p.style.borderColor='#CBD5E1';p.style.color='#475569';}}
+ function setExpired(value,announce=true){expired=value;$('validMode').setAttribute('aria-pressed',String(!value));$('expiredMode').setAttribute('aria-pressed',String(value));pill('rxChip',value?'Rx expired':'Verified Rx',value);if(value){approved=false;state('cartState','Refill unavailable until prescription is renewed.',true);state('approvalState','Auto-refill blocked until prescription is renewed.',true);pill('approvalPill','Rx review required',true);}else{state('cartState','');state('approvalState','');refreshSubscription();}if(announce)toast(value?'Expired Rx scenario selected. Try confirming a refill.':'Valid Rx scenario selected.');}
+ function modal(title,copy,render){$('modalTitle').textContent=title;$('modalCopy').textContent=copy;$('modalContent').replaceChildren();render($('modalContent'));dialog.showModal();}
+ function action(parent,text,css,fn){let b=document.createElement('button');b.type='button';b.className=css;b.textContent=text;b.addEventListener('click',fn);parent.appendChild(b);return b;}
+ function close(){dialog.close();}
+ function requireRx(){if(expired){jump(4);toast('Prescription expired — payment and dispensing are blocked.');return false;}return true;}
+ function refreshSubscription(){let banner=$('subscriptionBanner');banner.classList.toggle('banner-green',!isPaused);banner.classList.toggle('banner-amber',isPaused);$('subIcon').textContent=isPaused?'Ⅱ':'✓';$('subTitle').textContent=isPaused?'Auto-Refill Paused This Month':'Auto-Refill Subscription Active';$('pauseCycle').textContent=isPaused?'Resume Auto-Refill':'Skip / Pause This Month';pill('approvalPill',expired?'Rx review required':isPaused?'Cycle paused':approved?'Next cycle approved':'Approval required',expired||isPaused);$('approveCycle').disabled=isPaused;}
+ document.querySelectorAll('[data-jump]').forEach(b=>b.addEventListener('click',()=>jump(Number(b.dataset.jump))));
+ $('fit').onclick=()=>{fitAll=true;layout();viewport.scrollLeft=0;};$('actual').onclick=()=>{fitAll=false;layout();};$('validMode').onclick=()=>setExpired(false);$('expiredMode').onclick=()=>setExpired(true);
+ $('closeDialog').onclick=close;
+ $('openSecurely').onclick=()=>modal('Verify your identity','Choose a simulated authentication method. No real credentials or biometrics are collected.',parent=>{
+   const verify=method=>{close();$('authState').classList.add('show');jump(2);toast(method+' verified in demo. Refill cart opened.');};
+   action(parent,'Simulate OTP verification','primary',()=>verify('OTP'));
+   action(parent,'Simulate fingerprint verification','secondary',()=>verify('Fingerprint'));
+   action(parent,'Cancel','ghost',close);
+ });
+ $('confirmRefill').onclick=()=>{if(!requireRx())return;state('cartState','✓ Refill confirmed in demo. Estimated delivery: 30 Jan.');jump(3);toast('Refill confirmed (demo only). Auto-refill settings opened.');};
+ $('snooze').onclick=()=>modal('Snooze for 30 days?','Use this option if you have already refilled offline. No order or payment will be created.',parent=>{
+   action(parent,'Confirm 30-day snooze','primary',()=>{close();state('cartState','✓ Reminders snoozed for 30 days. No order placed.');toast('Refill reminder snoozed for 30 days.');});
+   action(parent,'Keep reminder','secondary',close);
+ });
+ $('approveCycle').onclick=()=>{if(!requireRx())return;modal('Approve next refill cycle?','Approve ₹550 for the next scheduled cycle. This prototype will not initiate any real debit.',parent=>{
+   action(parent,'Approve ₹550 (demo)','primary',()=>{close();approved=true;refreshSubscription();state('approvalState','✓ Next cycle approved. No real charge has been made.');toast('Next cycle approved in demo.');});
+   action(parent,'Not now','secondary',close);
+ });};
+ $('pauseCycle').onclick=()=>{if(isPaused){isPaused=false;approved=false;refreshSubscription();state('approvalState','Auto-refill resumed. New approval is required.');toast('Auto-refill resumed.');return;}
+ modal('Pause this month?','The next scheduled refill and debit will be skipped. You can resume from this screen.',parent=>{
+  action(parent,'Pause this cycle','primary',()=>{close();isPaused=true;approved=false;refreshSubscription();state('approvalState','This month’s refill has been paused. No charge will be made.',true);toast('Next cycle paused.');});
+  action(parent,'Keep active','secondary',close);
+ });};
+ $('teleconsult').onclick=()=>{setExpired(true,false);modal('Book teleconsult renewal','Select a sample appointment slot. This is a simulated booking; prescription review remains required.',parent=>{
+  ['Today · 10:30 AM','Today · 4:15 PM','Tomorrow · 9:00 AM'].forEach((slot,i)=>{let l=document.createElement('label');l.className='slot';let r=document.createElement('input');r.type='radio';r.name='slot';r.value=slot;r.checked=i===0;l.append(r,document.createTextNode(slot));parent.append(l);});
+  action(parent,'Confirm demo booking','primary',()=>{let chosen=parent.querySelector('input:checked').value;close();state('recoveryState','✓ Demo teleconsult requested: '+chosen+'. Awaiting prescription renewal.');toast('Demo teleconsult requested; refill remains blocked.');});
+  action(parent,'Cancel','secondary',close);
+ });};
+ $('uploadRx').onclick=()=>{setExpired(true,false);modal('Upload new prescription PDF','Select a sample PDF to simulate submitting it for review. The file stays on your device; do not select a real medical record.',parent=>{
+  const f=document.createElement('input');f.className='upload';f.type='file';f.accept='.pdf,application/pdf';f.setAttribute('aria-label','Select sample PDF');parent.append(f);
+  const submit=action(parent,'Submit for demo review','primary',()=>{let file=f.files[0];if(!file||(!file.name.toLowerCase().endsWith('.pdf')&&file.type!=='application/pdf'))return;close();state('recoveryState','✓ Sample PDF selected. Pending verification; refill remains blocked.');toast('Demo PDF review requested. No file was uploaded.');});
+  submit.disabled=true;f.onchange=()=>{let file=f.files[0];submit.disabled=!(file&&(file.name.toLowerCase().endsWith('.pdf')||file.type==='application/pdf'));};
+  action(parent,'Cancel','secondary',close);
+ });};
+ $('reset').onclick=()=>{if(dialog.open)close();expired=false;approved=false;isPaused=false;setExpired(false,false);refreshSubscription();$('authState').classList.remove('show');['cartState','approvalState','recoveryState'].forEach(id=>state(id,''));jump(1);viewport.scrollLeft=0;toast('Prototype reset.');};
+ window.addEventListener('resize',layout);if(window.innerWidth<900)fitAll=false;refreshSubscription();layout();
+})();
+</script>
+</body>
+</html>
