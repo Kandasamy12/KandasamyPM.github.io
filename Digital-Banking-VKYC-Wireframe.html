@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Banking V-KYC | Interactive Wireframe</title>
+<!-- Tailwind CDN is optional; the embedded CSS mirrors required utilities so the prototype works offline. -->
+<script src="https://cdn.tailwindcss.com" async></script>
+<style>
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#0f172a;background:#f1f5f9;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}button:focus-visible,input:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}button{transition:background .15s,border .15s,box-shadow .15s}h1,h2,p{margin:0} [hidden]{display:none!important}
+.flex{display:flex}.items-center{align-items:center}.justify-between{justify-content:space-between}.gap-3{gap:12px}.font-semibold{font-weight:600}.text-slate-500{color:#64748b}
+main{max-width:1300px;margin:auto;padding:30px 30px 22px}.top{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}.kicker{font-weight:700;color:#475569;font-size:12px;letter-spacing:.07em}.top h1{font-size:27px;letter-spacing:-.7px;line-height:1.25;margin-top:7px;font-weight:750}.subtitle{font-size:14px;color:#64748b;margin-top:7px}.controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.nav-btn{border:1px solid #cbd5e1;background:#fff;color:#334155;border-radius:8px;padding:8px 12px;font-size:12px;font-weight:650}.nav-btn[aria-current=true]{border-color:#2563eb;color:#1d4ed8;background:#eff6ff}.rail{display:flex;align-items:center;gap:12px;padding:22px 3px 18px;overflow-x:auto;scroll-behavior:smooth}.stage{flex:0 0 360px;min-width:360px}.frame-label{font-size:12px;font-weight:700;color:#475569;text-align:left;margin-bottom:10px}.phone{width:360px;height:800px;border:1px solid #cbd5e1;border-radius:12px;background:#fff;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 6px 18px #0f172a09;position:relative}.stage.is-active .phone{border-color:#60a5fa;box-shadow:0 0 0 2px #bfdbfe}.arrow{flex:0 0 28px;background:transparent;border:0;padding:0;color:#2563eb;font-size:24px;font-weight:600;margin-top:30px}.status{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:700;padding:11px 18px 6px;min-height:31px}.status-right{display:flex;align-items:center;gap:5px;font-size:11px}.signal{display:flex;align-items:flex-end;gap:2px;height:12px}.signal i{display:block;background:#0f172a;width:3px;border-radius:1px}.signal i:nth-child(1){height:4px}.signal i:nth-child(2){height:7px}.signal i:nth-child(3){height:10px}.battery{border:1px solid #0f172a;width:16px;height:9px;border-radius:2px;padding:1px}.battery:after{content:"";display:block;background:#0f172a;width:10px;height:5px;border-radius:1px}.progress-wrap{padding:12px 20px 13px;border-bottom:1px solid #e2e8f0}.progress-label{display:flex;justify-content:space-between;font-size:11px;font-weight:650;color:#475569;margin-bottom:8px}.progress{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}.progress span{height:5px;border-radius:3px;background:#e2e8f0}.progress span.done{background:#10b981}.progress span.current{background:#2563eb}.screen-head{display:flex;align-items:center;gap:7px;padding:19px 20px 11px}.screen-head h2{font-size:21px;letter-spacing:-.55px;line-height:1.23;font-weight:750}.back{border:0;background:none;color:#0f172a;font-size:22px;padding:0 3px 0 0;line-height:1}.content{padding:0 20px 12px;display:flex;flex:1;flex-direction:column;gap:13px;min-height:0}.intro{font-size:13px;color:#64748b;line-height:1.55}.checklist{display:grid;gap:10px}.check-card{display:flex;gap:12px;align-items:flex-start;border:1px solid #cbd5e1;border-radius:12px;padding:13px 12px;background:#fff;min-height:75px}.check{display:grid;place-items:center;border-radius:50%;background:#d1fae5;color:#10b981;flex:0 0 24px;height:24px;font-size:17px;font-weight:800;line-height:1}.check-card strong{font-size:14px;font-weight:700;display:block;line-height:1.3}.check-card p{font-size:12.5px;color:#475569;line-height:1.4;margin-top:4px}.footer-actions{margin-top:auto;display:grid;gap:9px}.primary{width:100%;padding:14px 9px;min-height:48px;background:#0f172a;color:#fff;border:1px solid #0f172a;border-radius:12px;font-size:13.5px;font-weight:700;line-height:1.3}.primary:not(:disabled):hover{background:#26364e}.home{width:106px;height:4px;margin:9px auto 10px;border-radius:5px;background:#0f172a}.timer{display:flex;align-items:center;gap:9px;border:1px solid #fcd34d;background:#fef3c7;color:#92400e;border-radius:12px;padding:11px 10px;font-size:12px;line-height:1.35;font-weight:650}.timer-icon{color:#d97706;font-size:18px;line-height:1}.timer.finished{background:#ecfdf5;border-color:#a7f3d0;color:#065f46}.label{font-size:12px;font-weight:700;color:#334155;margin-bottom:7px}.dates{display:grid;grid-template-columns:1.25fr 1fr .6fr;gap:7px}.chip{background:#fff;border:1px solid #cbd5e1;border-radius:9px;padding:10px 5px;font-size:12px;font-weight:650;color:#334155;line-height:1.3;min-height:42px}.chip[aria-pressed=true]{background:#eff6ff;border-color:#2563eb;color:#1d4ed8;box-shadow:inset 0 0 0 1px #2563eb}.slots{display:grid;grid-template-columns:1fr 1fr;gap:9px}.slot{min-height:55px;padding:10px 6px;font-size:12px;white-space:normal}.hint{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:11px;font-size:12px;line-height:1.5;color:#475569}.hint strong{color:#0f172a}.preview{border:1px solid #cbd5e1;border-radius:12px;padding:12px;background:#f8fafc;text-align:center}.pan{height:91px;max-width:190px;margin:auto;border:1px dashed #94a3b8;border-radius:9px;background:#e2e8f0;position:relative;display:flex;align-items:center;gap:10px;padding:13px;text-align:left}.portrait{width:42px;height:46px;border-radius:5px;border:1px solid #94a3b8;display:grid;place-items:center;color:#64748b;font-size:23px;background:#f1f5f9}.pan-copy{flex:1}.pan-copy strong{font-size:11px;color:#334155}.pan-line{height:5px;border-radius:3px;background:#94a3b8;margin-top:6px}.pan-line.short{width:65%}.preview-caption{font-size:11px;color:#64748b;margin-top:6px}.fields{display:grid;gap:8px}.field{border:1px solid #cbd5e1;border-radius:10px;padding:8px 11px;min-height:58px}.field-head{display:flex;align-items:center;justify-content:space-between;gap:6px}.field label{font-size:11px;font-weight:650;color:#64748b}.edit,.text-link{border:0;background:none;color:#2563eb;font-size:12px;font-weight:700;padding:2px 0}.field input{display:block;width:100%;border:0;background:transparent;color:#0f172a;font-size:14px;font-weight:700;outline-offset:2px;padding:3px 0 1px}.field input:not([readonly]){border-bottom:1px solid #2563eb}.text-link{font-size:13px;padding:8px;justify-self:center}.feedback{font-size:12px;line-height:1.4;color:#047857;min-height:16px}.feedback:empty{display:none}.feedback.error{color:#b45309}.note{font-size:12px;color:#64748b;line-height:1.5;max-width:1120px}.screen-hint{font-size:11px;color:#64748b}.small-summary{font-size:12px;color:#334155;line-height:1.4}.reset{background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:9px 13px;font-weight:700;font-size:12px;color:#334155}
+@media(max-width:700px){main{padding:20px 12px}.top h1{font-size:23px}.rail{padding-top:16px}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<main class="mx-auto">
+ <div class="top flex justify-between gap-3"><div><div class="kicker">PRODUCT MANAGEMENT · INTERACTIVE WIREFRAME</div><h1>Digital Banking Video-KYC (V-KYC) Onboarding Flow</h1><p class="subtitle">Android Compact · 360 × 800 · Three-screen user journey</p></div><button type="button" class="reset" id="reset">Reset demo</button></div>
+ <nav class="controls flex" aria-label="Jump to wireframe">
+  <button class="nav-btn" data-go="1" aria-current="true">Readiness check</button><button class="nav-btn" data-go="2">Slot booking</button><button class="nav-btn" data-go="3">OCR review</button>
+ </nav>
+ <div class="rail flex items-center" id="rail">
+  <section class="stage is-active" id="stage1">
+   <div class="frame-label">01 · PRE-VKYC READINESS CHECK</div>
+   <article class="phone" aria-label="Pre-VKYC readiness check">
+    <div class="status"><span>9:41</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+    <div class="progress-wrap"><div class="progress-label"><span>Device readiness</span><span>Step 3 of 5</span></div><div class="progress" role="img" aria-label="Step 3 of 5"><span class="done"></span><span class="done"></span><span class="current"></span><span></span><span></span></div></div>
+    <header class="screen-head"><h2>V-KYC Readiness Check</h2></header>
+    <div class="content">
+     <p class="intro">Let's check your device before connecting to an RBI V-CIP officer.</p>
+     <div class="checklist">
+      <div class="check-card"><span class="check" aria-hidden="true">✓</span><div><strong>Camera Permissions</strong><p>Granted &amp; Tested</p></div></div>
+      <div class="check-card"><span class="check" aria-hidden="true">✓</span><div><strong>Microphone Access</strong><p>Audio Input Clear</p></div></div>
+      <div class="check-card"><span class="check" aria-hidden="true">✓</span><div><strong>Network Connectivity</strong><p>4G Network Optimal (2.4 Mbps)</p></div></div>
+      <div class="check-card"><span class="check" aria-hidden="true">✓</span><div><strong>Identity Document Ready</strong><p>Original PAN Card in Hand</p></div></div>
+     </div>
+     <div class="footer-actions"><button class="primary" id="continue">Continue to Slot Selection</button></div>
+    </div><div class="home" aria-hidden="true"></div>
+   </article>
+  </section>
+  <button class="arrow" data-go="2" aria-label="Go to slot booking">→</button>
+  <section class="stage" id="stage2">
+   <div class="frame-label">02 · ATOMIC V-KYC SLOT BOOKING</div>
+   <article class="phone" aria-label="Atomic V-KYC slot booking">
+    <div class="status"><span>9:41</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+    <div class="progress-wrap"><div class="progress-label"><span>Schedule verification</span><span>Step 4 of 5</span></div><div class="progress" role="img" aria-label="Step 4 of 5"><span class="done"></span><span class="done"></span><span class="done"></span><span class="current"></span><span></span></div></div>
+    <header class="screen-head"><button class="back" data-go="1" aria-label="Back to readiness check">←</button><h2>Schedule V-KYC Call</h2></header>
+    <div class="content">
+     <div class="timer" id="timer"><span class="timer-icon" aria-hidden="true">◷</span><span id="timerText">Slot Held for 09:59 • Atomic Hold Active</span></div>
+     <div><div class="label">Select date</div><div class="dates" role="group" aria-label="Select date"><button class="chip date" data-date="Today" aria-pressed="true">Today (Selected)</button><button class="chip date" data-date="Tomorrow" aria-pressed="false">Tomorrow</button><button class="chip date" data-date="Sun" aria-pressed="false">Sun</button></div></div>
+     <div><div class="label">Available 15-minute slots</div><div class="slots" role="group" aria-label="Select time slot"><button class="chip slot" data-slot="10:15 AM - 10:30 AM" aria-pressed="true">10:15 AM - 10:30 AM</button><button class="chip slot" data-slot="10:30 AM - 10:45 AM" aria-pressed="false">10:30 AM - 10:45 AM</button><button class="chip slot" data-slot="11:00 AM - 11:15 AM" aria-pressed="false">11:00 AM - 11:15 AM</button><button class="chip slot" data-slot="11:15 AM - 11:30 AM" aria-pressed="false">11:15 AM - 11:30 AM</button></div></div>
+     <div class="hint">Your slot is reserved atomically. No double-booking.</div>
+     <p id="bookingFeedback" class="feedback" role="status"></p>
+     <div class="footer-actions"><button class="primary" id="lock">Lock V-KYC Slot</button></div>
+    </div><div class="home" aria-hidden="true"></div>
+   </article>
+  </section>
+  <button class="arrow" data-go="3" aria-label="Go to OCR review">→</button>
+  <section class="stage" id="stage3">
+   <div class="frame-label">03 · ASSISTIVE IDENTITY OCR REVIEW</div>
+   <article class="phone" aria-label="Assistive identity OCR review">
+    <div class="status"><span>9:41</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+    <div class="progress-wrap"><div class="progress-label"><span>Identity review</span><span>Step 4 of 5</span></div><div class="progress" role="img" aria-label="Step 4 of 5"><span class="done"></span><span class="done"></span><span class="done"></span><span class="current"></span><span></span></div></div>
+    <header class="screen-head"><button class="back" data-go="2" aria-label="Back to slot selection">←</button><h2>Verify Extracted Details</h2></header>
+    <div class="content">
+     <div class="preview"><div class="pan" role="img" aria-label="Illustrative scanned PAN card placeholder"><div class="portrait" aria-hidden="true">▧</div><div class="pan-copy"><strong>PAN CARD</strong><div class="pan-line"></div><div class="pan-line short"></div><div class="pan-line"></div></div></div><p class="preview-caption">Scanned PAN card · sample preview</p></div>
+     <div class="fields">
+      <div class="field"><div class="field-head"><label for="fullName">Full Name (as on PAN)</label><button class="edit" data-edit="fullName" aria-label="Edit full name">Edit</button></div><input id="fullName" type="text" value="KANDASAMY KS" readonly autocomplete="off"></div>
+      <div class="field"><div class="field-head"><label for="panNumber">PAN Number</label><button class="edit" data-edit="panNumber" aria-label="Edit PAN number">Edit</button></div><input id="panNumber" type="text" value="ABCDE1234F" readonly autocomplete="off" maxlength="10"></div>
+      <div class="field"><div class="field-head"><label for="dob">Date of Birth</label><button class="edit" data-edit="dob" aria-label="Edit date of birth">Edit</button></div><input id="dob" type="text" value="15/04/1988" readonly autocomplete="off" placeholder="DD/MM/YYYY" maxlength="10"></div>
+     </div>
+     <p class="hint">AI-assisted OCR extraction. Please verify details before live V-CIP officer verification.</p>
+     <div class="footer-actions"><p id="ocrFeedback" class="feedback" role="status"></p><button class="primary" id="submit">Submit for Officer Verification</button><button class="text-link" id="rescan">Rescan Document</button></div>
+    </div><div class="home" aria-hidden="true"></div>
+   </article>
+  </section>
+ </div>
+ <p class="note">Portfolio prototype only. Device checks, availability, atomic hold, OCR and officer submission are simulated locally; no camera, identity upload, real bank booking or transmission occurs. Use example data only. The progress steps and sample dates are illustrative.</p>
+</main>
+<script>
+(()=>{const $=id=>document.getElementById(id), q=s=>Array.from(document.querySelectorAll(s));let date='Today',slot='10:15 AM - 10:30 AM',remaining=599,deadline=0,locked=false;
+const show=(id,msg,error=false)=>{const el=$(id);el.textContent=msg;el.classList.toggle('error',error)};
+const format=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
+function renderTimer(){if(deadline&&!locked) remaining=Math.max(0,Math.ceil((deadline-Date.now())/1000));$('timer').classList.toggle('finished',locked);$('timerText').textContent=locked?'Slot Locked • '+date+' · '+slot:remaining?'Slot Held for '+format(remaining)+' • Atomic Hold Active':'Hold Expired • Select a slot again';$('lock').disabled=locked||remaining===0;$('lock').textContent=locked?'Slot Locked':'Lock V-KYC Slot';if(!remaining&&!locked)show('bookingFeedback','Your hold expired. Select a time to start a new hold.',true)}
+function begin(){if(!deadline&&!locked&&remaining>0){deadline=Date.now()+remaining*1000;renderTimer()}}
+function go(n){q('.stage').forEach(el=>el.classList.toggle('is-active',el.id==='stage'+n));q('.nav-btn').forEach(el=>el.setAttribute('aria-current',el.dataset.go===String(n)?'true':'false'));$('stage'+n).scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});if(n===2)begin()}
+function restartHold(){locked=false;remaining=599;deadline=Date.now()+remaining*1000;show('bookingFeedback','');renderTimer()}
+q('[data-go]').forEach(b=>b.addEventListener('click',()=>go(Number(b.dataset.go))));
+$('continue').onclick=()=>go(2);
+q('.date').forEach(b=>b.onclick=()=>{date=b.dataset.date;q('.date').forEach(el=>{let selected=el===b;el.setAttribute('aria-pressed',selected);el.textContent=el.dataset.date+(selected?' (Selected)':'')});restartHold()});
+q('.slot').forEach(b=>b.onclick=()=>{slot=b.dataset.slot;q('.slot').forEach(el=>el.setAttribute('aria-pressed',el===b));restartHold()});
+$('lock').onclick=()=>{renderTimer();if(remaining===0||locked)return;locked=true;deadline=0;renderTimer();show('bookingFeedback','Slot locked in demo. Continue to identity review.');go(3)};
+function finishEdit(b){let input=$(b.dataset.edit);input.readOnly=true;b.textContent='Edit';b.setAttribute('aria-expanded','false')}
+q('.edit').forEach(b=>{b.setAttribute('aria-expanded','false');b.onclick=()=>{const input=$(b.dataset.edit);if(input.readOnly){$('submit').disabled=false;$('submit').textContent='Submit for Officer Verification';show('ocrFeedback','');input.readOnly=false;b.textContent='Done';b.setAttribute('aria-expanded','true');input.focus();input.select()}else finishEdit(b)};$(b.dataset.edit).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();finishEdit(b)}})});
+function validDate(v){let m=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(v);if(!m)return false;let d=new Date(+m[3],+m[2]-1,+m[1]);return d.getFullYear()===+m[3]&&d.getMonth()===+m[2]-1&&d.getDate()===+m[1]&&d<=new Date()}
+$('submit').onclick=()=>{let name=$('fullName').value.trim(),pan=$('panNumber').value.trim().toUpperCase(),dob=$('dob').value.trim();if(!name||! /^[A-Z]{5}[0-9]{4}[A-Z]$/.test(pan)||!validDate(dob)){show('ocrFeedback','Check name, PAN format and date (DD/MM/YYYY).',true);return}if(!locked){show('ocrFeedback','Please lock a V-KYC slot before submission.',true);return}$('panNumber').value=pan;q('.edit').forEach(finishEdit);show('ocrFeedback','Details submitted in demo. Officer verification is pending.');$('submit').textContent='Submitted for Officer Verification';$('submit').disabled=true};
+function resetOcr(){for(let [id,value] of Object.entries({fullName:'KANDASAMY KS',panNumber:'ABCDE1234F',dob:'15/04/1988'}))$(id).value=value;q('.edit').forEach(finishEdit);$('submit').disabled=false;$('submit').textContent='Submit for Officer Verification'}
+$('rescan').onclick=()=>{resetOcr();show('ocrFeedback','Sample document rescanned. Review the extracted values.')};
+$('reset').onclick=()=>{date='Today';slot='10:15 AM - 10:30 AM';remaining=599;deadline=0;locked=false;q('.date').forEach(el=>{let sel=el.dataset.date===date;el.setAttribute('aria-pressed',sel);el.textContent=el.dataset.date+(sel?' (Selected)':'')});q('.slot').forEach(el=>el.setAttribute('aria-pressed',el.dataset.slot===slot));resetOcr();show('bookingFeedback','');show('ocrFeedback','');renderTimer();go(1)};
+setInterval(renderTimer,250);renderTimer();
+})();
+</script>
+</body>
+</html>
