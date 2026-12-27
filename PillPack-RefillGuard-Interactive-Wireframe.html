@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PillPack RefillGuard — Interactive PM Wireframe</title>
+<style>
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#0F172A;background:#F1F5F9;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}h1,h2,h3,p{margin:0}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.47}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}button{transition:background .15s,border-color .15s}button:hover:not(:disabled){filter:brightness(.96)}[hidden]{display:none!important}
+main{max-width:1260px;margin:auto;padding:30px 26px 22px}.top{display:flex;justify-content:space-between;align-items:flex-end;gap:15px;flex-wrap:wrap}.top h1{font-size:29px;letter-spacing:-.8px;line-height:1.2;font-weight:800}.subtitle{font-size:14px;color:#64748b;margin-top:7px}.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.nav-btn,.reset{border:1px solid #CBD5E1;border-radius:9px;background:white;color:#334155;font-size:12px;font-weight:650;padding:9px 12px}.nav-btn[aria-current=true]{background:#eff6ff;border-color:#2563eb;color:#1d4ed8}.rail{display:flex;align-items:center;gap:12px;overflow-x:auto;scroll-behavior:smooth;padding:21px 3px 19px;scrollbar-width:thin;scrollbar-color:#94a3b8 transparent}.stage{min-width:360px;flex:0 0 360px}.frame-label{font-size:11px;color:#475569;font-weight:750;letter-spacing:.035em;margin-bottom:9px}.phone{width:360px;height:800px;display:flex;flex-direction:column;background:#fff;border:1px solid #CBD5E1;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px #0f172a0b}.stage.active .phone{border-color:#60a5fa;box-shadow:0 0 0 2px #bfdbfe}.arrow{flex:0 0 28px;color:#2563eb;font-size:25px;font-weight:650;border:0;background:transparent;padding:0;margin-top:27px}.status{display:flex;justify-content:space-between;align-items:center;padding:11px 18px 7px;font-size:12px;font-weight:700}.status-right{display:flex;gap:5px;align-items:center;font-size:11px}.signal{display:flex;align-items:flex-end;gap:2px;height:12px}.signal i{display:block;background:#0f172a;width:3px;border-radius:1px}.signal i:nth-child(1){height:4px}.signal i:nth-child(2){height:7px}.signal i:nth-child(3){height:10px}.battery{border:1px solid #0f172a;width:16px;height:9px;border-radius:2px;padding:1px}.battery:after{content:"";display:block;background:#0f172a;width:10px;height:5px;border-radius:1px}.screen-head{padding:14px 20px 15px;border-bottom:1px solid #e2e8f0;display:flex;gap:10px;align-items:flex-start;min-height:58px}.screen-head h2{font-size:21px;font-weight:780;line-height:1.25;letter-spacing:-.5px}.screen-head .small{margin-top:4px}.back{font-size:23px;line-height:1.15;border:0;color:#0f172a;background:transparent;padding:0}.content{display:flex;flex-direction:column;gap:12px;flex:1;padding:15px 20px 12px;min-height:0;overflow-y:auto;scrollbar-width:thin}.card{border:1px solid #CBD5E1;border-radius:12px;background:#fff;padding:13px;display:grid;gap:9px}.lead{font-size:21px;line-height:1.35;font-weight:750;letter-spacing:-.4px}.small{font-size:12px;color:#64748b;line-height:1.5}.small strong{color:#334155}.body{font-size:13px;color:#334155;line-height:1.5}.hint-list{padding-left:17px;margin:0;display:grid;gap:11px;font-size:13px;color:#334155;line-height:1.5}.hint-list li::marker{color:#10b981}.badge{display:inline-flex;align-items:center;gap:5px;border:1px solid #a7f3d0;background:#ecfdf5;border-radius:999px;padding:4px 8px;color:#047857;font-size:10.5px;font-weight:700;align-self:start;width:fit-content;max-width:100%;line-height:1.25}.badge:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}.badge.amber{border-color:#fcd34d;background:#fef3c7;color:#b45309}.badge.neutral{background:#f1f5f9;border-color:#cbd5e1;color:#475569}.badge.blue{background:#eff6ff;border-color:#bfdbfe;color:#1d4ed8}.footer-actions{margin-top:auto;display:grid;gap:8px}.primary,.outline{width:100%;border-radius:12px;min-height:45px;font-size:13.5px;font-weight:700;padding:11px 9px;line-height:1.35}.primary{background:#0f172a;color:#fff;border:1px solid #0f172a}.primary:hover:not(:disabled){background:#26374d}.outline{background:#fff;color:#0f172a;border:1px solid #cbd5e1}.link{color:#2563eb;border:0;background:transparent;padding:7px 3px;font-size:13px;font-weight:700;justify-self:center}.message{font-size:12px;color:#047857;line-height:1.4}.message:empty{display:none}.message.warn{color:#92400e}.home{width:106px;height:4px;margin:0 auto 10px;border-radius:99px;background:#0f172a;flex:none}.toggle-row{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;position:relative;font-size:13px;color:#334155;font-weight:600;line-height:1.4}.toggle-row input[type=checkbox]{position:absolute;opacity:0;width:42px;height:24px;right:0;cursor:pointer}.switch{flex:0 0 42px;height:24px;background:#CBD5E1;border-radius:99px;position:relative;transition:background .15s}.switch:after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:white;box-shadow:0 1px 3px #0f172a30;transition:transform .15s}.toggle-row input:checked+.switch{background:#10B981}.toggle-row input:checked+.switch:after{transform:translateX(18px)}.toggle-row input:focus-visible+.switch{outline:3px solid #60a5fa;outline-offset:3px}.toggle-row input:disabled+.switch{opacity:.5}.helper{border:1px solid #e2e8f0;border-radius:12px;background:#f8fafc;padding:11px;color:#475569;font-size:12px;line-height:1.5}.helper.alert{color:#92400e;border-color:#fcd34d;background:#fffbeb}.helper.success{background:#f0fdf4;border-color:#a7f3d0;color:#047857}.note{font-size:12px;color:#64748b;line-height:1.6;max-width:1150px}.section-line{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;font-weight:750;color:#334155}.section-line .small{font-weight:500}.cycle-card{display:grid;gap:8px;border-radius:12px;border:1px solid #fcd34d;background:#fffbeb;padding:12px}.cycle-card.clear{border-color:#a7f3d0;background:#f0fdf4}.cycle-card.unknown{border-color:#cbd5e1;background:#f8fafc}.cycle-card h3{font-size:17px;line-height:1.3;letter-spacing:-.2px}.cycle-date{display:flex;align-items:baseline;justify-content:space-between;gap:6px;border-top:1px solid #e2e8f0;padding-top:9px}.cycle-date span{font-size:12px;color:#475569}.cycle-date strong{font-size:17px;font-weight:800}.meds{display:grid;gap:8px}.med{display:grid;grid-template-columns:1fr auto;gap:5px 8px;align-items:center;border:1px solid #CBD5E1;border-radius:12px;background:white;padding:10px 11px;text-align:left;width:100%;min-height:80px}.med-name{font-size:14px;font-weight:750}.med-desc{font-size:11.5px;color:#64748b;line-height:1.35;margin-top:3px}.med>span:nth-child(2){color:#2563eb;font-size:20px;font-weight:700}.med .badge{grid-column:1 / 2}.timeline{display:grid;gap:10px}.timeline-row{display:grid;grid-template-columns:15px 1fr;gap:9px;align-items:start}.timeline-marker{height:12px;width:12px;margin-top:3px;border-radius:100%;border:2px solid #94a3b8;background:white}.timeline-marker.done{background:#10b981;border-color:#10b981}.timeline-marker.flag{background:#fbbf24;border-color:#d97706}.timeline-row strong{font-size:13px;color:#334155;display:block;line-height:1.3}.timeline-row p{font-size:11.5px;color:#64748b;line-height:1.4;margin-top:3px}.field{display:grid;gap:6px;font-size:12px;font-weight:700;color:#334155}.field select{min-width:0;width:100%;border:1px solid #cbd5e1;border-radius:9px;background:#fff;color:#0f172a;padding:10px;font-size:13px;min-height:43px}.check{display:flex;align-items:flex-start;gap:8px;font-size:12px;color:#334155;line-height:1.45;cursor:pointer}.check input{accent-color:#0f172a;width:17px;height:17px;flex:none;margin:0}.support-options{display:grid;grid-template-columns:1fr 1fr;gap:8px}.support-options button{border:1px solid #CBD5E1;background:white;border-radius:10px;padding:10px 6px;font-size:12px;font-weight:700;color:#0f172a;min-height:42px}.queue-summary{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-radius:12px;background:#f8fafc;border:1px solid #cbd5e1}.queue-summary div{font-size:12px;color:#475569}.queue-summary strong{display:block;font-size:22px;color:#0f172a;line-height:1.15}.task-list{display:grid;gap:7px}.task{border:1px solid #cbd5e1;border-radius:10px;background:white;padding:9px 10px;display:grid;gap:5px;text-align:left;line-height:1.35;color:#0f172a;width:100%}.task.selected{border:2px solid #2563eb;padding:8px 9px;background:#f8fbff}.task-title{font-size:13px;font-weight:750;display:flex;justify-content:space-between;gap:6px;align-items:center}.task .small{font-size:11px}.two-buttons{display:grid;grid-template-columns:1fr 1fr;gap:7px}.two-buttons .outline{font-size:12px;min-height:39px;padding:8px 5px}
+@media(max-width:650px){main{padding:19px 12px}.top h1{font-size:24px}.rail{padding-top:16px}.stage{min-width:360px}.nav-btn{padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){.rail{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><div><h1>PillPack RefillGuard</h1><p class="subtitle">Product management wireframe · US market · Android Compact · 360 × 800</p></div><button class="reset" id="reset">Reset demo</button></div>
+<nav class="nav" aria-label="Jump to wireframe">
+<button class="nav-btn" data-go="1" aria-current="true">Opt-in &amp; preferences</button><button class="nav-btn" data-go="2">Refill status</button><button class="nav-btn" data-go="3">Issue details</button><button class="nav-btn" data-go="4">Report &amp; support</button><button class="nav-btn" data-go="5">Pharmacy queue</button>
+</nav>
+<div class="rail" id="rail">
+<section class="stage active" id="stage1"><div class="frame-label">01 · NOTIFICATION &amp; OPT-IN</div><article class="phone" aria-label="RefillGuard opt-in">
+<div class="status"><span>9:41</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+<header class="screen-head"><h2>RefillGuard</h2></header>
+<div class="content">
+<div class="card" style="gap:12px"><span class="badge blue">Next refill cycle</span><p class="lead">Know if your next medication supply needs attention.</p><p class="body">See refill risks, track pharmacy follow-up, and report changes before your next pack arrives.</p></div>
+<ul class="hint-list"><li>Updates are based on verified dispensing records and shipment status.</li><li>Your pharmacy team reviews any issue. RefillGuard never changes your prescriptions.</li></ul>
+<div class="card"><label class="toggle-row"><span>Enable proactive RefillGuard updates</span><input type="checkbox" role="switch" id="optIn"><span class="switch" aria-hidden="true"></span></label><p class="small">Optional. You can turn these updates off at any time.</p></div>
+<div class="card"><label class="toggle-row"><span>Allow privacy-safe notifications</span><input type="checkbox" role="switch" id="push"><span class="switch" aria-hidden="true"></span></label><p class="small">Generic alerts only. Medication details stay inside the secure experience.</p></div>
+<div class="helper" id="prefsSummary">Standard pharmacy care remains available even if you do not enable proactive updates.</div>
+<div class="footer-actions"><p class="message" id="msg1" role="status"></p><button class="primary" id="start">View refill status</button><button class="link" id="usual">Continue with standard care</button></div>
+</div><div class="home" aria-hidden="true"></div></article></section>
+<button class="arrow" data-go="2" aria-label="Go to refill status">→</button>
+<section class="stage" id="stage2"><div class="frame-label">02 · REFILL CONTINUITY DASHBOARD</div><article class="phone" aria-label="Refill cycle status">
+<div class="status"><span>9:41</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+<header class="screen-head"><button data-go="1" class="back" aria-label="Back to preferences">←</button><div><h2>My next pack</h2><p class="small">December 17 · Sample monthly cycle</p></div></header>
+<div class="content">
+<div id="cycleCard" class="cycle-card"><span class="badge amber" id="cycleBadge">Attention needed</span><h3 id="cycleTitle">Two items need pharmacy review</h3><p class="small" id="cycleCopy">Your pharmacy team is checking the renewal and coverage issues.</p><div class="cycle-date"><span id="supplyLabel">Earliest estimated supply end</span><strong id="earliest">Dec 24</strong></div></div>
+<div class="section-line"><span>Your medications</span><span class="small">3 in this cycle</span></div>
+<div class="meds" id="meds"></div>
+<div class="helper" id="arrivalHelper">Estimated arrival: Dec 22, pending verification. A resolved claim alone does not confirm supply.</div>
+<div class="footer-actions"><p class="message" id="msg2" role="status"></p><button class="primary" id="viewIssue">View issue details</button><button class="outline" id="reportFromStatus">Report a change</button><button class="link" id="contactFromStatus">Contact pharmacist</button></div>
+</div><div class="home" aria-hidden="true"></div></article></section>
+<button class="arrow" data-go="3" aria-label="Go to issue details">→</button>
+<section class="stage" id="stage3"><div class="frame-label">03 · ISSUE DETAILS &amp; TIMELINE</div><article class="phone" aria-label="Medication issue details">
+<div class="status"><span>9:41</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+<header class="screen-head"><button class="back" data-go="2" aria-label="Back to refill status">←</button><div><h2>Refill details</h2><p class="small">Secure status · Sample prescription</p></div></header>
+<div class="content">
+<label class="field">Prescription<select id="detailSelect"><option value="A">Medication A</option><option value="B">Medication B</option><option value="C">Medication C</option></select></label>
+<div class="card"><div class="section-line"><span id="detailName">Medication B</span><span class="badge amber" id="detailBadge">Renewal needed</span></div><p class="small" id="detailDate">Estimated supply through Dec 24</p><p class="body" id="detailReason">Your pharmacy needs an updated prescription from your prescriber before it can prepare the next pack.</p></div>
+<div class="card"><div class="section-line"><span>Resolution timeline</span></div><div class="timeline" id="timeline"></div></div>
+<div class="helper" id="detailHelper">Estimated supply dates are not confirmed doses remaining. If your supply differs, report a change or contact a pharmacist.</div>
+<div class="footer-actions"><button class="primary" id="detailContact">Contact pharmacist</button><button class="outline" id="detailReport">Report a change</button><button class="link" data-go="2">Back to all medications</button></div>
+</div><div class="home" aria-hidden="true"></div></article></section>
+<button class="arrow" data-go="4" aria-label="Go to report and support">→</button>
+<section class="stage" id="stage4"><div class="frame-label">04 · REPORT A CHANGE &amp; SUPPORT</div><article class="phone" aria-label="Report medication changes or contact pharmacy">
+<div class="status"><span>9:41</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+<header class="screen-head"><button class="back" data-go="3" aria-label="Back to details">←</button><div><h2>Report a change</h2><p class="small">Send an issue for pharmacy review</p></div></header>
+<div class="content">
+<div class="card"><h3 class="section-line">What has changed?</h3><label class="field">Medication<select id="reportMed"><option value="A">Medication A</option><option value="B">Medication B</option><option value="C">Medication C</option></select></label><label class="field">Reason<select id="reportType"><option value="">Select a reason</option><option value="outside">Received supply elsewhere</option><option value="remaining">Remaining supply differs</option><option value="change">Prescription changed</option><option value="travel">Upcoming travel or delivery change</option><option value="other">Other issue (needs review)</option></select></label><label class="check"><input type="checkbox" id="reportConfirm"><span>I understand this is a review request, not a prescription change or an order.</span></label><button class="primary" id="submitReport" disabled>Submit for pharmacy review</button><p class="message" id="msg4" role="status"></p></div>
+<div class="helper alert" id="reportWarning">For a possible medication supply gap, contact your pharmacy directly. Do not change or stop medication based on this prototype.</div>
+<div class="card"><h3 class="section-line">Contact pharmacist</h3><p class="small">Choose how you would reach the pharmacy team. No real call or message is sent.</p><div class="support-options"><button id="call">Phone support</button><button id="message">Secure message</button></div><p class="message" id="supportMsg" role="status"></p></div>
+<div class="footer-actions"><button class="outline" data-go="2">Back to refill status</button><button class="link" data-go="5">View pharmacist simulator →</button></div>
+</div><div class="home" aria-hidden="true"></div></article></section>
+<button class="arrow" data-go="5" aria-label="Go to pharmacy simulator">→</button>
+<section class="stage" id="stage5"><div class="frame-label">05 · PHARMACY EXCEPTION QUEUE (STAFF SIMULATOR)</div><article class="phone" aria-label="Simulated pharmacist exception queue">
+<div class="status"><span>9:41</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+<header class="screen-head"><button class="back" data-go="4" aria-label="Back to report change">←</button><div><h2>Exception queue</h2><p class="small">Simulated authorized pharmacy staff view</p></div></header>
+<div class="content">
+<div class="queue-summary"><div>Open tasks<strong id="openCount">2</strong></div><div>Next supply end<strong style="font-size:17px" id="queueDate">Dec 24</strong></div></div>
+<div id="tasks" class="task-list"></div>
+<div class="card" id="taskAction"><div class="section-line"><span>Review selected issue</span></div><p class="body" id="taskInfo">Select an issue to see its review requirements.</p><label class="check"><input type="checkbox" id="evidence"><span id="evidenceLabel">Simulate pharmacist verification of supporting evidence.</span></label><button class="primary" id="resolve" disabled>Record verified clearance</button><div class="two-buttons"><button class="outline" id="followUp">Request follow-up</button><button class="outline" id="markUnknown">Mark uncertain</button></div><p class="message" id="msg5" role="status"></p></div>
+<div class="card"><div class="section-line"><span>Shipment verification</span><span class="badge neutral" id="etaBadge">Unverified</span></div><p class="small" id="etaText">Sample planned arrival: Dec 22. Verify only after all active exceptions clear and supply dates are reconciled.</p><button class="outline" id="verifyEta">Record verified arrival estimate</button><button class="link" id="delay">Simulate delivery delay</button></div>
+<div class="footer-actions"><button class="outline" data-go="2">View updated patient status</button></div>
+</div><div class="home" aria-hidden="true"></div></article></section>
+</div>
+<p class="note">Independent portfolio prototype; not affiliated with Amazon or PillPack. All prescriptions, supply dates, alerts, consent choices, clinical reviews and logistics are fictional and simulated in memory. No real health data, refill, prescription modification, call or notification is processed. Pharmacy staff screens demonstrate workflow, not real clinical authority.</p>
+</main>
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id), q=s=>Array.from(document.querySelectorAll(s));
+const reasons={outside:'Received supply elsewhere',remaining:'Remaining supply differs',change:'Prescription changed',travel:'Upcoming travel or delivery change',other:'Other issue (needs review)'};
+const base={A:{date:'Dec 28',original:'Ready'},B:{date:'Dec 24',original:'Renewal needed'},C:{date:'Dec 27',original:'Claim rejected'}};
+let state;
+const fresh=()=>({optIn:false,push:false,detail:'B',selected:'B-renewal',eta:'unverified',tasks:[
+{id:'B-renewal',med:'B',type:'renewal',title:'Renewal needed',owner:'Pharmacy → prescriber',state:'open',reason:'Your pharmacy needs an updated prescription from your prescriber before it can prepare the next pack.'},
+{id:'C-claim',med:'C',type:'claim',title:'Claim rejected',owner:'Pharmacy → coverage team',state:'open',reason:'Insurance processing needs review. Pharmacy staff are checking the claim before confirming the next pack.'} ]});
+const unresolved=()=>state.tasks.filter(t=>t.state!=='resolved');
+const openFor=k=>unresolved().filter(t=>t.med===k);
+const tasksFor=k=>state.tasks.filter(t=>t.med===k);
+const uncertain=()=>unresolved().some(t=>t.type==='report'||t.state==='unknown'||t.uncertain);
+const timingGood=()=>state.eta==='verified'&&unresolved().length===0&&!uncertain();
+function say(id,msg,warn=false){const el=$(id);el.textContent=msg;el.classList.toggle('warn',warn)}
+function go(n){q('.stage').forEach(x=>x.classList.toggle('active',x.id==='stage'+n));q('.nav-btn').forEach(x=>x.setAttribute('aria-current',String(x.dataset.go===String(n))));$('stage'+n).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'nearest',inline:'center'})}
+function badge(el,text,cls=''){el.className='badge'+(cls?' '+cls:'');el.textContent=text}
+function selectDetail(k){state.detail=k;$('detailSelect').value=k;$('reportMed').value=k;renderDetail();renderReport()}
+function makeMed(k){
+ const tasks=openFor(k), relevant=tasks[0], hasReport=tasks.some(t=>t.type==='report'||t.state==='unknown'||t.uncertain);
+ const btn=document.createElement('button');btn.className='med';btn.dataset.med=k;btn.setAttribute('aria-label','View Medication '+k+' details');
+ const header=document.createElement('div');const name=document.createElement('div');name.className='med-name';name.textContent='Medication '+k;const desc=document.createElement('p');desc.className='med-desc';desc.textContent=hasReport?'Supply status needs review':'Estimated supply through '+base[k].date;header.append(name,desc);
+ const chevron=document.createElement('span');chevron.textContent='›';chevron.setAttribute('aria-hidden','true');
+ const status=document.createElement('span');badge(status,hasReport?'Needs review':relevant?relevant.title:'Ready',hasReport?'neutral':relevant?'amber':'');
+ btn.append(header,chevron,status);btn.onclick=()=>{selectDetail(k);go(3)};return btn;
+}
+function renderPrefs(){
+ $('optIn').checked=state.optIn;$('push').checked=state.push;$('push').disabled=!state.optIn;
+ $('prefsSummary').textContent=state.optIn?(state.push?'Proactive updates and generic notifications enabled. Nonurgent alerts are limited to one daily digest.':'Proactive updates enabled. External notifications are off.'):'Proactive updates off. Standard pharmacy care and existing refill operations remain available.';
+}
+function renderDashboard(){
+ const u=unresolved(), count=new Set(u.filter(t=>t.med).map(t=>t.med)).size, unknown=uncertain(), isGood=timingGood(), card=$('cycleCard');
+ card.className='cycle-card'+(isGood?' clear':unknown?' unknown':'');
+ if(unknown){badge($('cycleBadge'),'Needs review','neutral');$('cycleTitle').textContent='Supply status needs pharmacy review';$('cycleCopy').textContent='A reported change or uncertain record requires pharmacist verification. We cannot confirm continuity yet.';}
+ else if(count){badge($('cycleBadge'),'Attention needed','amber');$('cycleTitle').textContent=count===1?'One item needs pharmacy review':count+' items need pharmacy review';$('cycleCopy').textContent='Your pharmacy team is following up on '+(count===1?'the open issue.':'the open issues.');}
+ else if(isGood){badge($('cycleBadge'),'On track','');$('cycleTitle').textContent='Your cycle is on track';$('cycleCopy').textContent='All sample exceptions have cleared and the projected arrival has been verified. This is not proof of delivery.';}
+ else{badge($('cycleBadge'),state.eta==='delayed'?'Delivery risk':'Awaiting verification','amber');$('cycleTitle').textContent=state.eta==='delayed'?'Delivery timing needs review':'Issues cleared; arrival not verified';$('cycleCopy').textContent='Pharmacy must confirm arrival timing before we can show this cycle as on track.'}
+ $('supplyLabel').textContent=unknown?'Earliest supply end':'Earliest estimated supply end';$('earliest').textContent=unknown?'Needs review':'Dec 24';
+ $('meds').replaceChildren(...['A','B','C'].map(makeMed));
+ const eta=$('arrivalHelper');eta.className='helper'+(isGood?' success':state.eta==='delayed'?' alert':'');
+ eta.textContent=state.eta==='delayed'?'Projected delivery Dec 26 is later than estimated supply end. An open pharmacy task requires review.':isGood?'Verified projected arrival: Dec 22. Actual delivery remains to be confirmed.':'Estimated arrival: Dec 22, pending verification. Do not rely on this estimate as confirmation of supply.';
+ $('viewIssue').textContent=u.length?'View issue details':'View refill details';
+}
+function timelineRow(title,desc,kind){const row=document.createElement('div');row.className='timeline-row';const marker=document.createElement('div');marker.className='timeline-marker '+kind;marker.setAttribute('aria-hidden','true');const detail=document.createElement('div'), b=document.createElement('strong'),p=document.createElement('p');b.textContent=title;p.textContent=desc;detail.append(b,p);row.append(marker,detail);return row}
+function renderDetail(){
+ const k=state.detail, outstanding=openFor(k), all=tasksFor(k), first=outstanding[0], latest=all[all.length-1];
+ const needs=outstanding.some(t=>t.type==='report'||t.state==='unknown'||t.uncertain);
+ $('detailSelect').value=k;$('detailName').textContent='Medication '+k;badge($('detailBadge'),needs?'Needs review':first?first.title:'Ready',needs?'neutral':first?'amber':'');
+ $('detailDate').textContent=needs?'Supply status requires review':'Estimated supply through '+base[k].date;
+ $('detailReason').textContent=needs?'A reported change or uncertain record requires pharmacist review. No medication changes are made by this system.':first?first.reason:'No open prescription exception in this demo. Pharmacy still needs to verify overall cycle timing.';
+ const rows=[timelineRow('Supply record reviewed','Projected coverage recorded for this cycle.','done')];
+ if(first){
+  rows.push(timelineRow(first.title,'Detected in this sample cycle.','flag'));
+  rows.push(timelineRow(first.state==='unknown'?'Information needs verification':first.state==='following'?'Follow-up requested':'Assigned to pharmacy',first.owner,first.state==='following'?'done':'flag'));
+  rows.push(timelineRow('Verify resolution','Pending authorized review and supporting evidence.',''));
+ }else if(latest){
+  rows.push(timelineRow('Issue reviewed','Pharmacy recorded evidence in the simulator.','done'));
+  rows.push(timelineRow('Exception cleared','Awaiting complete cycle and delivery verification.','done'));
+ }else{rows.push(timelineRow('Prescription ready','No open issue for this medication.','done'));}
+ rows.push(timelineRow(timingGood()?'Arrival estimate verified':'Cycle confirmation pending',timingGood()?'Projected Dec 22. Delivery not yet confirmed.':'All open exceptions and timing must be checked.',timingGood()?'done':''));
+ $('timeline').replaceChildren(...rows);
+ $('detailHelper').textContent='Estimated supply dates are not confirmed doses remaining. If your supply differs, report a change or contact your pharmacy.';
+}
+function renderReport(){const med=$('reportMed').value, type=$('reportType').value;$('submitReport').disabled=!med||!type||!$('reportConfirm').checked}
+function taskNeeds(t){if(!t)return ''; if(t.type==='renewal')return 'Verify prescriber renewal and reconcile the authorized prescription against planned packet contents.';if(t.type==='claim')return 'Verify claim acceptance and applicable coverage before recording clearance.';if(t.type==='delivery')return 'Verify updated carrier/fulfillment status and pharmacist-approved continuity plan.';return 'Reported: '+t.reason+'. Reconcile supply records with the patient, prescriber or pharmacy. Record clearance only after authorized review.'}
+function renderQueue(){
+ const u=unresolved();$('openCount').textContent=u.length;$('queueDate').textContent=uncertain()?'Review':'Dec 24';
+ if(!u.some(t=>t.id===state.selected))state.selected=u[0]?.id||null;
+ const list=u.map(t=>{
+  const b=document.createElement('button');b.className='task'+(t.id===state.selected?' selected':'');b.dataset.task=t.id;b.setAttribute('aria-pressed',String(t.id===state.selected));
+  const line=document.createElement('div');line.className='task-title';const title=document.createElement('span');title.textContent=(t.med?'Med '+t.med+' · ':'')+t.title;const chip=document.createElement('span');badge(chip,t.state==='unknown'?'Review':t.state==='following'?'Follow-up':'Open',t.state==='unknown'?'neutral':t.state==='following'?'blue':'amber');line.append(title,chip);
+  const desc=document.createElement('div');desc.className='small';desc.textContent=t.owner+(t.med?' · '+base[t.med].date:' · cycle');b.append(line,desc);b.onclick=()=>{state.selected=t.id;$('evidence').checked=false;say('msg5','');renderQueue()};return b;
+ });
+ if(!u.length){const empty=document.createElement('div');empty.className='helper success';empty.textContent='No open exceptions. Verify projected arrival before confirming the cycle.';list.push(empty);}
+ $('tasks').replaceChildren(...list);
+ const t=u.find(x=>x.id===state.selected);$('taskInfo').textContent=t?taskNeeds(t):'All sample issues have a verified disposition.';
+ $('evidence').disabled=!t;$('resolve').disabled=!t||!$('evidence').checked;$('followUp').disabled=!t;$('markUnknown').disabled=!t;
+ badge($('etaBadge'),state.eta==='verified'?'Verified':state.eta==='delayed'?'Delayed':'Unverified',state.eta==='verified'?'':state.eta==='delayed'?'amber':'neutral');
+ $('etaText').textContent=state.eta==='verified'?'Verified projected arrival: Dec 22. Actual delivery still needs confirmation.':state.eta==='delayed'?'Projected arrival Dec 26. Delivery risk is open; pharmacist review required.':'Sample planned arrival: Dec 22. Verify only after all active exceptions clear and supply dates are reconciled.';
+ $('verifyEta').disabled=u.length>0||state.eta==='verified';$('delay').disabled=state.eta==='delayed';
+}
+function sync(){renderPrefs();renderDashboard();renderDetail();renderReport();renderQueue()}
+q('[data-go]').forEach(b=>b.onclick=()=>go(Number(b.dataset.go)));
+$('optIn').onchange=()=>{state.optIn=$('optIn').checked;if(!state.optIn)state.push=false;say('msg1',state.optIn?'Proactive updates enabled.':'Proactive updates withdrawn; standard care continues.');renderPrefs()};
+$('push').onchange=()=>{if(!state.optIn)return;state.push=$('push').checked;say('msg1',state.push?'Generic alerts enabled.':'External notifications disabled.');renderPrefs()};
+$('start').onclick=()=>go(2);
+$('usual').onclick=()=>{state.optIn=false;state.push=false;renderPrefs();say('msg1','Standard care selected. No proactive alerts.');go(2)};
+$('viewIssue').onclick=()=>{selectDetail(unresolved().find(t=>t.med)?.med||'A');go(3)};
+$('reportFromStatus').onclick=()=>{selectDetail(unresolved().find(t=>t.med)?.med||'A');go(4)};
+$('contactFromStatus').onclick=()=>{go(4);$('supportMsg').textContent='Choose a contact option below.'};
+$('detailSelect').onchange=()=>selectDetail($('detailSelect').value);
+$('detailContact').onclick=()=>{go(4);$('supportMsg').textContent='Choose a contact option for Medication '+state.detail+'.'};
+$('detailReport').onclick=()=>{selectDetail(state.detail);go(4)};
+$('reportMed').onchange=()=>{say('msg4','');renderReport()};$('reportType').onchange=()=>{say('msg4','');renderReport()};$('reportConfirm').onchange=renderReport;
+$('submitReport').onclick=()=>{
+ if($('submitReport').disabled)return;
+ const k=$('reportMed').value,r=$('reportType').value,id=k+'-report';
+ let existing=state.tasks.find(t=>t.id===id);
+ if(existing&&existing.state!=='resolved'){say('msg4','A review request already exists for Medication '+k+'. '+(existing.reportReason===r?'Duplicate suppressed.':'Existing request updated with the new reason.'));if(existing.reportReason!==r){existing.reportReason=r;existing.reportReasons=[...new Set([...(existing.reportReasons||[]),r])];existing.reason=existing.reportReasons.map(x=>reasons[x]).join('; ');existing.state='open'}}
+ else{if(!existing){existing={id,med:k,type:'report',title:'Reported change',owner:'Pharmacy review',state:'open',reportReason:r,reportReasons:[r],reason:reasons[r]};state.tasks.push(existing)}else{existing.state='open';existing.reportReason=r;existing.reportReasons=[r];existing.reason=reasons[r]}say('msg4','Request received in this demo. Pharmacy review pending. No prescription or order changed.')}
+ state.eta='unverified';state.selected=id;state.detail=k;$('evidence').checked=false;$('reportConfirm').checked=false;sync();
+};
+$('call').onclick=()=>say('supportMsg','Simulated phone support handoff. No real call was placed.');
+$('message').onclick=()=>say('supportMsg','Simulated secure pharmacy message handoff. Nothing was sent.');
+$('evidence').onchange=()=>{$('resolve').disabled=!state.selected||!$('evidence').checked};
+$('resolve').onclick=()=>{
+ const t=unresolved().find(x=>x.id===state.selected);if(!t||!$('evidence').checked)return;
+ t.state='resolved';if(t.type==='delivery')state.eta='unverified';$('evidence').checked=false;say('msg5','Verified clearance recorded in the simulator. Other unresolved issues remain open.');sync();
+};
+$('followUp').onclick=()=>{const t=unresolved().find(x=>x.id===state.selected);if(!t)return;t.state='following';$('evidence').checked=false;say('msg5','Follow-up recorded; task stays open.');sync()};
+$('markUnknown').onclick=()=>{const t=unresolved().find(x=>x.id===state.selected);if(!t)return;t.state='unknown';t.uncertain=true;state.eta='unverified';$('evidence').checked=false;say('msg5','Uncertain information flagged. Patient status needs review.',true);sync()};
+$('verifyEta').onclick=()=>{if(unresolved().length)return;state.eta='verified';say('msg5','Projected arrival Dec 22 verified in this simulation. No actual delivery confirmed.');sync()};
+$('delay').onclick=()=>{state.eta='delayed';let d=state.tasks.find(t=>t.id==='cycle-delay');if(d)d.state='open';else state.tasks.push({id:'cycle-delay',med:null,type:'delivery',title:'Delivery delay',owner:'Pharmacy → fulfillment',state:'open',reason:'Carrier delay may interrupt supply.'});state.selected='cycle-delay';$('evidence').checked=false;say('msg5','Carrier delay simulated. A cycle-level exception reopened; no “on track” reassurance.',true);sync()};
+function reset(){state=fresh();$('reportMed').value='B';$('reportType').value='';$('reportConfirm').checked=false;$('evidence').checked=false;['msg1','msg2','msg4','msg5','supportMsg'].forEach(id=>say(id,''));sync();go(1)}
+$('reset').onclick=reset;
+reset();
+})();
+</script>
+</body>
+</html>
