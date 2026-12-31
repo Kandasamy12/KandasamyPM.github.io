@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qube ShowReady AI — Interactive PM Wireframe</title>
+<style>
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#0f172a;background:#f1f5f9;--navy:#0f172a;--slate:#64748b;--border:#cbd5e1;--green:#047857;--greenbg:#ecfdf5;--amber:#b45309;--amberbg:#fffbeb;--red:#b91c1c;--redbg:#fef2f2;--blue:#2563eb}
+*{box-sizing:border-box}body{margin:0}h1,h2,h3,p{margin:0}button,select,input,textarea{font:inherit}button{cursor:pointer;transition:background .15s,border-color .15s}button:disabled{cursor:not-allowed;opacity:.48}button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}[hidden]{display:none!important}
+main{max-width:1520px;margin:auto;padding:30px 26px 22px}.top{display:flex;justify-content:space-between;align-items:flex-end;gap:15px;flex-wrap:wrap}.top h1{font-weight:800;font-size:29px;letter-spacing:-.8px;line-height:1.2}.subtitle{font-size:14px;color:var(--slate);margin-top:7px}.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px}.controls label{font-size:12px;font-weight:700;color:#475569}.controls select,.select{min-width:0;border:1px solid var(--border);border-radius:9px;background:white;color:#334155;padding:9px 10px;font-size:12px;font-weight:600}.controls .demo-note{font-size:11.5px;color:var(--slate);line-height:1.45}.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.nav-btn,.reset{border:1px solid var(--border);border-radius:9px;background:white;color:#334155;font-size:12px;font-weight:650;padding:9px 12px}.nav-btn[aria-current=true]{background:#eff6ff;border-color:var(--blue);color:#1d4ed8}.rail{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-behavior:smooth;padding:21px 3px 19px}.stage{min-width:360px;flex:0 0 360px}.frame-label{font-size:11px;color:#475569;font-weight:750;letter-spacing:.035em;margin-bottom:9px}.phone{width:360px;height:800px;display:flex;flex-direction:column;background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden;box-shadow:0 6px 20px #0f172a0b}.stage.active .phone{border-color:#60a5fa;box-shadow:0 0 0 2px #bfdbfe}.arrow{flex:0 0 28px;color:var(--blue);font-size:25px;font-weight:650;border:0;background:transparent;padding:0;margin-top:399px}.status{display:flex;justify-content:space-between;align-items:center;padding:11px 18px 7px;font-size:12px;font-weight:700}.status-right{display:flex;gap:5px;align-items:center;font-size:11px}.signal{display:flex;align-items:flex-end;gap:2px;height:12px}.signal i{display:block;background:var(--navy);width:3px;border-radius:1px}.signal i:nth-child(1){height:4px}.signal i:nth-child(2){height:7px}.signal i:nth-child(3){height:10px}.battery{border:1px solid var(--navy);width:16px;height:9px;border-radius:2px;padding:1px}.battery:after{content:"";display:block;background:var(--navy);width:10px;height:5px;border-radius:1px}.screen-head{padding:13px 20px 14px;border-bottom:1px solid #e2e8f0;display:flex;gap:8px;align-items:flex-start}.screen-head h2{font-size:21px;font-weight:780;line-height:1.25;letter-spacing:-.5px}.screen-head p{font-size:11.5px;color:var(--slate);margin-top:4px;line-height:1.35}.back{font-size:23px;border:0;color:var(--navy);background:transparent;padding:0;line-height:1.15}.content{display:flex;flex-direction:column;gap:11px;flex:1;padding:13px 19px 12px;min-height:0;overflow-y:auto;scrollbar-width:thin}.card{border:1px solid var(--border);border-radius:12px;background:#fff;padding:12px;display:grid;gap:7px}.semibold{font-weight:700}.lead{font-size:20px;line-height:1.3;font-weight:750;letter-spacing:-.4px}.small{font-size:11.5px;color:var(--slate);line-height:1.45}.bodytext{font-size:13px;color:#334155;line-height:1.45}.label{font-size:11px;font-weight:700;color:#475569;letter-spacing:.02em}.mini{font-size:10.5px;color:var(--slate);line-height:1.45}.card h3{font-size:14px;font-weight:750;line-height:1.4}.row{display:flex;justify-content:space-between;align-items:center;gap:7px}.badge{display:inline-flex;align-items:center;justify-content:center;gap:5px;border:1px solid #cbd5e1;background:#f8fafc;border-radius:999px;padding:4px 8px;color:#475569;font-size:10px;line-height:1.2;font-weight:750;white-space:nowrap}.badge::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block}.badge.low,.badge.green{border-color:#a7f3d0;background:#ecfdf5;color:#047857}.badge.medium,.badge.high{border-color:#fde68a;background:#fffbeb;color:#b45309}.badge.critical{border-color:#fecaca;background:#fef2f2;color:#b91c1c}.badge.unknown{border-color:#cbd5e1;background:#f1f5f9;color:#475569}.badge.blue{background:#eff6ff;border-color:#bfdbfe;color:#1d4ed8}
+.footer-actions{display:grid;gap:8px;margin-top:auto;padding-top:3px}.primary,.outline{width:100%;border-radius:12px;min-height:42px;font-size:13px;font-weight:700;padding:10px 8px;line-height:1.35}.primary{background:var(--navy);color:#fff;border:1px solid var(--navy)}.primary:hover:not(:disabled){background:#26374d}.outline{background:#fff;color:var(--navy);border:1px solid var(--border)}.outline:hover:not(:disabled){background:#f8fafc}.link{color:var(--blue);border:0;background:transparent;padding:6px;font-size:12px;font-weight:700;justify-self:center}.message{font-size:11.5px;color:#047857;line-height:1.4}.message:empty{display:none}.message.warn{color:var(--amber)}.tracker-footer{flex:0 0 auto;background:#fff;padding:8px 19px 10px;border-top:1px solid #e2e8f0;margin-top:0}.home{width:106px;height:4px;margin:0 auto 10px;border-radius:99px;background:var(--navy);flex:0 0 4px}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--border);border-radius:12px;padding:11px 8px;gap:6px;background:#f8fafc}.metric{display:grid;gap:3px;padding-left:8px;border-left:1px solid #e2e8f0}.metric:first-child{border-left:0;padding-left:4px}.metric strong{font-size:22px;line-height:1.1}.metric span{font-size:10.5px;color:#64748b}.filter{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid var(--border);border-radius:8px;background:#fff;padding:6px 9px;font-size:11px;font-weight:650;color:#475569}.chip[aria-pressed=true]{background:#eff6ff;border-color:#93c5fd;color:#1d4ed8}.queue{display:grid;gap:8px}.queue-card{border:1px solid var(--border);border-radius:12px;background:#fff;padding:10px 11px;display:grid;gap:5px}.queue-card.active{border-color:#d97706;background:#fffbeb}.queue-card.critical{border-color:#fca5a5;background:#fef2f2}.queue-card.unknown{border-color:#94a3b8;background:#f8fafc}.queue-card.closed{border-color:#86efac;background:#f0fdf4}.queue-card strong{font-size:13px;line-height:1.35}.queue-card .mini-link{border:0;color:#2563eb;background:transparent;padding:5px 0;font-weight:700;text-align:left;font-size:12px}
+.risk-card{padding:13px;background:#fffbeb;border-color:#fde68a}.risk-card.critical{background:#fef2f2;border-color:#fecaca}.risk-card.unknown{background:#f8fafc;border-color:#cbd5e1}.risk-card.low{background:#ecfdf5;border-color:#a7f3d0}.risk-number{font-size:30px;font-weight:800;letter-spacing:-1px;line-height:1.1}.risk-number small{font-size:11px;font-weight:600;color:#475569;letter-spacing:0}.risk-bar{background:#e2e8f0;height:7px;border-radius:99px;overflow:hidden;margin-top:2px}.risk-fill{height:100%;background:#d97706;border-radius:99px}.risk-card.low .risk-fill{background:#10b981}.evidence{display:grid;gap:7px}.source{display:grid;grid-template-columns:1fr auto;align-items:start;gap:4px 8px;border-bottom:1px solid #e2e8f0;padding:0 0 8px}.source:last-child{border-bottom:0;padding-bottom:0}.source strong{font-size:12.5px}.source .small{grid-column:1/-1}.helper{border:1px solid #e2e8f0;border-radius:12px;background:#f8fafc;padding:10px;color:#475569;font-size:11.5px;line-height:1.45}.helper.warn{background:var(--amberbg);border-color:#fde68a;color:var(--amber)}.helper.success{background:#ecfdf5;border-color:#a7f3d0;color:#047857}.helper.danger{background:#fef2f2;border-color:#fecaca;color:#b91c1c}.hint-list{padding-left:18px;margin:0;display:grid;gap:8px;font-size:12.5px;color:#334155;line-height:1.4}.hint-list li::marker{color:#10b981}.source-ref{background:#f8fafc;border:1px solid #e2e8f0;padding:9px;border-radius:9px;font-size:11px;color:#475569;line-height:1.4}.source-ref summary{cursor:pointer;color:#1d4ed8;font-weight:750;line-height:1.4}.source-ref p{margin-top:6px}.field{display:grid;gap:4px}.field label{font-size:11px;font-weight:700;color:#475569}.field select,.field textarea{display:block;width:100%;min-width:0;padding:9px 10px;font-size:12px;color:#0f172a;background:white;border:1px solid var(--border);border-radius:8px}.field textarea{resize:vertical;min-height:62px;max-height:110px}.check{display:flex;align-items:flex-start;gap:8px;font-size:12px;line-height:1.4;color:#334155;cursor:pointer}.check input{accent-color:#10b981;width:17px;height:17px;flex:0 0 17px;margin:1px 0}.kv{display:grid;grid-template-columns:1fr 1.5fr;gap:6px 10px;font-size:11.5px;line-height:1.4}.kv dt{color:#64748b}.kv dd{margin:0;color:#0f172a;font-weight:650;overflow-wrap:anywhere}.timeline{display:grid;gap:0}.timeline-item{display:grid;grid-template-columns:10px 1fr;gap:9px;position:relative;padding-bottom:10px}.timeline-item:not(:last-child):before{content:"";height:100%;background:#cbd5e1;width:1px;position:absolute;left:4px;top:9px}.timeline-item:last-child{padding-bottom:0}.dot{background:#cbd5e1;width:9px;height:9px;border-radius:50%;margin-top:4px;position:relative}.timeline-item:first-child .dot{background:#10b981}.timeline-item strong{font-size:12px;line-height:1.35;display:block}.timeline-item p{font-size:10.5px;color:#64748b;line-height:1.35;margin-top:2px}.note{font-size:12px;color:var(--slate);line-height:1.6;max-width:1150px}
+@media(max-width:650px){main{padding:20px 12px}.top h1{font-size:24px}.rail{padding-top:16px}.controls select{max-width:100%;width:100%}.controls{gap:6px}.stage{min-width:360px}.rail{margin-right:-12px;padding-right:12px}}
+@media(max-width:379px){.stage{min-width:calc(100vw - 24px);flex-basis:calc(100vw - 24px)}.phone{width:100%}.content{padding-left:14px;padding-right:14px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><div><h1>Qube ShowReady AI</h1><p class="subtitle">Capstone 11 · Product management wireframe · Android Compact · 360 × 800</p></div><button class="reset" id="reset">Reset demo</button></div>
+<div class="controls">
+<label for="scenario">Scenario</label>
+<select id="scenario">
+<option value="high">Predictive high risk · late DCP transfer</option>
+<option value="critical">Verified critical blocker · preflight deadline</option>
+<option value="stale">Stale device telemetry · unknown readiness</option>
+<option value="noSop">Missing approved SOP · AI abstains</option>
+<option value="timeout">Support ticket response timeout</option>
+</select>
+<span class="demo-note">Changing scenario resets the journey. All events are simulated.</span>
+</div>
+<nav class="nav" aria-label="Jump to wireframe">
+<button class="nav-btn" data-go="1" aria-current="true">Readiness queue</button><button class="nav-btn" data-go="2">Show readiness card</button><button class="nav-btn" data-go="3">AI guidance</button><button class="nav-btn" data-go="4">Ticket approval</button><button class="nav-btn" data-go="5">Resolution tracker</button>
+</nav>
+<div class="rail" id="rail">
+<section class="stage active" id="stage1"><div class="frame-label">01 · SHOW READINESS QUEUE</div>
+<article class="phone" aria-label="Show readiness queue">
+<div class="status"><span class="clock">18:00</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+<header class="screen-head"><div><h2>ShowReady AI</h2><p>Chennai · Demo venue C-01 · Booth operator</p></div></header>
+<div class="content">
+<div class="row"><span class="label">Upcoming shows</span><span class="badge blue">Read-only overlay</span></div>
+<div class="summary"><div class="metric"><strong>3</strong><span>Scheduled</span></div><div class="metric"><strong id="needsCount">2</strong><span>Need review</span></div><div class="metric"><strong id="lowCount">1</strong><span>Low risk</span></div></div>
+<div class="filter" aria-label="Show filter"><button class="chip" data-filter="all" aria-pressed="true">All</button><button class="chip" data-filter="risk" aria-pressed="false">Needs review</button><button class="chip" data-filter="low" aria-pressed="false">Low risk</button></div>
+<div class="queue">
+<div class="queue-card active" id="targetCard">
+<div class="row"><strong>Screen 3 · <span id="queueTime">20:00</span></strong><span class="badge high" id="queueRisk">HIGH</span></div>
+<div id="queueTitle" class="bodytext semibold">Content ingest risk</div>
+<p id="queueDetail" class="small">DCP 72% · ETA 19:40 · 20 min buffer</p>
+<div class="row"><span id="queueIncident" class="mini">Incident: Open</span><button class="mini-link" data-go="2">Review →</button></div>
+</div>
+<div class="queue-card" id="otherMedium"><div class="row"><strong>Screen 2 · 20:30</strong><span class="badge medium">MEDIUM</span></div><p class="small">Transfer buffer narrowing · monitor in existing TMS</p></div>
+<div class="queue-card" id="otherLow"><div class="row"><strong>Screen 1 · 20:15</strong><span class="badge low">LOW</span></div><p class="small">Fresh checks · no verified blocker</p></div>
+</div>
+<div class="helper">Showing authorised venue signals only. Verified critical blockers outrank predictive risk; missing data is unknown, never green.</div>
+<div class="footer-actions"><button class="primary" id="reviewMain" data-go="2">Open Screen 3 readiness</button><p class="mini">Other shows are illustrative queue context; this demo follows Screen 3.</p></div>
+</div><div class="home" aria-hidden="true"></div></article></section>
+<button class="arrow" data-go="2" aria-label="View show readiness card">→</button>
+<section class="stage" id="stage2"><div class="frame-label">02 · SHOW READINESS &amp; EVIDENCE</div>
+<article class="phone" aria-label="Show readiness card and evidence">
+<div class="status"><span class="clock">18:00</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+<header class="screen-head"><button class="back" data-go="1" aria-label="Back to queue">←</button><div><h2>Screen 3 readiness</h2><p><span class="show-ident">SH-203 · 20:00 IST · v4</span></p></div></header>
+<div class="content">
+<div class="card risk-card" id="riskCard">
+<div class="row"><span class="badge high" id="riskBadge">HIGH RISK</span><span id="snapshot" class="mini">18:00 · T−120</span></div>
+<div class="risk-number" id="riskNumber">78% <small>estimated risk</small></div>
+<div id="riskBar" class="risk-bar"><div id="riskFill" class="risk-fill" style="width:78%"></div></div>
+<p class="bodytext" id="riskReason">Transfer ETA leaves 20 minutes before start; recent interruptions.</p>
+<p class="mini" id="riskModel">Illustrative calibrated model score, not a guarantee.</p>
+</div>
+<div class="card"><div class="row"><h3>Verified source signals</h3><span class="mini">Metadata only</span></div>
+<div class="evidence">
+<div class="source"><strong>DCP ingest</strong><span id="dcpBadge" class="badge high">72%</span><p class="small" id="dcpEvidence">Qube Wire · ETA 19:40 · observed 17:59</p></div>
+<div class="source"><strong>KDM / content rights</strong><span id="keyBadge" class="badge green">Valid</span><p class="small" id="keyEvidence">Authorised metadata · full show window covered · 17:59</p></div>
+<div class="source"><strong>Server / device</strong><span id="devBadge" class="badge green">Fresh</span><p class="small" id="devEvidence">TMS status · heartbeat 17:58</p></div>
+</div></div>
+<div class="row"><span class="label">Incident status</span><span id="ackBadge" class="badge blue">OPEN</span></div>
+<div id="readinessNote" class="helper">Acknowledgement records ownership, not show readiness. No playback action is taken.</div>
+<div class="footer-actions"><p class="message" id="msg2" role="status"></p><button id="ack" class="outline">Acknowledge incident</button><button class="primary" data-go="3">Review AI guidance</button></div>
+</div><div class="home" aria-hidden="true"></div></article></section>
+<button class="arrow" data-go="3" aria-label="View AI guidance">→</button>
+<section class="stage" id="stage3"><div class="frame-label">03 · GROUNDED AI GUIDANCE</div>
+<article class="phone" aria-label="AI guidance">
+<div class="status"><span class="clock">18:00</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+<header class="screen-head"><button class="back" data-go="2" aria-label="Back to evidence">←</button><div><h2>AI guidance</h2><p>Approved SOP retrieval · <span class="show-ident">SH-203 · 20:00 IST · v4</span></p></div></header>
+<div class="content">
+<div class="card"><div class="row"><span class="badge green" id="groundBadge">Grounded</span><span class="mini">RAG · demo</span></div><p class="lead" id="guidanceTitle">Check delivery status and escalate</p><p class="bodytext" id="guidanceReason">Possible late content arrival. Confirm the latest authorised delivery evidence and route to distribution support if unresolved.</p></div>
+<div class="card" id="stepsCard"><h3>Suggested next steps</h3><ol class="hint-list" id="guidanceSteps"><li>Open the existing authorised delivery dashboard and confirm ingest progress.</li><li>Review delivery ETA against the configured readiness deadline.</li><li>Escalate with show ID and source timestamps; wait for verified updates.</li></ol></div>
+<details class="source-ref" id="sopSource"><summary id="sopTitle">Delivery escalation SOP · v3.2 · §2</summary><p id="sopText">Sample approved excerpt: “Check current authorised delivery status. Route unresolved transfer exceptions to distribution support using show identifier and observed metadata.”</p><p>Fictional source for demonstration, not a real Qube runbook.</p></details>
+<div class="helper warn" id="guidanceGuard">Staff decide and approve actions. AI cannot generate keys, transfer content, change schedules, restart equipment or control playback.</div>
+<div class="footer-actions"><p class="message" id="msg3" role="status"></p><button class="primary" id="draft">Draft support ticket</button><button class="outline" data-go="2">Back to evidence</button></div>
+</div><div class="home" aria-hidden="true"></div></article></section>
+<button class="arrow" data-go="4" aria-label="View ticket approval">→</button>
+<section class="stage" id="stage4"><div class="frame-label">04 · HUMAN-IN-THE-LOOP APPROVAL</div>
+<article class="phone" aria-label="Support ticket approval">
+<div class="status"><span class="clock">18:00</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+<header class="screen-head"><button class="back" data-go="3" aria-label="Back to AI guidance">←</button><div><h2>Review support ticket</h2><p>Metadata preview · no automatic submission</p></div></header>
+<div class="content">
+<div class="card"><div class="row"><h3>Ticket draft</h3><span class="badge blue" id="draftBadge">Not prepared</span></div><dl class="kv">
+<dt>Show</dt><dd id="ticketShow">—</dd><dt>Issue</dt><dd id="ticketIssue">—</dd><dt>Evidence</dt><dd id="ticketEvidence">—</dd><dt>Routing</dt><dd id="ticketRoute">—</dd>
+</dl><p class="mini" id="ticketTimestamp">Draft from AI guidance to populate this preview.</p></div>
+<div class="field"><label for="team">Authorised recipient</label><select id="team" disabled><option value="delivery">Distribution support</option><option value="noc">Cinema NOC / device support</option><option value="operations">Venue operations support</option></select></div>
+<div class="field"><label for="notes">Operator note (optional, no sensitive data)</label><textarea id="notes" maxlength="180" placeholder="Describe the issue using approved operational metadata." disabled></textarea></div>
+<div class="helper" id="approvalNote">No DCP payload, key bytes, audience data or credentials are included. Requires your explicit approval.</div>
+<label class="check"><input type="checkbox" id="approveCheck" disabled><span>I have reviewed the recipient, evidence and current show version. Approve this simulated ticket.</span></label>
+<div class="footer-actions"><p class="message" id="msg4" role="status"></p><button class="primary" id="submit" disabled>Approve &amp; submit ticket</button><button class="outline" id="cancel" disabled>Discard draft</button><button class="link" data-go="5">View incident tracker →</button></div>
+</div><div class="home" aria-hidden="true"></div></article></section>
+<button class="arrow" data-go="5" aria-label="View incident resolution tracker">→</button>
+<section class="stage" id="stage5"><div class="frame-label">05 · VERIFIED RESOLUTION TRACKER</div>
+<article class="phone" aria-label="Incident resolution tracker">
+<div class="status"><span class="clock">18:00</span><span class="status-right"><span>4G</span><span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><span class="battery" aria-hidden="true"></span></span></div>
+<header class="screen-head"><button class="back" data-go="4" aria-label="Back to ticket approval">←</button><div><h2>Incident tracker</h2><p>Verified resolution &amp; outcome reconciliation</p></div></header>
+<div class="content">
+<div class="card"><div class="row"><h3 id="incidentTitle">Incident SH-203</h3><span class="badge blue" id="incidentStatus">OPEN</span></div><dl class="kv"><dt>Ticket receipt</dt><dd id="ticketReceipt">Not submitted</dd><dt>Readiness</dt><dd id="currentStatus">HIGH RISK</dd><dt>Show outcome</dt><dd id="outcome">Not reconciled</dd></dl></div>
+<div class="card"><h3>Recent audit events</h3><div id="timeline" class="timeline" aria-live="polite"></div><button class="link" id="history" aria-expanded="false">Show full audit history</button></div>
+<div class="card"><div class="row"><h3>Event simulator</h3><span class="badge blue">Demo only</span></div>
+<div class="field"><label for="event">Authoritative event</label><select id="event">
+<option value="resolve">Ingest complete + valid rights + fresh device</option>
+<option value="stale">Required telemetry becomes stale</option>
+<option value="blocker">Verified blocker recurs</option>
+<option value="revise">Schedule revised: new version</option>
+<option value="duplicate">Replay older / duplicate event</option>
+<option value="reconcile">Reconcile pending ticket response</option>
+<option value="started">Verified feature started on schedule</option>
+<option value="delayed">Verified technical delay &gt;5 min</option>
+</select></div><button class="outline" id="apply">Apply simulated event</button><p class="mini">Represents authorised systems, not a command to operate the cinema.</p></div>
+<div id="trackerNote" class="helper">Verify closure only after fresh source checks clear all blockers. A support ticket alone is not proof.</div>
+</div><div class="footer-actions tracker-footer"><p class="message" id="msg5" role="status"></p><button id="verify" class="primary" disabled>Verify resolution</button><button class="outline" data-go="1">Return to readiness queue</button></div><div class="home" aria-hidden="true"></div></article></section>
+</div>
+<p class="note">Independent portfolio concept · Kandasamy KS · Not affiliated with Qube Cinema. Show identifiers, timelines, risk scores, key-status metadata, SOPs, tickets and outcomes are fictional and simulated locally in memory. No actual cinema systems, AI model, media assets, KDMs, support tickets or telemetry are accessed; no real operational change is performed.</p>
+</main>
+<script>
+(()=>{
+const $=id=>document.getElementById(id),q=s=>Array.from(document.querySelectorAll(s));
+const scenarios={
+ high:{risk:'high',clock:18*60,progress:72,title:'Content ingest risk',reason:'Transfer ETA leaves 20 minutes before start; recent interruptions.',source:'delivery',sop:true},
+ critical:{risk:'critical',clock:19*60,progress:72,title:'Verified ingest blocker',reason:'Required content remains incomplete at the configured latest-safe T−60 deadline.',source:'delivery',sop:true},
+ stale:{risk:'unknown',clock:18*60,progress:72,title:'Device status unavailable',reason:'Required device telemetry is stale. Readiness and ML risk cannot be established.',source:'noc',sop:true},
+ noSop:{risk:'high',clock:18*60,progress:72,title:'Content ingest risk',reason:'Transfer ETA leaves 20 minutes before start; recent interruptions.',source:'delivery',sop:false},
+ timeout:{risk:'high',clock:18*60,progress:72,title:'Content ingest risk',reason:'Transfer ETA leaves 20 minutes before start; recent interruptions.',source:'delivery',sop:true}
+};
+const names={delivery:'Distribution support',noc:'Cinema NOC / device support',operations:'Venue operations support'};
+const fmt=m=>String(Math.floor(m/60)%24).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+let scenario,state,filter='all',fullHistory=false,active=1;
+const text=(id,v)=>{$(id).textContent=v};
+function badge(id,label,kind){const el=$(id);el.className='badge '+kind;el.textContent=label}
+function msg(id,t,w=false){const el=$(id);el.textContent=t;el.classList.toggle('warn',w)}
+function log(title,detail=''){state.history.unshift({title,detail,time:fmt(state.clock),version:state.version})}
+function go(n){active=n;q('.stage').forEach(el=>el.classList.toggle('active',el.id==='stage'+n));q('.nav-btn').forEach(el=>el.setAttribute('aria-current',String(+el.dataset.go===n)));const stage=$('stage'+n),rail=$('rail');rail.scrollTo({left:stage.offsetLeft-rail.offsetLeft-((rail.clientWidth-stage.offsetWidth)/2),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
+q('[data-go]').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.go)));
+function reset(){scenario=$('scenario').value;const a=scenarios[scenario];filter='all';fullHistory=false;state={risk:a.risk,clock:a.clock,show:1200,version:4,progress:a.progress,reason:a.reason,title:a.title,source:a.source,sop:a.sop,deviceFresh:a.risk!=='unknown',deviceAt:a.risk==='unknown'?a.clock-45:a.clock-2,ingestAt:a.clock-1,keyAt:a.clock-1,eta:1180,keyValid:true,allClear:false,incident:'OPEN',outcome:'Not reconciled',draft:null,ticket:null,serial:0,ticketCount:0,history:[]};
+ $('notes').value='';$('approveCheck').checked=false;$('event').value='resolve';for(const id of ['msg2','msg3','msg4','msg5'])msg(id,'');
+ log(a.risk==='critical'?'Verified preflight blocker':a.risk==='unknown'?'Freshness check failed':'Predictive risk detected',a.reason);sync();go(1);}
+function riskText(){return state.risk==='critical'?'CRITICAL':state.risk==='unknown'?'UNKNOWN':state.risk==='low'?'LOW RISK':'HIGH RISK'}
+function targetSummary(){if(state.risk==='unknown')return 'Required feed stale · risk score withheld';if(state.risk==='critical')return 'Required content incomplete · verified rule breach';if(state.risk==='low')return 'Ingest complete · valid rights · fresh device';return 'DCP '+state.progress+'% · ETA '+fmt(state.eta)+' · '+(state.show-state.eta)+' min buffer'}
+function sync(){
+ const a=scenarios[scenario],r=state.risk,show=fmt(state.show),time=fmt(state.clock),acked=state.incident!=='OPEN'&&state.incident!=='REOPENED';
+ q('.clock').forEach(el=>el.textContent=time);q('.show-ident').forEach(el=>el.textContent='SH-203 · '+show+' IST · v'+state.version);
+ const card=$('targetCard');card.className='queue-card '+(r==='critical'?'critical':r==='unknown'?'unknown':r==='low'?'closed':'active');
+ text('queueTime',show);badge('queueRisk',riskText().replace(' RISK',''),r);text('queueTitle',state.title);text('queueDetail',targetSummary());text('queueIncident','Incident: '+state.incident.replaceAll('_',' ').toLowerCase());text('needsCount',r==='low'?'1':'2');text('lowCount',r==='low'?'2':'1');
+ q('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));
+ card.hidden=filter==='low'&&r!=='low'||filter==='risk'&&r==='low';$('otherMedium').hidden=filter==='low';$('otherLow').hidden=filter==='risk';
+ $('reviewMain').hidden=card.hidden;
+ $('riskCard').className='card risk-card '+r;badge('riskBadge',riskText(),r);text('snapshot',time+' · '+(state.show-state.clock>=0?'T−'+(state.show-state.clock):'T+'+(state.clock-state.show)));
+ $('riskNumber').innerHTML=r==='high'?'78% <small>estimated risk</small>':r==='low'?'Low <small>fresh checks</small>':r==='critical'?'Blocker <small>rule override</small>':'Unknown <small>score withheld</small>';
+ $('riskBar').hidden=r!=='high';$('riskFill').style.width='78%';text('riskReason',state.reason);text('riskModel',r==='high'?'Illustrative calibrated model score, not a guarantee.':r==='critical'?'Verified operational rule overrides model ranking.':r==='unknown'?'Missing or stale signals cannot be interpreted as ready.':'No known blocker at this snapshot; not a playback guarantee.');
+ badge('dcpBadge',state.progress+'%',state.progress===100?'green':r==='critical'?'critical':'high');
+ text('dcpEvidence','Qube Wire · '+(state.progress===100?'Ingest complete':'ETA '+fmt(state.eta))+' · observed '+fmt(state.ingestAt)+(r==='unknown'?' · last known':''));
+ badge('keyBadge',state.keyValid?'Valid':'Unverified',state.keyValid?'green':'unknown');
+ text('keyEvidence','Authorised metadata · '+(state.keyValid?'full show window covered':'window requires verification')+' · '+fmt(state.keyAt));
+ badge('devBadge',state.deviceFresh?'Fresh':'Stale',state.deviceFresh?'green':'unknown');text('devEvidence','TMS status · '+(state.deviceFresh?'heartbeat ':'last heartbeat ')+fmt(state.deviceAt));
+ badge('ackBadge',state.incident.replaceAll('_',' '),state.incident==='VERIFIED_RESOLVED'?'green':'blue');$('ack').disabled=acked;$('ack').textContent=acked?'Incident acknowledged':'Acknowledge incident';
+ text('readinessNote',r==='unknown'?'Use existing TMS/support to verify telemetry. Acknowledgement never confirms readiness.':'Acknowledgement records ownership, not show readiness. No playback action is taken.');
+ const guided=state.sop&&r!=='low';badge('groundBadge',r==='low'?'Checks clear':guided?'Grounded':'Abstain',r==='low'||guided?'green':'unknown');
+ $('stepsCard').hidden=!guided;$('sopSource').hidden=!guided;
+ if(r==='low'){text('guidanceTitle','Fresh checks clear known blockers');text('guidanceReason','Review evidence and verify the incident in the tracker. Do not infer a successful screening from pre-show status.');}
+ else if(!state.sop){text('guidanceTitle','No approved SOP found');text('guidanceReason','AI cannot recommend unsupported steps. Route the metadata to an authorised human support team without invented guidance.');}
+ else if(r==='unknown'){text('guidanceTitle','Verify the device feed first');text('guidanceReason','Required telemetry is stale. No probability or readiness claim can be made.');$('guidanceSteps').innerHTML='<li>Confirm the latest device status using the existing authorised TMS.</li><li>If status remains unavailable, route to Cinema NOC.</li><li>Wait for an authoritative fresh update before changing readiness.</li>';text('sopTitle','Telemetry exception SOP · v2.1 · §1');text('sopText','Sample approved excerpt: “If telemetry is stale, validate status through authorised operational tools and escalate unresolved visibility to the NOC.”');}
+ else {text('guidanceTitle',r==='critical'?'Escalate verified content blocker':'Check delivery status and escalate');text('guidanceReason',r==='critical'?'A verified rule breach requires attention. Confirm current delivery evidence through authorised systems and route to support.':'Possible late content arrival. Confirm the latest authorised delivery evidence and route to distribution support if unresolved.');$('guidanceSteps').innerHTML='<li>Open the existing authorised delivery dashboard and confirm ingest progress.</li><li>Review delivery ETA against the configured readiness deadline.</li><li>Escalate with show ID and source timestamps; wait for verified updates.</li>';text('sopTitle','Delivery escalation SOP · v3.2 · §2');text('sopText','Sample approved excerpt: “Check current authorised delivery status. Route unresolved transfer exceptions to distribution support using show identifier and observed metadata.”');}
+ $('draft').disabled=r==='low'||!!state.ticket;$('draft').textContent=state.ticket?'Ticket already submitted':r==='low'?'No new incident draft needed':guided?'Draft support ticket':'Draft human-support request';
+ const d=state.draft,t=state.ticket,current=d&&d.version===state.version&&!d.invalid&&!t;
+ badge('draftBadge',t?(t.status==='pending'?'Pending receipt':'Submitted'):d?(d.invalid?'Invalidated':'Draft ready'):'Not prepared',t&&t.status==='created'?'green':d&&d.invalid?'unknown':'blue');
+ text('ticketShow',d?'SH-203 · '+fmt(d.show)+' IST · v'+d.version:'—');text('ticketIssue',d?d.title:'—');text('ticketEvidence',d?d.evidence:'—');text('ticketRoute',d?names[d.team]:'—');text('ticketTimestamp',d?'Snapshot '+fmt(d.clock)+' · metadata only': 'Draft from AI guidance to populate this preview.');
+ $('team').disabled=!current;$('notes').disabled=!current;$('approveCheck').disabled=!current;$('submit').disabled=!current||!$('approveCheck').checked;$('cancel').disabled=!current;
+ $('submit').textContent=t?(t.status==='pending'?'Awaiting reconciliation':'Ticket submitted'):'Approve & submit ticket';
+ text('approvalNote',d&&d.invalid?'This draft was invalidated by a newer show or evidence update. Return to guidance and prepare a current draft.':'No DCP payload, key bytes, audience data or credentials are included. Requires your explicit approval.');
+ badge('incidentStatus',state.incident.replaceAll('_',' '),state.incident==='VERIFIED_RESOLVED'?'green':'blue');
+ text('ticketReceipt',t?(t.status==='pending'?'Pending confirmation · reconcile':t.id):'Not submitted');text('currentStatus',riskText());text('outcome',state.outcome);
+ $('timeline').replaceChildren();const items=fullHistory?state.history:state.history.slice(0,2);
+ for(const h of items){const item=document.createElement('div');item.className='timeline-item';const dot=document.createElement('span');dot.className='dot';dot.setAttribute('aria-hidden','true');const body=document.createElement('div');const title=document.createElement('strong');title.textContent=h.title;const p=document.createElement('p');p.textContent=h.time+' · v'+h.version+(h.detail?' · '+h.detail:'');body.append(title,p);item.append(dot,body);$('timeline').append(item)}
+ $('history').hidden=state.history.length<=2;$('history').textContent=fullHistory?'Show recent events':'Show full audit history';$('history').setAttribute('aria-expanded',String(fullHistory));
+ $('verify').disabled=!state.allClear||state.incident==='VERIFIED_RESOLVED'||state.incident==='OPEN'||state.incident==='REOPENED';
+ $('verify').textContent=state.incident==='VERIFIED_RESOLVED'?'Resolution verified':'Verify resolution';
+ const note=$('trackerNote');note.className='helper '+(state.incident==='VERIFIED_RESOLVED'?'success':state.allClear?'':'warn');text('trackerNote',state.incident==='VERIFIED_RESOLVED'?'Closure recorded against fresh authorised signals. Screening outcome is tracked separately.':state.allClear?'All configured checks clear. Acknowledge ownership in the readiness card if needed, then verify resolution.':'Verify closure only after fresh source checks clear all blockers. A support ticket alone is not proof.');
+}
+q('[data-filter]').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;sync()});
+$('ack').onclick=()=>{if(state.incident!=='OPEN'&&state.incident!=='REOPENED')return;state.incident='ACKNOWLEDGED';log('Incident acknowledged','Booth operator accepted ownership; readiness unchanged.');msg('msg2','Acknowledged. Readiness is unchanged.');sync()};
+$('draft').onclick=()=>{if(state.risk==='low'||state.ticket)return;state.draft={version:state.version,show:state.show,clock:state.clock,title:state.title,evidence:targetSummary(),team:state.source,invalid:false};$('team').value=state.source;$('notes').value='';$('approveCheck').checked=false;msg('msg4','Draft prepared. Review and approve to submit.');log('Support draft prepared','Awaiting explicit operator approval.');sync();go(4)};
+$('team').onchange=()=>{if(state.draft&&!state.draft.invalid&&!state.ticket){state.draft.team=$('team').value;$('approveCheck').checked=false;sync()}};
+$('notes').oninput=()=>{$('approveCheck').checked=false;sync()};
+$('approveCheck').onchange=sync;
+$('cancel').onclick=()=>{if(!state.draft||state.ticket)return;state.draft=null;$('notes').value='';$('approveCheck').checked=false;log('Ticket draft discarded','No ticket sent.');msg('msg4','Draft discarded. No ticket was sent.');sync();go(3)};
+$('submit').onclick=()=>{
+ const d=state.draft;if(!d||d.invalid||d.version!==state.version||!$('approveCheck').checked||state.ticket)return;
+ state.serial++;state.ticket={id:'SR-DEMO-'+String(state.serial).padStart(3,'0'),version:state.version,status:scenario==='timeout'?'pending':'created',team:d.team,notes:$('notes').value,idempotency:'SH-203-v'+state.version+'-'+state.serial};
+ state.ticketCount=1;state.incident='IN_PROGRESS';
+ log(state.ticket.status==='pending'?'Ticket response timed out':'Ticket created',state.ticket.status==='pending'?'Status unknown; reconcile before retry.':state.ticket.id+' · '+names[d.team]+' · explicit approval.');
+ $('approveCheck').checked=false;msg('msg4',state.ticket.status==='pending'?'Response uncertain. Do not retry; reconcile in tracker.':'Ticket submitted once in the demo.',state.ticket.status==='pending');msg('msg5',state.ticket.status==='pending'?'Receipt pending; choose “Reconcile pending ticket response”.':'Ticket receipt recorded. Await authoritative evidence.',state.ticket.status==='pending');sync();go(5)
+};
+function invalidate(reason){if(state.draft&&!state.ticket&&!state.draft.invalid){state.draft.invalid=true;$('approveCheck').checked=false;log('Draft invalidated',reason);msg('msg4','Draft invalidated. Review updated evidence before re-drafting.',true)}}
+function applyEvent(){
+ const e=$('event').value;
+ if(e==='duplicate'){log('Replay ignored','Older or duplicate source event did not change state or create a ticket.');msg('msg5','Duplicate ignored; no state regression or extra ticket.');sync();return}
+ if(e==='reconcile'){if(!state.ticket||state.ticket.status!=='pending'){msg('msg5','No pending ticket receipt to reconcile.',true);return}state.ticket.status='created';log('Ticket receipt reconciled',state.ticket.id+' · same idempotency key; no second submission.');msg('msg5','Existing ticket found. Exactly one simulated ticket.');sync();return}
+ if(e==='started'||e==='delayed'){if(state.outcome!=='Not reconciled'){msg('msg5','An authoritative outcome is already recorded. Reset the demo to test another outcome.',true);return}state.clock=Math.max(state.clock,state.show+(e==='delayed'?8:0));state.outcome=e==='started'?'Verified on-time start':'Verified technical delay >5 min';log('Show outcome reconciled',state.outcome+'; distinct from readiness and incident closure.');msg('msg5','Outcome recorded separately from incident status.');if(state.deviceFresh&&state.clock-state.deviceAt>15){state.deviceFresh=false;state.allClear=false;if(state.risk!=='critical'){state.risk='unknown';state.title='Device status unavailable';state.reason='Last device status is stale after the simulated outcome.'}invalidate('Readiness snapshot is no longer fresh.')}sync();return}
+ state.clock+=5;
+ if(e==='revise'){state.version++;state.show+=30;state.eta=state.show-20;state.risk='unknown';state.title='Schedule updated';state.reason='New schedule version requires fresh content, rights and device reconciliation.';state.deviceFresh=false;state.keyValid=false;state.allClear=false;state.incident='REOPENED';state.outcome='Not reconciled';log('Schedule revised','New version v'+state.version+' · show '+fmt(state.show)+'; previous evidence/action drafts no longer current.');invalidate('Schedule version changed.');msg('msg5','Schedule changed. Readiness reset to UNKNOWN; existing ticket remains in audit.');sync();return}
+ if(e==='resolve'){state.progress=100;state.ingestAt=state.clock;state.keyAt=state.clock;state.deviceAt=state.clock;state.keyValid=true;state.deviceFresh=true;state.allClear=true;state.risk='low';state.title='Fresh checks clear';state.reason='Authoritative ingest complete, rights window valid and device telemetry fresh.';log('Fresh readiness evidence received','All configured checks clear; operator verification still required.');invalidate('Evidence changed.');msg('msg5','Fresh checks clear. Verify resolution when ownership is acknowledged.');}
+ if(e==='stale'){state.deviceFresh=false;state.deviceAt=state.clock-45;state.allClear=false;if(state.risk!=='critical'){state.risk='unknown';state.title='Device status unavailable';state.reason='Required telemetry is stale. No model score can be shown.'}if(state.incident==='VERIFIED_RESOLVED')state.incident='REOPENED';if(state.risk!=='critical')state.source='noc';log('Telemetry freshness failed','Unknown unless independent verified blocker exists.');invalidate('Required telemetry stale.');msg('msg5','Readiness updated; closure blocked until fresh evidence.',true)}
+ if(e==='blocker'){state.progress=72;state.ingestAt=state.clock;state.eta=state.show-5;state.allClear=false;state.risk='critical';state.title='Verified ingest blocker';state.reason='Authoritative source reports required content unavailable past configured readiness deadline.';state.source='delivery';if(state.incident==='VERIFIED_RESOLVED')state.incident='REOPENED';log('Verified blocker observed','Critical rule takes priority over prediction.');invalidate('Verified blocker changed evidence.');msg('msg5','Verified blocker detected. Recheck and resolve via authorised systems.',true)}
+ sync()
+}
+$('apply').onclick=applyEvent;
+$('verify').onclick=()=>{if(!state.allClear||state.incident==='VERIFIED_RESOLVED'||state.incident==='OPEN'||state.incident==='REOPENED')return;state.incident='VERIFIED_RESOLVED';log('Resolution verified','Operator verified fresh ingest, rights and device checks; outcome remains separate.');msg('msg5','Verified resolution recorded. No change to playback.');sync()};
+$('history').onclick=()=>{fullHistory=!fullHistory;sync()};
+$('scenario').onchange=reset;
+$('reset').onclick=()=>{$('scenario').value='high';reset()};
+reset();
+})();
+</script>
+</body>
+</html>
